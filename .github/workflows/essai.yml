@@ -1,0 +1,55 @@
+name: essai
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: essai
+  cancel-in-progress: false
+jobs:
+  essai:
+    name: ${{ matrix.nom }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { nom: ios27, image: xcode-27, ios: 27 }
+          - { nom: ios26, image: macos-26, ios: 26 }
+    runs-on: ${{ matrix.image }}
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v5
+      - name: Alléger le Mac
+        run: |
+          sudo mdutil -a -i off || true
+          for s in com.apple.spindump com.apple.ReportCrash.Root com.apple.tailspind; do sudo launchctl disable system/$s || true; sudo launchctl bootout system/$s || true; done
+          launchctl unload -w /System/Library/LaunchAgents/com.apple.ReportCrash.plist || true
+      - name: Choisir Xcode
+        run: |
+          choix=$(python3 xcode.py)
+          echo "Xcode choisi : $choix"; sudo xcode-select -s "$choix"
+      - name: Ce qui est installé
+        run: |
+          mkdir -p sortie/machine
+          { sw_vers; sysctl -n hw.ncpu hw.memsize; xcode-select -p; xcodebuild -version; ls -d /Applications/Xcode*.app; xcrun simctl list runtimes; xcrun simctl list devicetypes | grep iPhone; } 2>&1 | tee sortie/machine/machine.txt
+      - name: Construire
+        run: |
+          HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
+          xcodegen generate
+          mkdir -p bruts
+          xcodebuild build-for-testing -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination 'generic/platform=iOS Simulator' > bruts/construction.txt 2>&1 && code=0 || code=$?
+          { grep -E "error:|warning:" bruts/construction.txt | sort -u | head -40; tail -40 bruts/construction.txt; } > sortie/machine/construction.txt
+          cat sortie/machine/construction.txt; exit $code
+      - name: Essais
+        timeout-minutes: 140
+        run: |
+          grep -v '^#' configurations.txt | while read -r modele tel app theme essais; do
+            [ -n "$modele" ] || continue
+            nom="ios${{ matrix.ios }}-$(echo "$modele" | tr 'A-Z_' 'a-z-')-$tel-$app-$theme"
+            bash essai.sh ${{ matrix.ios }} "${modele//_/ }" "$tel" "$app" "$theme" "$nom" "$essais" < /dev/null
+          done
+      - name: Publier les images
+        if: always()
+        run: bash publier.sh ${{ matrix.nom }}

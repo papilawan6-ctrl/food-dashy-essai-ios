@@ -1,0 +1,39 @@
+name: Essai
+options:
+  bundleIdPrefix: com.fooddashy.essai
+  deploymentTarget:
+    iOS: "18.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGNING_REQUIRED: "NO"
+    SWIFT_STRICT_CONCURRENCY: minimal
+targets:
+  Hote:
+    type: application
+    platform: iOS
+    sources: [Hote]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fooddashy.essai.hote
+        GENERATE_INFOPLIST_FILE: "YES"
+  EssaiUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [EssaiUITests]
+    dependencies:
+      - target: Hote
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fooddashy.essai.tests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_TARGET_NAME: Hote
+schemes:
+  Essai:
+    build:
+      targets:
+        Hote: all
+        EssaiUITests: [test]
+    test:
+      targets: [EssaiUITests]

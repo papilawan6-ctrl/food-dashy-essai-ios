@@ -1,0 +1,285 @@
+import XCTest
+
+// Ouvre le site public dans Safari et suit le guide d'installation, comme une personne. Une image et l'arbre d'accessibilité à chaque étape.
+// Aucun compte, aucune génération : le robot ne touche ni « Valider » ni « Surprends-moi ».
+// Le Mac peut être très lent : aucune étape ne compte sur une durée fixe, chacune attend de VOIR ce qu'elle cherche.
+@MainActor
+final class EssaiUITests: XCTestCase {
+    let safari = XCUIApplication(bundleIdentifier: "com.apple.mobilesafari")
+    let bureau = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+    let debut = Date()
+    var numero = 0
+    var releve: [String] = []
+    var ecran = CGRect.zero
+
+    private func variable(_ nom: String, _ defaut: String) -> String { ProcessInfo.processInfo.environment[nom] ?? defaut }
+    lazy var langue = variable("LANGUE_APP", "en")
+    lazy var site = variable("SITE", "https://www.fooddashy.com")
+
+    // Mots de l'app, dans la langue de l'app.
+    struct Mots { let installer, pret, suivante, carte: String; let onglets: [String] }
+    let mots: [String: Mots] = [
+        "fr": Mots(installer: "Installer", pret: "Je le fais", suivante: "Étape suivante", carte: "Continuez en bas", onglets: ["Repas", "Analyse", "Chez moi", "Végétarien", "Profil"]),
+        "en": Mots(installer: "Install", pret: "I'm ready", suivante: "Next step", carte: "Continue below", onglets: ["Meals", "Analyze", "At home", "Vegetarian", "Profile"]),
+        "es": Mots(installer: "Instalar", pret: "Lo hago yo", suivante: "Paso siguiente", carte: "Continúa abajo", onglets: ["Comidas", "Analizar", "En casa", "Vegetariano", "Perfil"]),
+        "ar": Mots(installer: "تثبيت", pret: "سأفعلها الآن", suivante: "الخطوة التالية", carte: "تابع في الأسفل", onglets: ["الوجبات", "التحليل", "عندي", "نباتي", "الملف الشخصي"]),
+    ]
+    // Mots de l'iPhone : toutes les langues à la fois, l'iPhone n'en montre qu'une.
+    let partager = ["Share", "Partager", "Compartir", "مشاركة"]
+    let voirPlus = ["View More", "En voir plus", "Ver más", "عرض المزيد"]
+    let surEcran = ["Add to Home Screen", "Sur l’écran d’accueil", "Añadir a pantalla de inicio", "Agregar a Inicio", "إضافة إلى الشاشة الرئيسية"]
+    let ajouter = ["Add", "Ajouter", "Añadir", "Agregar", "إضافة"]
+    let accueilSafari = ["Continue", "Continuer", "Continuar", "متابعة", "Not Now", "Plus tard", "Pas maintenant", "Ahora no", "ليس الآن"]
+
+    // ── Lire l'écran ──
+    // Tout l'arbre en une seule lecture. page : l'élément est dans le site ; sinon, il est à Safari ou à l'iPhone. Le guide du site affiche
+    // lui aussi « Share » ou « Add » : sans cette séparation, le robot toucherait notre dessin au lieu du vrai bouton.
+    enum Zone { case page, telephone }
+    struct Vu { let label, id: String; let type: XCUIElement.ElementType; let cadre: CGRect; let page: Bool }
+
+    func vue(_ app: XCUIApplication) -> [Vu] {
+        for essai in 1...3 {
+            do {
+                var liste: [Vu] = []
+                var pile: [(XCUIElementSnapshot, Bool)] = [(try app.snapshot(), false)]
+                while let (e, dehors) = pile.popLast() {
+                    let page = dehors || e.elementType == .webView
+                    liste.append(Vu(label: propre(e.label), id: e.identifier, type: e.elementType, cadre: e.frame, page: page))
+                    for enfant in e.children { pile.append((enfant, page)) }
+                }
+                return liste
+            } catch {
+                note("lecture de l'écran ratée, essai \(essai) : \(error.localizedDescription)")
+                attends(3)
+            }
+        }
+        return []
+    }
+
+    func propre(_ texte: String) -> String {
+        texte.replacingOccurrences(of: "\u{00A0}", with: " ").replacingOccurrences(of: "’", with: "'").trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    func rang(_ v: Vu) -> Int {
+        let ordre: [XCUIElement.ElementType] = [.button, .link, .cell, .menuItem, .staticText]
+        let dansEcran = v.cadre.midY > 0 && v.cadre.midY < ecran.height && v.cadre.midX > 0 && v.cadre.midX < ecran.width
+        return (ordre.firstIndex(of: v.type) ?? ordre.count) + (dansEcran ? 0 : 10)
+    }
+
+    func trouve(_ libelles: [String], _ zone: Zone, parmi liste: [Vu], debutSeulement: Bool = false) -> Vu? {
+        let voulus = libelles.map(propre)
+        let bons = liste.filter { v in
+            v.page == (zone == .page) && v.cadre.width > 1 && v.cadre.height > 1
+                && (debutSeulement ? voulus.contains { !$0.isEmpty && v.label.hasPrefix($0) } : voulus.contains(v.label))
+        }
+        return bons.min { rang($0) < rang($1) }
+    }
+
+    func cherche(_ libelles: [String], _ zone: Zone, attente: TimeInterval) -> (Vu, XCUIApplication)? {
+        let fin = Date().addingTimeInterval(attente)
+        repeat {
+            if let v = trouve(libelles, zone, parmi: vue(safari)) { return (v, safari) }
+            // La feuille et la fenêtre d'Apple peuvent appartenir au système plutôt qu'à Safari.
+            if zone == .telephone, let v = trouve(libelles, zone, parmi: vue(bureau)) { return (v, bureau) }
+            attends(0.7)
+        } while Date() < fin
+        return nil
+    }
+
+    // ── Agir et noter ──
+    func note(_ texte: String) {
+        let ligne = String(format: "[%4.0f s] ", Date().timeIntervalSince(debut)) + texte
+        releve.append(ligne); print("NOTE \(ligne)")
+    }
+    func attends(_ secondes: TimeInterval) { Thread.sleep(forTimeInterval: secondes) }
+    func cadre(_ f: CGRect) -> String { String(format: "x=%.1f y=%.1f l=%.1f h=%.1f milieu=%.1f", f.minX, f.minY, f.width, f.height, f.midX) }
+
+    func garde(_ nom: String, arbre apps: [XCUIApplication] = []) {
+        numero += 1
+        let image = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+        image.name = String(format: "%02d-%@", numero, nom); image.lifetime = .keepAlways; add(image)
+        for app in apps {
+            let texte = XCTAttachment(string: app.debugDescription)
+            texte.name = String(format: "%02d-%@-arbre%@", numero, nom, app == bureau ? "-systeme" : ""); texte.lifetime = .keepAlways; add(texte)
+        }
+    }
+
+    func appuie(_ point: CGPoint, dans app: XCUIApplication) {
+        app.coordinate(withNormalizedOffset: CGVector(dx: 0, dy: 0)).withOffset(CGVector(dx: point.x, dy: point.y)).tap()
+    }
+
+    // Cherche, attend que l'élément ne bouge plus, l'amène à l'écran s'il est plus bas, puis touche son milieu.
+    @discardableResult
+    func touche(_ nom: String, _ libelles: [String], _ zone: Zone, attente: TimeInterval = 60, voisin: Bool = true) -> Bool {
+        var resultat = cherche(libelles, zone, attente: attente)
+        // Libellé un peu différent de celui du guide : le noter et continuer. Jamais pour « Add » : « Address » ou « Add Bookmark » passeraient.
+        if voisin, resultat == nil, let v = trouve(libelles, zone, parmi: vue(safari), debutSeulement: true) {
+            note("LIBELLÉ DIFFÉRENT \(nom) : « \(v.label) »"); resultat = (v, safari)
+        }
+        guard let (premier, app) = resultat else { note("ABSENT \(nom) : \(libelles[0])"); garde("absent-\(nom)", arbre: [safari, bureau]); return false }
+        var v = premier
+        for _ in 0..<6 {
+            attends(0.8)
+            guard let encore = trouve([v.label], zone, parmi: vue(app)) else { break }
+            let immobile = abs(encore.cadre.midY - v.cadre.midY) < 1 && abs(encore.cadre.midX - v.cadre.midX) < 1
+            v = encore
+            if immobile { break }
+        }
+        var glissades = 0
+        while v.cadre.midY > ecran.height - 24 && glissades < 5 {
+            glissades += 1
+            let bas = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.85)), haut = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6))
+            bas.press(forDuration: 0.05, thenDragTo: haut); attends(1.5)
+            if let encore = trouve([v.label], zone, parmi: vue(app)) { v = encore }
+        }
+        note("\(nom) : « \(v.label) » id=\(v.id) type=\(v.type.rawValue) \(cadre(v.cadre))" + (glissades > 0 ? " ; visible après \(glissades) glissade(s)" : " ; visible sans glisser"))
+        appuie(CGPoint(x: v.cadre.midX, y: v.cadre.midY), dans: app)
+        return true
+    }
+
+    // ── Ouvrir une page ──
+    // Chaque page ouvre un nouvel onglet. L'ancienne reste affichée un moment sur un Mac lent : la nouvelle est là quand le contenu a changé.
+    func empreinte(_ liste: [Vu]) -> String { liste.filter { $0.page && !$0.label.isEmpty }.prefix(80).map { "\($0.label)@\(Int($0.cadre.midY.rounded()))" }.joined(separator: "|") }
+    func ouvre(_ chemin: String, jusqua libelles: [String], attente: TimeInterval = 240) -> Bool {
+        let avant = safari.state == .runningForeground ? empreinte(vue(safari)) : ""
+        XCUIDevice.shared.system.open(URL(string: site + chemin)!)
+        let fin = Date().addingTimeInterval(attente)
+        repeat {
+            attends(2)
+            let liste = vue(safari)
+            // Écrans d'accueil de Safari au premier lancement.
+            if let e = trouve(accueilSafari, .telephone, parmi: liste), e.type == .button {
+                note("écran de Safari fermé : « \(e.label) »"); garde("ecran-de-safari")
+                appuie(CGPoint(x: e.cadre.midX, y: e.cadre.midY), dans: safari)
+                continue
+            }
+            if trouve(libelles, .page, parmi: liste) != nil && empreinte(liste) != avant { attends(2); return true }
+        } while Date() < fin
+        return false
+    }
+
+    func ecris() {
+        let texte = XCTAttachment(string: releve.joined(separator: "\n") + "\n"); texte.name = "00-releve"; texte.lifetime = .keepAlways; add(texte)
+    }
+
+    // ── S1 à S5 : accueil, guide, carte, vrai bouton de Safari, installation, ouverture ──
+    func testInstallation() {
+        let m = mots[langue]!
+        ecran = bureau.frame
+        let version = Int(UIDevice.current.systemVersion.split(separator: ".")[0]) ?? 0
+        note("iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height)) ; app \(langue) ; début \(ISO8601DateFormatter().string(from: debut))")
+        defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
+
+        guard ouvre("/\(langue)", jusqua: [m.installer]) else { note("ABSENT bandeau « \(m.installer) »"); garde("absent-bandeau", arbre: [safari, bureau]); return }
+        garde("accueil", arbre: [safari])
+        barres()
+
+        // Guide. S'il met plus de 4 secondes à arriver, l'app montre sa liste de secours : la page est alors rouverte, le guide est déjà là.
+        var guide = false
+        for essai in 1...3 where !guide {
+            guard touche("installer", [m.installer], .page) else { return }
+            if cherche([m.suivante], .page, attente: 25) != nil { guide = true; break }
+            note("guide absent, essai \(essai) (liste de secours ?)"); garde("guide-absent-\(essai)", arbre: [safari])
+            guard ouvre("/\(langue)", jusqua: [m.installer]) else { return }
+        }
+        guard guide else { note("ABSENT guide"); return }
+        garde("guide-1", arbre: [safari])
+        for i in 2...6 {
+            guard let (suite, _) = cherche([m.suivante], .page, attente: 10) else { note("bouton « \(m.suivante) » perdu à l'étape \(i)"); break }
+            appuie(CGPoint(x: suite.cadre.midX, y: suite.cadre.midY), dans: safari); attends(1.7); garde("guide-\(i)")
+        }
+
+        // Carte.
+        guard touche("je-le-fais", [m.pret], .page) else { return }
+        guard cherche([m.carte], .page, attente: 40) != nil else { note("ABSENT carte"); garde("absent-carte", arbre: [safari]); return }
+        attends(2.5); garde("carte", arbre: [safari])
+
+        // S3 : le vrai bouton de Safari le plus proche de la flèche, puis un appui à l'endroit exact qu'elle montre.
+        let rtl = variable("LANGUE_TELEPHONE", "en-US").hasPrefix("ar")
+        var x = version >= 27 ? 114.7 : version == 26 ? ecran.width - 58.5 : ecran.width / 2
+        if rtl && version >= 26 { x = ecran.width - x }
+        let bas = boutonsDuBas()
+        for b in bas { note("bouton du bas : « \(b.label) » id=\(b.id) \(cadre(b.cadre))") }
+        var y = ecran.height - 52
+        if let proche = bas.min(by: { abs($0.cadre.midX - x) < abs($1.cadre.midX - x) }) {
+            y = proche.cadre.midY
+            let ecart = abs(proche.cadre.midX - x)
+            note(String(format: "%@ S3 : flèche à x=%.1f, bouton « %@ » à x=%.1f, écart %.1f points (6 au plus)", ecart <= 6 ? "OK" : "NON", x, proche.label, proche.cadre.midX, ecart))
+        } else { note("NON S3 : aucun bouton de Safari lu en bas de l'écran") }
+        appuie(CGPoint(x: x, y: y), dans: safari)
+        attends(2.5); garde("apres-la-fleche", arbre: [safari])
+
+        // S4 : les étapes du guide, dans l'ordre. iOS 18 : la feuille s'ouvre tout de suite, sans « En voir plus ».
+        if version >= 26 {
+            guard touche("partager", partager, .telephone) else { return }
+            attends(3); garde("feuille", arbre: [safari])
+            guard touche("en-voir-plus", voirPlus, .telephone) else { return }
+            attends(2.5); garde("liste", arbre: [safari])
+        }
+        guard touche("sur-ecran", surEcran, .telephone) else { return }
+        attends(3); garde("fenetre-ajouter", arbre: [safari])
+        guard touche("ajouter", ajouter, .telephone, voisin: false) else { return }
+
+        // S5 : l'app installée.
+        let icone = bureau.icons["Food Dashy"].firstMatch
+        guard icone.waitForExistence(timeout: 60) else { note("NON S5 : icône « Food Dashy » absente"); garde("absent-icone", arbre: [bureau]); return }
+        attends(3); garde("bureau", arbre: [bureau])
+        note("OK S5 : icône « \(icone.label) »"); icone.tap()
+        attends(20); garde("app-installee", arbre: [bureau])
+    }
+
+    // ── S6 : les pages principales, en haut puis tout en bas ──
+    let pages: [(nom: String, chemin: String)] = [
+        ("accueil", ""), ("analyse", "?tab=analyse"), ("chez-moi", "?tab=ingredients"), ("vegetarien", "?tab=vegan"), ("guide", "/guide"), ("connexion", "/connexion"),
+        ("inscription", "/inscription"), ("mot-de-passe-oublie", "/mot-de-passe-oublie"), ("abonnement", "/abonnement"), ("favoris", "/favoris"), ("historique", "/historique"),
+        ("liste-de-courses", "/liste-de-courses"), ("jus", "/jus-fruits"), ("planning", "/planning"), ("confidentialite", "/politique-de-confidentialite"),
+    ]
+    func testPages() {
+        let onglets = mots[langue]!.onglets
+        ecran = bureau.frame
+        note("PAGES : iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height)) ; app \(langue) ; début \(ISO8601DateFormatter().string(from: debut))")
+        defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
+        for (nom, chemin) in pages {
+            if !ouvre("/\(langue)\(chemin)", jusqua: onglets, attente: 90) { note("NON S6 \(nom) : barre de l'app absente après 90 secondes") }
+            attends(1.5); garde("\(nom)-haut"); bas(nom, "haut", onglets)
+            var avant = ""
+            for _ in 0..<10 {
+                safari.swipeUp(velocity: .fast); attends(0.9)
+                let apres = empreinte(vue(safari))
+                if apres == avant { break }
+                avant = apres
+            }
+            garde("\(nom)-bas"); bas(nom, "bas", onglets)
+        }
+    }
+
+    // La barre de l'app et celle de Safari se recouvrent-elles ? Tout en bas de la page, le dernier élément est-il caché derrière la barre de l'app ?
+    func bas(_ nom: String, _ ou: String, _ onglets: [String]) {
+        let liste = vue(safari), noms = onglets.map(propre)
+        let app = liste.filter { $0.page && noms.contains($0.label) && $0.type == .button && $0.cadre.midY > ecran.height * 0.6 }
+        guard let haut = app.map({ $0.cadre.minY }).min(), let fin = app.map({ $0.cadre.maxY }).max() else { note("S1 \(nom), \(ou) : barre de l'app non lue"); return }
+        let safariHaut = liste.filter { !$0.page && ($0.type == .button || $0.type == .textField) && $0.cadre.width > 1 && $0.cadre.midY > ecran.height * 0.82 && $0.cadre.midY < ecran.height }.map { $0.cadre.minY }.min()
+        if let safariHaut {
+            note(String(format: "%@ S1 %@, %@ : barre de l'app de %.0f à %.0f, barre de Safari à partir de %.0f", fin <= safariHaut + 1 ? "OK" : "NON", nom, ou, haut, fin, safariHaut))
+        } else { note(String(format: "S1 %@, %@ : barre de l'app de %.0f à %.0f, barre de Safari non lue", nom, ou, haut, fin)) }
+        guard ou == "bas" else { return }
+        let contenu = liste.filter { $0.page && !$0.label.isEmpty && !noms.contains($0.label) && [.staticText, .button, .link].contains($0.type) && $0.cadre.width > 1 && $0.cadre.height > 1 }
+        if let dernier = contenu.max(by: { $0.cadre.maxY < $1.cadre.maxY }) {
+            note(String(format: "%@ R5 %@ : dernier élément « %@ » finit à %.0f, barre de l'app à %.0f", dernier.cadre.maxY <= haut + 1 ? "OK" : "NON", nom, String(dernier.label.prefix(40)), dernier.cadre.maxY, haut))
+        }
+    }
+
+    // S1 : les deux barres du bas. Celle de l'app est dans la page, celle de Safari est au téléphone.
+    func barres() {
+        let liste = vue(safari), touches: [XCUIElement.ElementType] = [.button, .link, .textField]
+        for v in liste where v.cadre.midY > ecran.height * 0.8 && v.cadre.midY < ecran.height && v.cadre.width > 1 && v.cadre.width < ecran.width && touches.contains(v.type) {
+            note("barre \(v.page ? "de l'app" : "de Safari") : « \(v.label) » id=\(v.id) \(cadre(v.cadre))")
+        }
+        for v in liste where v.type == .webView { note("page : \(cadre(v.cadre))") }
+    }
+
+    func boutonsDuBas() -> [Vu] {
+        vue(safari).filter { !$0.page && $0.type == .button && $0.cadre.width > 1 && $0.cadre.width < 200 && $0.cadre.midY > ecran.height * 0.82 && $0.cadre.midY < ecran.height }
+            .sorted { $0.cadre.midX < $1.cadre.midX }
+    }
+}

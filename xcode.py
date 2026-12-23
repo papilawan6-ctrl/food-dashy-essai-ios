@@ -1,0 +1,8 @@
+# Écrit le chemin du Xcode le plus récent installé, hors bêta et hors « Release Candidate ».
+import glob, os, plistlib, re
+choix = []
+for chemin in {os.path.realpath(p) for p in glob.glob("/Applications/Xcode*.app")}:
+    if re.search(r"beta|release_candidate|_rc", os.path.basename(chemin), re.I): continue
+    with open(os.path.join(chemin, "Contents/Info.plist"), "rb") as f: version = plistlib.load(f)["CFBundleShortVersionString"]
+    choix.append(([int(n) for n in version.split(".")], chemin))
+print(max(choix)[1])
