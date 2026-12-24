@@ -1,12 +1,3 @@
-NOTE [  44 s] bouton du bas : « Menú de página » id=PageFormatMenuButton x=22.0 y=575.0 l=50.5 h=45.0 milieu=47.2
-NOTE [  44 s] bouton du bas : « Adelante » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
-NOTE [  44 s] bouton du bas : « Compartir » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
-NOTE [  44 s] bouton du bas : « Mostrar marcadores » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
-NOTE [  44 s] bouton du bas : « actualizar » id=ReloadButton x=322.0 y=587.5 l=18.0 h=20.0 milieu=331.0
-NOTE [  44 s] bouton du bas : « Pestañas » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
-NOTE [  44 s] OK S3 : flèche à x=187.5, bouton « Compartir » à x=187.5, écart 0.0 points (6 au plus)
-    t =    43.70s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
-    t =    43.70s     Find the Application 'com.apple.mobilesafari'
     t =    43.73s     Check for interrupting elements affecting "Safari" Application
     t =    43.77s     Synthesize event
     t =    43.77s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +49,12 @@ NOTE [  86 s] ajouter : « Añadir » dans Safari id= type=9 x=306.5 y=46.0 l=60
     t =    86.65s         Find the Application 'com.apple.mobilesafari'
     t =    86.79s         Find the Application 'com.apple.mobilesafari'
 NOTE [  87 s] OK MOT ajouter : l'iPhone affiche « Añadir », le guide aussi
+    t =    95.44s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =    96.49s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =    96.49s         Checking existence of `"Food Dashy" Icon`
+    t =    99.69s Find the "Food Dashy" Icon
+NOTE [ 100 s] OK S5 : icône « Food Dashy »
+    t =    99.78s Tap "Food Dashy" Icon
+    t =    99.78s     Find the "Food Dashy" Icon
+    t =    99.87s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =    99.94s     Synthesize event
