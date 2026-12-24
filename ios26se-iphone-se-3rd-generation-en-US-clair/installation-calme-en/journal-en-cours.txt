@@ -1,28 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=DF9AFFB3-33DF-4406-8B83-8C96AE26BAFB" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios26se-iphone-se-3rd-generation-en-US-clair/installation-calme-en/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:DF9AFFB3-33DF-4406-8B83-8C96AE26BAFB, OS:26.5, name:essai-ios26se-iphone-se-3rd-generation-en-US-clair }
-{ platform:iOS Simulator, arch:x86_64, id:DF9AFFB3-33DF-4406-8B83-8C96AE26BAFB, OS:26.5, name:essai-ios26se-iphone-se-3rd-generation-en-US-clair }
-2026-12-24 05:05:03.081965+0000 EssaiUITests-Runner[39382:107436] [Default] Running tests...
-objc[39382]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108bb4310) 
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-24 05:05:09.931.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-24 05:05:09.931.
-Test Suite 'EssaiUITests' started at 2026-12-24 05:05:09.931.
-Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
-    t =     0.00s Start Test at 2026-12-24 05:05:09.933
-    t =     0.63s Set Up
-    t =     0.63s Find the Application 'com.apple.springboard'
-NOTE [   1 s] attente des animations retirée : oui
-NOTE [   1 s] iOS 26.5 ; écran 375 x 667 ; app en ; début 2026-12-24T05:05:09Z
-    t =     0.84s Open com.apple.mobilesafari
-    t =     0.84s     Launch com.apple.mobilesafari
-    t =     3.29s         Setting up automation session
-    t =     7.64s Find the Application 'com.apple.mobilesafari'
-    t =     7.81s Ignoring failure to get hierarchy for remote element in process 40116 (Error getting main window kAXErrorServerNotFound)
-    t =     7.96s Opening default application for URL https://www.fooddashy.com/en
-    t =    10.41s Find the Application 'com.apple.mobilesafari'
+    t =    33.04s Find the Application 'com.apple.mobilesafari'
+    t =    33.15s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 527.0)
+    t =    33.15s     Find the Application 'com.apple.mobilesafari'
+    t =    33.19s     Check for interrupting elements affecting "Safari" Application
+    t =    33.24s     Synthesize event
+    t =    33.24s         Find the Application 'com.apple.mobilesafari'
+    t =    33.28s         Find the Application 'com.apple.mobilesafari'
+    t =    33.31s         Find the Application 'com.apple.mobilesafari'
+    t =    35.45s Find the Application 'com.apple.mobilesafari'
+    t =    35.58s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 527.0)
+    t =    35.58s     Find the Application 'com.apple.mobilesafari'
+    t =    35.61s     Check for interrupting elements affecting "Safari" Application
+    t =    35.66s     Synthesize event
+    t =    35.66s         Find the Application 'com.apple.mobilesafari'
+    t =    35.70s         Find the Application 'com.apple.mobilesafari'
+    t =    35.74s         Find the Application 'com.apple.mobilesafari'
+    t =    37.88s Find the Application 'com.apple.mobilesafari'
+    t =    38.81s Find the Application 'com.apple.mobilesafari'
+NOTE [  39 s] je-le-fais : « I'm ready » dans Safari id= type=9 x=128.0 y=501.0 l=231.0 h=52.0 milieu=243.5 ; visible sans glisser
+    t =    39.10s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (243.5, 527.0)
+    t =    39.10s     Find the Application 'com.apple.mobilesafari'
+    t =    39.14s     Check for interrupting elements affecting "Safari" Application
+    t =    39.18s     Synthesize event
+    t =    39.19s         Find the Application 'com.apple.mobilesafari'
+    t =    39.22s         Find the Application 'com.apple.mobilesafari'
+    t =    39.26s         Find the Application 'com.apple.mobilesafari'
+    t =    39.59s Find the Application 'com.apple.mobilesafari'
+    t =    42.38s Requesting snapshot of accessibility hierarchy for app with pid 40107
+    t =    42.74s Requesting snapshot of accessibility hierarchy for app with pid 40107
+    t =    42.84s Find the Application 'com.apple.mobilesafari'
+NOTE [  43 s] bouton du bas : « Back » id=BackButton x=34.0 y=585.0 l=48.0 h=48.0 milieu=58.0
+NOTE [  43 s] bouton du bas : « Page Menu » id=PageFormatMenuButton x=94.0 y=589.0 l=40.0 h=40.0 milieu=114.0
+NOTE [  43 s] bouton du bas : « refresh » id=ReloadButton x=254.0 y=598.5 l=18.0 h=21.5 milieu=263.0
+NOTE [  43 s] bouton du bas : « More » id=MoreMenuButton x=293.0 y=585.0 l=48.0 h=48.0 milieu=317.0
+NOTE [  43 s] OK S3 : flèche à x=316.5, bouton « More » à x=317.0, écart 0.5 points (6 au plus)
+    t =    42.95s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (316.5, 609.0)
+    t =    42.95s     Find the Application 'com.apple.mobilesafari'
+    t =    42.98s     Check for interrupting elements affecting "Safari" Application
+    t =    43.03s     Synthesize event
+    t =    43.03s         Find the Application 'com.apple.mobilesafari'
+    t =    43.06s         Find the Application 'com.apple.mobilesafari'
+    t =    43.09s         Find the Application 'com.apple.mobilesafari'
+    t =    46.00s Requesting snapshot of accessibility hierarchy for app with pid 40107
+    t =    46.50s Requesting snapshot of accessibility hierarchy for app with pid 40107
+    t =    46.58s Find the Application 'com.apple.mobilesafari'
+    t =    47.44s Find the Application 'com.apple.mobilesafari'
+    t =    47.50s Requesting snapshot of accessibility hierarchy for app with pid 40107
+    t =    47.93s Requesting snapshot of accessibility hierarchy for app with pid 40107
+NOTE [  48 s] partager : « Share » dans Safari id=ShareButton type=9 x=91.0 y=314.0 l=250.0 h=42.0 milieu=216.0 ; visible sans glisser
+    t =    48.02s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (216.0, 335.0)
+    t =    48.02s     Find the Application 'com.apple.mobilesafari'
+    t =    48.07s     Check for interrupting elements affecting "Safari" Application
+    t =    48.12s     Synthesize event
+    t =    48.12s         Find the Application 'com.apple.mobilesafari'
+    t =    48.16s         Find the Application 'com.apple.mobilesafari'
+    t =    48.19s         Find the Application 'com.apple.mobilesafari'
+    t =    48.53s Find the Application 'com.apple.mobilesafari'
+    t =    51.81s Find the Application 'com.apple.mobilesafari'
+    t =    52.01s Requesting snapshot of accessibility hierarchy for app with pid 40107
+    t =    53.65s Requesting snapshot of accessibility hierarchy for app with pid 40107
