@@ -4,3 +4,25 @@ Command line invocation:
 Writing result bundle at path:
 	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios273-iphone-14-en-US-sombre/sombre-en/resultat.xcresult
 
+2026-12-24 18:40:46.284176+0000 EssaiUITests-Runner[38822:103050] [Default] Running tests...
+objc[38822]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.duqLWi/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Accessib
+objc[38822]: Class AXSpringBoardUtilities is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.duqLWi/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBun
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 18:40:51.914.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 18:40:51.915.
+Test Suite 'EssaiUITests' started at 2026-12-24 18:40:51.915.
+Test Case '-[EssaiUITests.EssaiUITests testSombre]' started.
+    t =     0.01s Start Test at 2026-12-24 18:40:51.924
+    t =     0.89s Set Up
+    t =     0.89s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] SOMBRE : iOS 27.3 ; app en ; début 2026-12-24T18:40:51Z
+    t =     1.22s Open com.apple.mobilesafari
+    t =     1.22s     Launch com.apple.mobilesafari
+    t =     2.85s         Setting up automation session
+    t =     8.34s Find the Application 'com.apple.mobilesafari'
+    t =     9.81s Opening default application for URL https://www.fooddashy.com/en
+    t =    12.17s Find the Application 'com.apple.mobilesafari'
+    t =    14.31s Find the Application 'com.apple.mobilesafari'
+    t =    16.79s Find the Application 'com.apple.mobilesafari'
+    t =    19.38s Find the Application 'com.apple.mobilesafari'
