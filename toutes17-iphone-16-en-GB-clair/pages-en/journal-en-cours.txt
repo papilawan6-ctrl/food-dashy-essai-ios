@@ -1,0 +1,60 @@
+    t =   153.36s     Find the Application 'com.apple.mobilesafari'
+    t =   153.39s     Check for interrupting elements affecting "Safari" Application
+    t =   153.41s     Synthesize event
+    t =   154.72s Find the Application 'com.apple.mobilesafari'
+    t =   154.78s Swipe up Application 'com.apple.mobilesafari'
+    t =   154.78s     Find the Application 'com.apple.mobilesafari'
+    t =   154.80s     Check for interrupting elements affecting "Safari" Application
+    t =   154.82s     Synthesize event
+    t =   156.12s Find the Application 'com.apple.mobilesafari'
+    t =   156.20s Swipe up Application 'com.apple.mobilesafari'
+    t =   156.20s     Find the Application 'com.apple.mobilesafari'
+    t =   156.22s     Check for interrupting elements affecting "Safari" Application
+    t =   156.25s     Synthesize event
+    t =   157.54s Find the Application 'com.apple.mobilesafari'
+    t =   157.72s Find the Application 'com.apple.mobilesafari'
+NOTE [ 158 s] OK S1 planning, bas : barre de l'app de 628 à 718, barre de Safari à partir de 726
+NOTE [ 158 s] OK R5 planning : dernier élément « Create a free account » finit à 495, barre de l'app à 628
+    t =   157.80s Find the Application 'com.apple.mobilesafari'
+    t =   157.89s Opening default application for URL https://www.fooddashy.com/en/politique-de-confidentialite
+    t =   160.07s Find the Application 'com.apple.mobilesafari'
+    t =   162.19s Find the Application 'com.apple.mobilesafari'
+    t =   163.89s Find the Application 'com.apple.mobilesafari'
+NOTE [ 164 s] OK S1 confidentialite, haut : barre de l'app de 629 à 718, barre de Safari à partir de 726
+    t =   163.96s Swipe up Application 'com.apple.mobilesafari'
+    t =   163.96s     Find the Application 'com.apple.mobilesafari'
+    t =   163.98s     Check for interrupting elements affecting "Safari" Application
+    t =   164.01s     Synthesize event
+    t =   165.32s Find the Application 'com.apple.mobilesafari'
+    t =   165.38s Swipe up Application 'com.apple.mobilesafari'
+    t =   165.38s     Find the Application 'com.apple.mobilesafari'
+    t =   165.41s     Check for interrupting elements affecting "Safari" Application
+    t =   165.43s     Synthesize event
+    t =   166.73s Find the Application 'com.apple.mobilesafari'
+    t =   166.82s Swipe up Application 'com.apple.mobilesafari'
+    t =   166.82s     Find the Application 'com.apple.mobilesafari'
+    t =   166.85s     Check for interrupting elements affecting "Safari" Application
+    t =   166.88s     Synthesize event
+    t =   168.18s Find the Application 'com.apple.mobilesafari'
+    t =   168.36s Find the Application 'com.apple.mobilesafari'
+NOTE [ 169 s] OK S1 confidentialite, bas : barre de l'app de 628 à 718, barre de Safari à partir de 726
+NOTE [ 169 s] OK R5 confidentialite : dernier élément « 10. Changes » finit à 569, barre de l'app à 628
+NOTE [ 169 s] fin 2026-12-24T21:09:43Z
+    t =   168.47s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testPages]' passed (168.894 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 21:09:44.237.
+	 Executed 1 test, with 0 failures (0 unexpected) in 168.894 (168.895) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 21:09:44.238.
+	 Executed 1 test, with 0 failures (0 unexpected) in 168.894 (168.896) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 21:09:44.238.
+	 Executed 1 test, with 0 failures (0 unexpected) in 168.894 (168.897) seconds
+2026-12-24 21:09:45.100 xcodebuild[23990:552643] [MT] IDETestOperationsObserverDebug: 187.887 elapsed -- Testing started completed.
+2026-12-24 21:09:45.101 xcodebuild[23990:552643] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 21:09:45.102 xcodebuild[23990:552643] [MT] IDETestOperationsObserverDebug: 187.887 sec, +187.887 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes17-iphone-16-en-GB-clair/pages-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

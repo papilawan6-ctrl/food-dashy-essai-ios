@@ -1,0 +1,60 @@
+    t =    45.36s     Check for interrupting elements affecting "Safari" Application
+    t =    45.42s     Synthesize event
+    t =    45.43s         Find the Application 'com.apple.mobilesafari'
+    t =    45.49s         Find the Application 'com.apple.mobilesafari'
+    t =    45.54s         Find the Application 'com.apple.mobilesafari'
+    t =    45.60s         Find the Application 'com.apple.mobilesafari'
+    t =    45.67s         Find the Application 'com.apple.mobilesafari'
+    t =    47.95s Find the Application 'com.apple.mobilesafari'
+    t =    48.11s Requesting snapshot of accessibility hierarchy for app with pid 12818
+    t =    49.00s Requesting snapshot of accessibility hierarchy for app with pid 12818
+NOTE [  49 s] sur-ecran : « Add to Home Screen » dans Safari id= type=75 x=16.0 y=577.7 l=361.0 h=50.3 milieu=196.5 ; visible après 1 glissade(s)
+    t =    49.20s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (196.5, 602.9)
+    t =    49.20s     Find the Application 'com.apple.mobilesafari'
+    t =    49.27s     Check for interrupting elements affecting "Safari" Application
+    t =    49.37s     Synthesize event
+    t =    49.38s         Find the Application 'com.apple.mobilesafari'
+    t =    49.45s         Find the Application 'com.apple.mobilesafari'
+    t =    49.56s         Find the Application 'com.apple.mobilesafari'
+    t =    75.43s Requesting snapshot of accessibility hierarchy for app with pid 12818
+    t =    76.57s Requesting snapshot of accessibility hierarchy for app with pid 12818
+    t =    76.73s Find the Application 'com.apple.mobilesafari'
+    t =    77.67s Find the Application 'com.apple.mobilesafari'
+    t =    77.84s Requesting snapshot of accessibility hierarchy for app with pid 12818
+    t =    78.74s Requesting snapshot of accessibility hierarchy for app with pid 12818
+NOTE [  79 s] ajouter : « Add » dans Safari id= type=9 x=345.0 y=75.0 l=40.0 h=44.0 milieu=365.0 ; visible sans glisser
+    t =    78.91s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (365.0, 97.0)
+    t =    78.91s     Find the Application 'com.apple.mobilesafari'
+    t =    79.00s     Check for interrupting elements affecting "Safari" Application
+    t =    79.13s     Synthesize event
+    t =    79.15s         Find the Application 'com.apple.mobilesafari'
+    t =    79.24s         Find the Application 'com.apple.mobilesafari'
+    t =    79.34s         Find the Application 'com.apple.mobilesafari'
+    t =    88.28s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =    89.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =    89.32s         Checking existence of `"Food Dashy" Icon`
+    t =    92.64s Find the "Food Dashy" Icon
+NOTE [  93 s] OK S5 : icône « Food Dashy »
+    t =    92.69s Tap "Food Dashy" Icon
+    t =    92.69s     Find the "Food Dashy" Icon
+    t =    92.76s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =    92.81s     Synthesize event
+NOTE [ 113 s] fin 2026-12-24T21:04:30Z
+    t =   113.27s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' passed (113.598 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 21:04:31.312.
+	 Executed 1 test, with 0 failures (0 unexpected) in 113.598 (113.599) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 21:04:31.313.
+	 Executed 1 test, with 0 failures (0 unexpected) in 113.598 (113.599) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 21:04:31.313.
+	 Executed 1 test, with 0 failures (0 unexpected) in 113.598 (113.600) seconds
+2026-12-24 21:04:31.852 xcodebuild[11058:520780] [MT] IDETestOperationsObserverDebug: 132.057 elapsed -- Testing started completed.
+2026-12-24 21:04:31.853 xcodebuild[11058:520780] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 21:04:31.853 xcodebuild[11058:520780] [MT] IDETestOperationsObserverDebug: 132.057 sec, +132.057 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes17-iphone-16-en-GB-clair/installation-calme-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

@@ -1,0 +1,82 @@
+Attributes: Application, 0x1013b2f90, pid: 12818, label: 'Safari'
+Element subtree:
+ →Application, 0x1013b2f90, pid: 12818, label: 'Safari'
+    Window (Main), 0x1013b1c40, {{0.0, 0.0}, {393.0, 852.0}}
+      Other, 0x1013b4160, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x1013b85f0, {{0.0, 0.0}, {393.0, 852.0}}
+          Other, 0x1013b3ec0, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=D564620E-1F78-4A22-B4DF-6E3725ED2FBE&SupportsTabBar=false&UsingLoweredBar=true&UsingUnifiedBar=false'
+            Other, 0x1013b3fe0, {{0.0, 0.0}, {393.0, 852.0}}
+              Other, 0x1013b8710, {{0.0, 0.0}, {393.0, 852.0}}
+                Other, 0x1013b8830, {{0.0, 0.0}, {393.0, 59.0}}
+                  Other, 0x1013b8950, {{0.0, 0.0}, {393.0, 59.0}}
+                    Other, 0x1013b8a70, {{0.0, 0.0}, {393.0, 59.0}}
+                Other, 0x1013b8b90, {{0.0, 0.0}, {393.0, 59.0}}
+                ScrollView, 0x1013b8cb0, {{0.0, 0.0}, {393.0, 852.0}}
+                  Other, 0x1013b8dd0, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=CE3E8BA3-B05E-4827-A00B-0D933367E248&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=12827'
+                    WebView, 0x1013b8ef0, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'WebView'
+                      WebView, 0x1013b9010, {{0.0, 0.0}, {393.0, 852.0}}
+                        WebView, 0x1013b9130, {{0.0, 0.0}, {393.0, 852.0}}
+                          Other, 0x1013b9250, {{0.0, 0.0}, {393.0, 852.0}}
+                            Other, 0x1013b9370, {{0.0, 0.0}, {393.0, 852.0}}
+                              Other, 0x1013b9490, {{0.0, 59.0}, {393.0, 852.0}}
+                                Other, 0x1013b95b0, {{0.0, 59.0}, {393.0, 941.0}}, label: '↑ Scroll to “Add to Home Screen”'
+                                  Other, 0x1013b96d0, {{0.0, 59.0}, {393.0, 659.0}}, label: 'Install Food Dashy, web dialogue'
+                                    Other, 0x1013b97f0, {{0.0, 59.0}, {393.0, 659.0}}
+                                      Other, 0x1013b9910, {{0.0, 59.0}, {393.0, 659.0}}
+                                      Other, 0x1013b9a30, {{27.0, 81.0}, {138.0, 26.0}}, label: 'Continue below', value: 2, Focused
+                                        StaticText, 0x1013b9b50, {{27.0, 82.0}, {138.0, 23.0}}, label: 'Continue below', value: Continue below, Focused
+                                      Button, 0x1013b9c70, {{259.0, 72.0}, {62.0, 44.0}}, label: 'Replay'
+                                      Button, 0x1013b9d90, {{330.0, 72.0}, {44.0, 44.0}}, label: 'Close'
+                                      Other, 0x1013b9eb0, {{159.0, 118.0}, {211.0, 248.0}}
+                                        Other, 0x1013b9fd0, {{159.0, 135.0}, {211.0, 64.0}}
+                                          StaticText, 0x1013ba0f0, {{177.0, 157.0}, {10.0, 19.0}}, label: '2', value: 2
+                                          StaticText, 0x1013ba210, {{202.0, 143.0}, {133.0, 23.0}}, label: 'Swipe up on the', value: Swipe up on the
+                                          StaticText, 0x1013ba330, {{202.0, 166.0}, {25.0, 23.0}}, label: 'list', value: list
+                                        Other, 0x1013ba450, {{159.0, 219.0}, {211.0, 64.0}}
+                                          StaticText, 0x1013ba570, {{177.0, 241.0}, {10.0, 19.0}}, label: '3', value: 3
+                                          StaticText, 0x1013ba690, {{202.0, 227.0}, {108.0, 23.0}}, label: 'Add to Home', value: Add to Home
+                                          StaticText, 0x1013ba7b0, {{202.0, 247.0}, {59.0, 23.0}}, label: 'Screen', value: Screen
+                                        Other, 0x1013ba8d0, {{159.0, 303.0}, {211.0, 45.0}}
+                                          StaticText, 0x1013ba9f0, {{176.0, 316.0}, {11.0, 19.0}}, label: '4', value: 4
+                                          StaticText, 0x1013bab10, {{202.0, 314.0}, {34.0, 23.0}}, label: 'Add', value: Add
+                                      Other, 0x1013bac30, {{23.0, 118.0}, {125.0, 248.0}}
+                        Other, 0x1013bad50, {{360.0, 59.0}, {30.0, 658.7}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                        Other, 0x1013bae70, {{0.0, 684.7}, {393.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                  Other, 0x1013baf90, {{49.3, 819.0}, {294.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+            Other, 0x1013bb0b0, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'CapsuleViewController'
+              Image, 0x1013bb1d0, {{-30.0, 666.7}, {453.0, 163.3}}, identifier: 'capsule_with_toolbar_shadow'
+              Other, 0x1013bb2f0, {{0.0, 717.7}, {393.0, 134.3}}
+                Other, 0x1013bb410, {{0.0, 717.7}, {393.0, 134.3}}
+                Other, 0x1013bb530, {{0.0, 717.7}, {393.0, 134.3}}
+                  Other, 0x1013bb650, {{0.0, 717.7}, {393.0, 0.3}}
+              Other, 0x1013bb770, {{0.0, 725.7}, {393.0, 126.3}}
+              Other, 0x1013bb890, {{28.0, 725.7}, {337.0, 45.3}}
+                Other, 0x1013bb9b0, {{28.0, 725.7}, {337.0, 45.3}}
+                  Other, 0x1013bbad0, {{28.0, 725.7}, {337.0, 45.3}}
+                  Other, 0x1013bbbf0, {{28.0, 725.7}, {337.0, 45.3}}
+                  Other, 0x1013bbd10, {{28.0, 725.7}, {337.0, 45.3}}
+                Other, 0x1013bbe30, {{28.0, 725.7}, {337.0, 45.3}}
+                  Other, 0x1013bbf50, {{28.0, 725.7}, {337.0, 45.3}}, identifier: 'CapsuleNavigationBar?isSelected=true', Selected
+                    Button, 0x1013bc070, {{28.0, 725.7}, {50.3, 45.3}}, identifier: 'PageFormatMenuButton', label: 'Page Settings'
+                      StaticText, 0x1013bc190, {{28.0, 725.7}, {0.0, 0.0}}
+                    TextField, 0x1013bc2b0, {{129.3, 738.3}, {134.7, 20.3}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎fooddashy.com, se...
+                      Image, 0x1013bc3d0, {{129.3, 738.0}, {14.3, 20.3}}, identifier: 'lock.fill', label: 'lock'
+                    Button, 0x1013bc4f0, {{334.3, 738.3}, {17.7, 20.3}}, identifier: 'ReloadButton', label: 'refresh'
+              Toolbar, 0x1013bc610, {{0.0, 774.0}, {393.0, 44.0}}, identifier: 'BottomBrowserToolbar', label: 'Toolbar'
+                Other, 0x1013bc730, {{0.0, 774.0}, {393.0, 44.0}}
+                  Other, 0x1013bc850, {{0.0, 774.0}, {393.0, 44.0}}
+                    Button, 0x1013bc970, {{0.0, 774.0}, {60.0, 44.0}}, identifier: 'BackButton', label: 'Back', Disabled
+                    Button, 0x1013bca90, {{83.3, 774.0}, {60.0, 44.0}}, identifier: 'ForwardButton', label: 'Forward', Disabled
+                    Button, 0x1013bcbb0, {{166.7, 774.0}, {60.0, 44.0}}, identifier: 'ShareButton', label: 'Share'
+                    Button, 0x1013bccd0, {{249.3, 774.0}, {61.0, 44.0}}, identifier: 'SidebarButton', label: 'Show Bookmarks'
+                    Button, 0x1013bcdf0, {{333.0, 774.0}, {60.0, 44.0}}, identifier: 'TabOverviewButton', label: 'Tabs'
+    Window, 0x1013bcf10, {{0.0, 0.0}, {393.0, 852.0}}
+      Other, 0x1013bd030, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x1013bd150, {{0.0, 0.0}, {393.0, 852.0}}
+Path to element:
+ →Application, 0x1013b2f90, pid: 12818, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x1013b3540, pid: 12818, label: 'Safari'
+  }
