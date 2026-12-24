@@ -69,14 +69,27 @@ for E in ${ESSAIS//,/ }; do
   esac
   S=$D/$ESSAI-$APP; B=bruts/$NOM/$ESSAI-$APP; J=$B/journal.txt; mkdir -p "$S" "$B/direct"
   [ "$CALMES" = "$ACTUEL" ] || { regle $CALMES; eteint; demarre; calme 40 20; }
-  dit "$E : départ, charge $(charge)"
+  # iOS 16.4 : une fois sur deux environ, le programme de test est lancé mais ne commence jamais (« Test runner never began executing tests »,
+  # passages 35, 76 et 85), dans n'importe quelle langue. Quand il démarre, son premier relevé arrive en 17 à 81 secondes. Sans relevé après
+  # 150 secondes (240 depuis iOS 26), l'essai est coupé, le simulateur redémarré, et on recommence : cinq fois au plus.
+  for LANCEMENT in 1 2 3 4 5; do
+  dit "$E : départ, charge $(charge)"; rm -rf "$B/resultat.xcresult"
   TEST_RUNNER_LANGUE_APP=$APP TEST_RUNNER_LANGUE_TELEPHONE=$TEL TEST_RUNNER_DOSSIER="$PWD/$B/direct" xcodebuild test-without-building \
     -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=$UDID" -destination-timeout 900 \
     -parallel-testing-enabled NO -only-testing:"EssaiUITests/EssaiUITests/$TEST" -resultBundlePath "$B/resultat.xcresult" > "$J" 2>&1 &
   P=$!; bash guet.sh "$B/direct" "$S" & GUET=$!
-  for i in $(seq 1 420); do kill -0 $P 2>/dev/null || break; sleep 5; done
+  PATIENCE=30; [ "$VERSION" -ge 26 ] && PATIENCE=48
+  for i in $(seq 1 420); do
+    kill -0 $P 2>/dev/null || break
+    [ $i = $PATIENCE ] && [ ! -f "$B/direct/releve.txt" ] && { echo "ARRÊT : aucun relevé après $((PATIENCE * 5)) secondes" >> "$J"; kill -INT $P; sleep 8; kill -KILL $P 2>/dev/null; }
+    sleep 5
+  done
   kill -0 $P 2>/dev/null && { echo "ARRÊT : 35 minutes dépassées" >> "$J"; kill -INT $P; }
   wait $P; dit "$E : code du test $?, charge $(charge)"; kill $GUET 2>/dev/null
+  [ -f "$B/direct/releve.txt" ] && break
+  cp "$J" "$B/journal-lancement-$LANCEMENT.txt"; dit "$E : le programme de test n'a pas commencé (lancement $LANCEMENT), simulateur redémarré"
+  [ $LANCEMENT -lt 5 ] && { eteint; demarre; calme 40 20; }
+  done
   if [ ! -f "$B/direct/releve.txt" ]; then
     xcrun xcresulttool export attachments --path "$B/resultat.xcresult" --output-path "$B/pieces" >> "$J" 2>&1
     python3 ranger.py "$B/pieces" "$S"
