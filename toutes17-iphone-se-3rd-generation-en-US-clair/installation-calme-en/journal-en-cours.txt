@@ -1,10 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=3E7D12F4-3D5C-47BD-AABA-EB850EE61290" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes17-iphone-se-3rd-generation-en-US-clair/installation-calme-en/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:3E7D12F4-3D5C-47BD-AABA-EB850EE61290, OS:17.5, name:essai-toutes17-iphone-se-3rd-generation-en-US-clair }
-{ platform:iOS Simulator, arch:x86_64, id:3E7D12F4-3D5C-47BD-AABA-EB850EE61290, OS:17.5, name:essai-toutes17-iphone-se-3rd-generation-en-US-clair }
-2026-12-24 22:00:42.462041+0000 EssaiUITests-Runner[29599:81599] [Default] Running tests...
+    t =     0.77s Open com.apple.mobilesafari
+    t =     0.77s     Launch com.apple.mobilesafari
+    t =     1.71s         Setting up automation session
+    t =     5.76s Find the Application 'com.apple.mobilesafari'
+    t =     6.52s Opening default application for URL https://www.fooddashy.com/en
+    t =     8.88s Find the Application 'com.apple.mobilesafari'
+    t =    11.31s Find the Application 'com.apple.mobilesafari'
+    t =    13.55s Find the Application 'com.apple.mobilesafari'
+    t =    13.78s Requesting snapshot of accessibility hierarchy for app with pid 29672
+    t =    14.15s Requesting snapshot of accessibility hierarchy for app with pid 29672
+    t =    14.22s Find the Application 'com.apple.mobilesafari'
+NOTE [  14 s] barre de Safari : « Tabs » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
+NOTE [  14 s] barre de Safari : « Show Bookmarks » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
+NOTE [  14 s] barre de Safari : « Share » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
+NOTE [  14 s] barre de Safari : « Forward » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
+NOTE [  14 s] barre de Safari : « Back » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
+NOTE [  14 s] barre de Safari : « refresh » id=ReloadButton x=322.0 y=587.5 l=18.0 h=20.0 milieu=331.0
+NOTE [  14 s] barre de Safari : « Address » id=TabBarItemTitle x=120.5 y=587.0 l=134.5 h=20.5 milieu=187.8
+NOTE [  14 s] barre de Safari : « Page Settings » id=PageFormatMenuButton x=22.0 y=574.5 l=50.5 h=45.5 milieu=47.2
+NOTE [  14 s] barre de l'app : « Confirm » id= x=16.0 y=640.0 l=343.0 h=48.0 milieu=187.5
+NOTE [  14 s] barre de l'app : « Enter your city or country » id= x=16.0 y=578.0 l=343.0 h=50.0 milieu=187.5
+NOTE [  14 s] barre de l'app : « Surprise me » id= x=231.0 y=522.0 l=119.0 h=38.0 milieu=290.5
+NOTE [  14 s] barre de l'app : « A specific dish » id= x=116.0 y=522.0 l=108.0 h=38.0 milieu=170.0
+NOTE [  14 s] barre de l'app : « By country » id= x=25.0 y=522.0 l=84.0 h=38.0 milieu=67.0
+NOTE [  14 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  14 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  14 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    14.31s Find the Application 'com.apple.mobilesafari'
+    t =    15.23s Find the Application 'com.apple.mobilesafari'
+NOTE [  15 s] installer : « Install » dans Safari id= type=9 x=33.0 y=158.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
+    t =    15.34s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 176.0)
+    t =    15.34s     Find the Application 'com.apple.mobilesafari'
+    t =    15.37s     Check for interrupting elements affecting "Safari" Application
+    t =    15.41s     Synthesize event
+    t =    15.42s         Find the Application 'com.apple.mobilesafari'
+    t =    15.45s         Find the Application 'com.apple.mobilesafari'
+    t =    15.51s         Find the Application 'com.apple.mobilesafari'
+    t =    15.95s Find the Application 'com.apple.mobilesafari'
+    t =    16.45s Requesting snapshot of accessibility hierarchy for app with pid 29672
+    t =    17.04s Requesting snapshot of accessibility hierarchy for app with pid 29672
+    t =    17.16s Find the Application 'com.apple.mobilesafari'
+NOTE [  17 s] ÉTAPE 1 DU GUIDE : Food Dashy — What should I eat? | Install Food Dashy, web dialog | banner | Step 1 of 4 | Step 2 of 4 | Step 3 of 4 | Step 4 of 4 | Done | Vertical scroll bar, 2 pages | Tap “Share” | . | It's the square with an arrow, at the bottom of the screen. | Choose language |
+    t =    17.36s Find the Application 'com.apple.mobilesafari'
+    t =    17.66s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 525.0)
+    t =    17.66s     Find the Application 'com.apple.mobilesafari'
+    t =    17.74s     Check for interrupting elements affecting "Safari" Application
+    t =    17.80s     Synthesize event
+    t =    17.81s         Find the Application 'com.apple.mobilesafari'
+    t =    17.86s         Find the Application 'com.apple.mobilesafari'
+    t =    17.92s         Find the Application 'com.apple.mobilesafari'
+    t =    20.10s Find the Application 'com.apple.mobilesafari'
+NOTE [  20 s] ÉTAPE 2 DU GUIDE : Food Dashy — What should I eat? | Install Food Dashy, web dialog | banner | Step 1 of 4 | Step 2 of 4 | Step 3 of 4 | Step 4 of 4 | Done | Vertical scroll bar, 2 pages | Tap “Share” | . | It's the square with an arrow, at the bottom of the screen. | Choose language |
+    t =    20.29s Find the Application 'com.apple.mobilesafari'
+    t =    20.52s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 525.0)
+    t =    20.52s     Find the Application 'com.apple.mobilesafari'
+    t =    20.57s     Check for interrupting elements affecting "Safari" Application
+    t =    20.62s     Synthesize event
+    t =    20.63s         Find the Application 'com.apple.mobilesafari'
+    t =    20.67s         Find the Application 'com.apple.mobilesafari'
+    t =    20.71s         Find the Application 'com.apple.mobilesafari'
