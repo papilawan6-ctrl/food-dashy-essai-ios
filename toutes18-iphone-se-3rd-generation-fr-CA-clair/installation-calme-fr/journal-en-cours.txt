@@ -1,25 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=0653C259-0E66-4EA6-9D42-B255E972EA9E" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes18-iphone-se-3rd-generation-fr-CA-clair/installation-calme-fr/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:0653C259-0E66-4EA6-9D42-B255E972EA9E, OS:18.6, name:essai-toutes18-iphone-se-3rd-generation-fr-CA-clair }
-{ platform:iOS Simulator, arch:x86_64, id:0653C259-0E66-4EA6-9D42-B255E972EA9E, OS:18.6, name:essai-toutes18-iphone-se-3rd-generation-fr-CA-clair }
-2026-12-24 18:11:48.004475+0000 EssaiUITests-Runner[95776:480463] [Default] Running tests...
-2026-12-24 18:11:48.040435+0000 EssaiUITests-Runner[95776:481108] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
-2026-12-24 18:11:48.083733+0000 EssaiUITests-Runner[95776:481108] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-24 18:11:53.776.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-24 18:11:53.777.
-Test Suite 'EssaiUITests' started at 2026-12-24 18:11:53.778.
-Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
-    t =     0.00s Start Test at 2026-12-24 18:11:53.779
-    t =     0.57s Set Up
-    t =     0.58s Find the Application 'com.apple.springboard'
-NOTE [   1 s] attente des animations retirée : oui
-NOTE [   1 s] iOS 18.6 ; écran 375 x 667 ; app fr ; début 2026-12-24T18:11:53Z
-    t =     0.82s Open com.apple.mobilesafari
-    t =     0.82s     Launch com.apple.mobilesafari
-    t =     3.91s         Setting up automation session
+    t =    19.49s     Find the Application 'com.apple.mobilesafari'
+    t =    19.52s     Check for interrupting elements affecting "Safari" Application
+    t =    19.59s     Synthesize event
+    t =    19.59s         Find the Application 'com.apple.mobilesafari'
+    t =    19.68s         Find the Application 'com.apple.mobilesafari'
+    t =    19.72s         Find the Application 'com.apple.mobilesafari'
+    t =    20.19s Find the Application 'com.apple.mobilesafari'
+    t =    21.34s Find the Application 'com.apple.mobilesafari'
+    t =    21.55s Requesting snapshot of accessibility hierarchy for app with pid 96422
+    t =    22.15s Requesting snapshot of accessibility hierarchy for app with pid 96422
+    t =    22.22s Find the Application 'com.apple.mobilesafari'
+NOTE [  22 s] ÉTAPE 1 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, message Web | Touchez « Partager ». Le carré avec une flèche, tout en bas de Safari. | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout en bas de Saf
+    t =    22.32s Find the Application 'com.apple.mobilesafari'
+    t =    22.45s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 525.0)
+    t =    22.45s     Find the Application 'com.apple.mobilesafari'
+    t =    22.49s     Check for interrupting elements affecting "Safari" Application
+    t =    22.57s     Synthesize event
+    t =    22.58s         Find the Application 'com.apple.mobilesafari'
+    t =    22.61s         Find the Application 'com.apple.mobilesafari'
+    t =    22.66s         Find the Application 'com.apple.mobilesafari'
+    t =    24.87s Find the Application 'com.apple.mobilesafari'
+NOTE [  25 s] ÉTAPE 2 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, message Web | Touchez « Partager ». Le carré avec une flèche, tout en bas de Safari. | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout en bas de Saf
+    t =    25.27s Find the Application 'com.apple.mobilesafari'
+    t =    25.57s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 525.0)
+    t =    25.57s     Find the Application 'com.apple.mobilesafari'
+    t =    25.59s     Check for interrupting elements affecting "Safari" Application
+    t =    25.66s     Synthesize event
+    t =    25.66s         Find the Application 'com.apple.mobilesafari'
+    t =    25.69s         Find the Application 'com.apple.mobilesafari'
+    t =    25.74s         Find the Application 'com.apple.mobilesafari'
+    t =    27.87s Find the Application 'com.apple.mobilesafari'
+NOTE [  28 s] ÉTAPE 3 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, message Web | Touchez « Partager ». Le carré avec une flèche, tout en bas de Safari. | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout en bas de Saf
+    t =    28.00s Find the Application 'com.apple.mobilesafari'
+    t =    28.12s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 525.0)
+    t =    28.12s     Find the Application 'com.apple.mobilesafari'
+    t =    28.15s     Check for interrupting elements affecting "Safari" Application
+    t =    28.19s     Synthesize event
+    t =    28.20s         Find the Application 'com.apple.mobilesafari'
+    t =    28.23s         Find the Application 'com.apple.mobilesafari'
+    t =    28.28s         Find the Application 'com.apple.mobilesafari'
+    t =    30.42s Find the Application 'com.apple.mobilesafari'
+NOTE [  31 s] ÉTAPE 4 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, message Web | Touchez « Partager ». Le carré avec une flèche, tout en bas de Safari. | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout en bas de Saf
+    t =    30.62s Find the Application 'com.apple.mobilesafari'
+    t =    30.72s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 525.0)
+    t =    30.72s     Find the Application 'com.apple.mobilesafari'
+    t =    30.76s     Check for interrupting elements affecting "Safari" Application
+    t =    30.80s     Synthesize event
+    t =    30.80s         Find the Application 'com.apple.mobilesafari'
+    t =    30.85s         Find the Application 'com.apple.mobilesafari'
+    t =    30.88s         Find the Application 'com.apple.mobilesafari'
+    t =    32.97s Find the Application 'com.apple.mobilesafari'
+NOTE [  33 s] ÉTAPE 5 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, message Web | Touchez « Partager ». Le carré avec une flèche, tout en bas de Safari. | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout en bas de Saf
+    t =    33.09s Find the Application 'com.apple.mobilesafari'
+    t =    33.21s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 525.0)
+    t =    33.21s     Find the Application 'com.apple.mobilesafari'
+    t =    33.24s     Check for interrupting elements affecting "Safari" Application
+    t =    33.28s     Synthesize event
+    t =    33.28s         Find the Application 'com.apple.mobilesafari'
+    t =    33.31s         Find the Application 'com.apple.mobilesafari'
+    t =    33.35s         Find the Application 'com.apple.mobilesafari'
