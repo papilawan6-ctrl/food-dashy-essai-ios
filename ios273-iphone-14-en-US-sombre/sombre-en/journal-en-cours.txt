@@ -4,3 +4,26 @@ Command line invocation:
 Writing result bundle at path:
 	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios273-iphone-14-en-US-sombre/sombre-en/resultat.xcresult
 
+2026-12-24 06:24:30.480858+0000 EssaiUITests-Runner[39588:106830] [Default] Running tests...
+objc[39588]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.9C746g/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Accessib
+objc[39588]: Class AXSpringBoardUtilities is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.9C746g/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBun
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 06:24:39.818.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 06:24:39.820.
+Test Suite 'EssaiUITests' started at 2026-12-24 06:24:39.821.
+Test Case '-[EssaiUITests.EssaiUITests testSombre]' started.
+    t =     0.00s Start Test at 2026-12-24 06:24:39.824
+    t =     1.07s Set Up
+    t =     1.07s Find the Application 'com.apple.springboard'
+NOTE [   2 s] attente des animations retirée : oui
+NOTE [   2 s] SOMBRE : iOS 27.3 ; app en ; début 2026-12-24T06:24:39Z
+    t =     1.55s Open com.apple.mobilesafari
+    t =     1.55s     Launch com.apple.mobilesafari
+    t =     2.06s         Setting up automation session
+    t =     8.57s Find the Application 'com.apple.mobilesafari'
+    t =    10.16s Opening default application for URL https://www.fooddashy.com/en
+    t =    12.56s Find the Application 'com.apple.mobilesafari'
+    t =    14.98s Find the Application 'com.apple.mobilesafari'
+    t =    17.11s Find the Application 'com.apple.mobilesafari'
+    t =    19.28s Find the Application 'com.apple.mobilesafari'
+    t =    22.85s Find the Application 'com.apple.mobilesafari'
