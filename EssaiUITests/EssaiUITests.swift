@@ -451,8 +451,9 @@ final class EssaiUITests: XCTestCase {
         }
         for (sens, orientation) in [("gauche", UIDeviceOrientation.landscapeLeft), ("droite", .landscapeRight)] {
             XCUIDevice.shared.orientation = orientation; attends(5)
-            for (nom, chemin) in [("accueil", ""), ("connexion", "/connexion"), ("guide", "/guide")] {
-                if !ouvre("/\(langue)\(chemin)", jusqua: ["Food Dashy"], attente: 90, identique: true) { note("NON S9 \(nom) : page absente") }
+            // Un mot propre à chaque page : « Food Dashy » est sur toutes, et l'accueil était photographié à la place des deux autres (passages 34 et 42).
+            for (nom, chemin, signe) in [("accueil", "", [m.installer]), ("connexion", "/connexion", ["Forgot your password?"]), ("guide", "/guide", ["Back to suggestions", "Guide & FAQ"])] {
+                if !ouvre("/\(langue)\(chemin)", jusqua: signe, attente: 90, identique: true) { note("NON S9 \(nom) : page absente") }
                 attends(2); garde("couche-\(sens)-\(nom)", arbre: sens == "gauche" ? [safari] : [])
                 let cadreSafari = safari.frame
                 let page = vue(safari).filter { $0.page && !$0.label.isEmpty && $0.cadre.width > 1 && $0.cadre.width < cadreSafari.width * 0.9 && $0.cadre.midY > 0 && $0.cadre.midY < cadreSafari.height }
