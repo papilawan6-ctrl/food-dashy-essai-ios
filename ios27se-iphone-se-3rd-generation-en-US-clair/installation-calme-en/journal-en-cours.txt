@@ -1,21 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_27.2.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=0DC3D7C9-D5B8-481E-97D9-2E3924ECAAC0" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios27se-iphone-se-3rd-generation-en-US-clair/installation-calme-en/resultat.xcresult
-
-2026-12-24 05:32:21.324745+0000 EssaiUITests-Runner[39794:108167] [Default] Running tests...
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-24 05:32:32.008.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-24 05:32:32.009.
-Test Suite 'EssaiUITests' started at 2026-12-24 05:32:32.010.
-Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
-    t =     0.07s Start Test at 2026-12-24 05:32:32.076
-objc[39794]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.JxznlZ/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Access
-    t =     0.91s Set Up
-    t =     0.91s Find the Application 'com.apple.springboard'
-NOTE [   2 s] attente des animations retirée : oui
-NOTE [   2 s] iOS 27.2 ; écran 375 x 667 ; app en ; début 2026-12-24T05:32:31Z
-    t =     1.50s Open com.apple.mobilesafari
-    t =     1.50s     Launch com.apple.mobilesafari
-    t =     2.16s         Setting up automation session
+    t =    41.30s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 527.0)
+    t =    41.30s     Find the Application 'com.apple.mobilesafari'
+    t =    41.34s     Check for interrupting elements affecting "Safari" Application
+    t =    41.39s     Synthesize event
+    t =    41.40s         Find the Application 'com.apple.mobilesafari'
+    t =    41.45s         Find the Application 'com.apple.mobilesafari'
+    t =    41.51s         Find the Application 'com.apple.mobilesafari'
+    t =    43.67s Find the Application 'com.apple.mobilesafari'
+    t =    43.77s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 527.0)
+    t =    43.77s     Find the Application 'com.apple.mobilesafari'
+    t =    43.84s     Check for interrupting elements affecting "Safari" Application
+    t =    43.90s     Synthesize event
+    t =    43.91s         Find the Application 'com.apple.mobilesafari'
+    t =    43.96s         Find the Application 'com.apple.mobilesafari'
+    t =    43.99s         Find the Application 'com.apple.mobilesafari'
+    t =    46.20s Find the Application 'com.apple.mobilesafari'
+    t =    47.15s Find the Application 'com.apple.mobilesafari'
+NOTE [  48 s] je-le-fais : « I'm ready » dans Safari id= type=9 x=128.0 y=501.0 l=231.0 h=52.0 milieu=243.5 ; visible sans glisser
+    t =    47.30s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (243.5, 527.0)
+    t =    47.31s     Find the Application 'com.apple.mobilesafari'
+    t =    47.34s     Check for interrupting elements affecting "Safari" Application
+    t =    47.37s     Synthesize event
+    t =    47.38s         Find the Application 'com.apple.mobilesafari'
+    t =    47.40s         Find the Application 'com.apple.mobilesafari'
+    t =    47.45s         Find the Application 'com.apple.mobilesafari'
+    t =    47.78s Find the Application 'com.apple.mobilesafari'
+    t =    50.61s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =    52.49s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =    52.57s Find the Application 'com.apple.mobilesafari'
+NOTE [  53 s] bouton du bas : « Back » id=BackButton x=34.0 y=585.0 l=48.0 h=48.0 milieu=58.0
+NOTE [  53 s] bouton du bas : « Page Menu » id=MoreMenuButton x=90.0 y=585.0 l=48.0 h=48.0 milieu=114.0
+NOTE [  53 s] bouton du bas : « refresh » id=ReloadButton x=254.0 y=598.0 l=18.0 h=22.0 milieu=263.0
+NOTE [  53 s] bouton du bas : « Tabs » id=TabOverviewButton x=293.0 y=585.0 l=48.0 h=48.0 milieu=317.0
+NOTE [  53 s] OK S3 : flèche à x=114.7, bouton « Page Menu » à x=114.0, écart 0.7 points (6 au plus)
+    t =    52.69s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (114.7, 609.0)
+    t =    52.69s     Find the Application 'com.apple.mobilesafari'
+    t =    52.73s     Check for interrupting elements affecting "Safari" Application
+    t =    52.78s     Synthesize event
+    t =    52.79s         Find the Application 'com.apple.mobilesafari'
+    t =    52.84s         Find the Application 'com.apple.mobilesafari'
+    t =    52.88s         Find the Application 'com.apple.mobilesafari'
+    t =    55.84s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =    57.57s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =    57.68s Find the Application 'com.apple.mobilesafari'
+    t =    58.61s Find the Application 'com.apple.mobilesafari'
+    t =    58.70s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =    59.69s Requesting snapshot of accessibility hierarchy for app with pid 40202
+NOTE [  60 s] partager : « Share » dans Safari id=ShareButton type=9 x=90.0 y=123.0 l=250.0 h=42.0 milieu=215.0 ; visible sans glisser
+    t =    59.77s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (215.0, 144.0)
+    t =    59.78s     Find the Application 'com.apple.mobilesafari'
+    t =    59.82s     Check for interrupting elements affecting "Safari" Application
+    t =    59.88s     Synthesize event
+    t =    59.89s         Find the Application 'com.apple.mobilesafari'
+    t =    59.97s         Find the Application 'com.apple.mobilesafari'
+    t =    60.04s         Find the Application 'com.apple.mobilesafari'
+    t =    60.45s Find the Application 'com.apple.mobilesafari'
+    t =    63.68s Find the Application 'com.apple.mobilesafari'
+    t =    63.83s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =    67.52s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =    69.21s Find the Application 'com.apple.mobilesafari'
