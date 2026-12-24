@@ -52,7 +52,7 @@ calme() {
 # « Calme » : animations et transparence réduites dans les réglages d'accessibilité. Moins de travail pour le Mac, mêmes places à l'écran.
 # Le système ne lit ces réglages qu'au démarrage : le simulateur est redémarré quand ils changent.
 regle() { for r in ReduceMotionEnabled EnhancedBackgroundContrastEnabled; do xcrun simctl spawn "$UDID" defaults write com.apple.Accessibility $r -int $1; done; ACTUEL=$1; }
-calme 40 40; case $ESSAIS in installation-calme*) regle 1;; *) regle 0;; esac; eteint; demarre; calme 40 20
+calme 40 40; case $ESSAIS in installation-calme*|sombre*) regle 1;; *) regle 0;; esac; eteint; demarre; calme 40 20
 
 # Un essai après l'autre, chacun avec ses images : si l'un se bloque (35 minutes au plus), les images des autres restent.
 for E in ${ESSAIS//,/ }; do
@@ -61,7 +61,7 @@ for E in ${ESSAIS//,/ }; do
     installation) TEST=testInstallation;;
     installation-calme) TEST=testInstallation CALMES=1;; # animations et transparence réduites
     pages) TEST=testPages;;
-    sombre) TEST=testSombre;;
+    sombre) TEST=testSombre CALMES=1;; # le guide animé étouffe ces Mac sans carte graphique : il est perdu dès l'ouverture (passages 10, 13, 20, 21, 23)
     champs) TEST=testChamps;;
     *) dit "essai inconnu : $ESSAI"; continue;;
   esac

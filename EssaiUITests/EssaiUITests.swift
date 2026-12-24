@@ -371,7 +371,7 @@ final class EssaiUITests: XCTestCase {
         // Vu au passage 20 : un bandeau sombre de 140 points en haut de la page, « Try Adaptive Dark Mode for All Websites », avec « Not Now » et
         // « Try Adaptive Dark Mode ». Il ne vient que sur les sites qui ne déclarent pas leur color-scheme.
         let essayer = ["Try Adaptive Dark Mode", "Try", "Essayer", "Probar", "تجربة"]
-        let bandeau = vue(safari).contains { !$0.page && $0.id == "AutoDarkModeSuggestionBanner" } || trouve(essayer, .telephone, parmi: vue(safari)) != nil
+        let bandeau = vueDecrite(safari).contains { !$0.page && $0.id == "AutoDarkModeSuggestionBanner" }
         note("S7 : Safari \(bandeau ? "PROPOSE" : "ne propose pas") son mode sombre adaptatif")
         if touche("essayer", essayer, .telephone, attente: 20, voisin: false) { attends(6); garde("accueil-apres", arbre: [safari]) } else { note("S7 : aucune proposition de Safari après 20 secondes") }
         guard touche("installer", [m.installer], .page) else { return }
