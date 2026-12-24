@@ -1,60 +1,60 @@
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-24 20:42:35.827.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-24 20:42:35.828.
-Test Suite 'EssaiUITests' started at 2026-12-24 20:42:35.828.
-Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
-    t =     0.00s Start Test at 2026-12-24 20:42:35.828
-    t =     0.47s Set Up
-    t =     0.47s Find the Application 'com.apple.springboard'
-NOTE [   1 s] attente des animations retirée : oui
-NOTE [   1 s] iOS 17.5 ; écran 375 x 667 ; app fr ; début 2026-12-24T20:42:35Z
-    t =     0.64s Open com.apple.mobilesafari
-    t =     0.64s     Launch com.apple.mobilesafari
-    t =     1.66s         Setting up automation session
-    t =     5.79s Find the Application 'com.apple.mobilesafari'
-    t =     6.09s Ignoring failure to get hierarchy for remote element in process 50681 (Error getting main window kAXErrorServerNotFound)
-    t =     6.67s Opening default application for URL https://www.fooddashy.com/fr
-    t =     9.08s Find the Application 'com.apple.mobilesafari'
-    t =    12.11s Find the Application 'com.apple.mobilesafari'
-    t =    14.45s Find the Application 'com.apple.mobilesafari'
-    t =    14.68s Requesting snapshot of accessibility hierarchy for app with pid 50676
-    t =    16.19s Requesting snapshot of accessibility hierarchy for app with pid 50676
-    t =    16.29s Find the Application 'com.apple.mobilesafari'
-NOTE [  16 s] barre de Safari : « Onglets » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
-NOTE [  16 s] barre de Safari : « Afficher les signets » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
-NOTE [  16 s] barre de Safari : « Partager » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
-NOTE [  16 s] barre de Safari : « Suivant » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
-NOTE [  16 s] barre de Safari : « Retour » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
-NOTE [  16 s] barre de Safari : « actualiser » id=ReloadButton x=322.0 y=587.5 l=18.0 h=20.0 milieu=331.0
-NOTE [  16 s] barre de Safari : « Adresse » id=TabBarItemTitle x=120.5 y=587.0 l=134.5 h=20.5 milieu=187.8
-NOTE [  17 s] barre de Safari : « Réglages de la page » id=PageFormatMenuButton x=22.0 y=574.5 l=50.5 h=45.5 milieu=47.2
-NOTE [  17 s] barre de l'app : « Saisissez votre ville ou pays » id= x=16.0 y=630.0 l=343.0 h=50.0 milieu=187.5
-NOTE [  17 s] barre de l'app : « Surprends-moi » id= x=213.0 y=574.0 l=137.0 h=38.0 milieu=281.5
-NOTE [  17 s] barre de l'app : « Un plat précis » id= x=104.0 y=574.0 l=103.0 h=38.0 milieu=155.5
-NOTE [  17 s] barre de l'app : « Par pays » id= x=25.0 y=574.0 l=72.0 h=38.0 milieu=61.0
-NOTE [  17 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
-NOTE [  17 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
-NOTE [  17 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
-    t =    16.44s Find the Application 'com.apple.mobilesafari'
-    t =    17.39s Find the Application 'com.apple.mobilesafari'
-NOTE [  18 s] installer : « Installer » dans Safari id= type=9 x=33.0 y=170.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
-    t =    17.53s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 188.0)
-    t =    17.53s     Find the Application 'com.apple.mobilesafari'
-    t =    17.60s     Check for interrupting elements affecting "Safari" Application
-    t =    17.66s     Synthesize event
-    t =    17.67s         Find the Application 'com.apple.mobilesafari'
-    t =    17.75s         Find the Application 'com.apple.mobilesafari'
-    t =    17.80s         Find the Application 'com.apple.mobilesafari'
-    t =    18.30s Find the Application 'com.apple.mobilesafari'
-    t =    18.76s Requesting snapshot of accessibility hierarchy for app with pid 50676
-    t =    19.21s Requesting snapshot of accessibility hierarchy for app with pid 50676
-    t =    19.29s Find the Application 'com.apple.mobilesafari'
-NOTE [  19 s] ÉTAPE 1 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, message Web | Étape 1 sur 4 | Étape 2 sur 4 | Étape 3 sur 4 | Étape 4 sur 4 | Terminé | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout en bas de Sa
-    t =    19.40s Find the Application 'com.apple.mobilesafari'
-    t =    19.51s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 525.0)
-    t =    19.51s     Find the Application 'com.apple.mobilesafari'
-    t =    19.54s     Check for interrupting elements affecting "Safari" Application
-    t =    19.58s     Synthesize event
-    t =    19.58s         Find the Application 'com.apple.mobilesafari'
-    t =    19.61s         Find the Application 'com.apple.mobilesafari'
-    t =    19.65s         Find the Application 'com.apple.mobilesafari'
+    t =    25.15s         Find the Application 'com.apple.mobilesafari'
+    t =    27.27s Find the Application 'com.apple.mobilesafari'
+NOTE [  28 s] ÉTAPE 4 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, message Web | bannière | Étape 1 sur 4 | Étape 2 sur 4 | Étape 3 sur 4 | Étape 4 sur 4 | Terminé | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout e
+    t =    27.49s Find the Application 'com.apple.mobilesafari'
+    t =    27.66s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 525.0)
+    t =    27.66s     Find the Application 'com.apple.mobilesafari'
+    t =    27.69s     Check for interrupting elements affecting "Safari" Application
+    t =    27.74s     Synthesize event
+    t =    27.75s         Find the Application 'com.apple.mobilesafari'
+    t =    27.81s         Find the Application 'com.apple.mobilesafari'
+    t =    27.87s         Find the Application 'com.apple.mobilesafari'
+    t =    29.98s Find the Application 'com.apple.mobilesafari'
+NOTE [  30 s] ÉTAPE 5 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, message Web | bannière | Étape 1 sur 4 | Étape 2 sur 4 | Étape 3 sur 4 | Étape 4 sur 4 | Terminé | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout e
+    t =    30.13s Find the Application 'com.apple.mobilesafari'
+    t =    30.29s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 525.0)
+    t =    30.29s     Find the Application 'com.apple.mobilesafari'
+    t =    30.34s     Check for interrupting elements affecting "Safari" Application
+    t =    30.39s     Synthesize event
+    t =    30.40s         Find the Application 'com.apple.mobilesafari'
+    t =    30.45s         Find the Application 'com.apple.mobilesafari'
+    t =    30.50s         Find the Application 'com.apple.mobilesafari'
+    t =    32.63s Find the Application 'com.apple.mobilesafari'
+NOTE [  33 s] ÉTAPE 6 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, message Web | bannière | Étape 1 sur 4 | Étape 2 sur 4 | Étape 3 sur 4 | Étape 4 sur 4 | Terminé | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout e
+    t =    32.82s Find the Application 'com.apple.mobilesafari'
+    t =    33.83s Find the Application 'com.apple.mobilesafari'
+NOTE [  34 s] je-le-fais : « Je le fais » dans Safari id= type=9 x=128.0 y=499.0 l=231.0 h=52.0 milieu=243.5 ; visible sans glisser
+    t =    33.99s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (243.5, 525.0)
+    t =    33.99s     Find the Application 'com.apple.mobilesafari'
+    t =    34.05s     Check for interrupting elements affecting "Safari" Application
+    t =    34.13s     Synthesize event
+    t =    34.14s         Find the Application 'com.apple.mobilesafari'
+    t =    34.18s         Find the Application 'com.apple.mobilesafari'
+    t =    34.26s         Find the Application 'com.apple.mobilesafari'
+    t =    34.61s Find the Application 'com.apple.mobilesafari'
+    t =    37.29s Requesting snapshot of accessibility hierarchy for app with pid 50676
+    t =    37.56s Requesting snapshot of accessibility hierarchy for app with pid 50676
+    t =    37.60s Find the Application 'com.apple.mobilesafari'
+NOTE [  38 s] bouton du bas : « Retour » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
+NOTE [  38 s] bouton du bas : « Réglages de la page » id=PageFormatMenuButton x=22.0 y=574.5 l=50.5 h=45.5 milieu=47.2
+NOTE [  38 s] bouton du bas : « Suivant » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
+NOTE [  38 s] bouton du bas : « Partager » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
+NOTE [  38 s] bouton du bas : « Afficher les signets » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
+NOTE [  38 s] bouton du bas : « actualiser » id=ReloadButton x=322.0 y=587.5 l=18.0 h=20.0 milieu=331.0
+NOTE [  38 s] bouton du bas : « Onglets » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
+NOTE [  38 s] OK S3 : flèche à x=187.5, bouton « Partager » à x=187.5, écart 0.0 points (6 au plus)
+    t =    37.66s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
+    t =    37.66s     Find the Application 'com.apple.mobilesafari'
+    t =    37.68s     Check for interrupting elements affecting "Safari" Application
+    t =    37.71s     Synthesize event
+    t =    37.71s         Find the Application 'com.apple.mobilesafari'
+    t =    37.73s         Find the Application 'com.apple.mobilesafari'
+    t =    37.76s         Find the Application 'com.apple.mobilesafari'
+    t =    40.65s Requesting snapshot of accessibility hierarchy for app with pid 50676
+    t =    41.42s Requesting snapshot of accessibility hierarchy for app with pid 50676
+    t =    41.53s Find the Application 'com.apple.mobilesafari'
+    t =    42.66s Find the Application 'com.apple.mobilesafari'
+    t =    42.80s Requesting snapshot of accessibility hierarchy for app with pid 50676
+    t =    43.39s Requesting snapshot of accessibility hierarchy for app with pid 50676
+    t =    43.51s Find the Application 'com.apple.springboard'
+    t =    44.61s Find the Application 'com.apple.mobilesafari'
