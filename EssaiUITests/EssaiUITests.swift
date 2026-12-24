@@ -12,6 +12,22 @@ final class EssaiUITests: XCTestCase {
     var releve: [String] = []
     var ecran = CGRect.zero
 
+    // Avant chaque geste, l'outil d'Apple attend jusqu'à une minute que l'écran ne bouge plus. Le guide bouge sans fin : cette attente est
+    // retirée (même procédé que WebDriverAgent). Le robot attend déjà lui-même de voir ce qu'il cherche.
+    static let sansAttente: Bool = {
+        #if canImport(ObjectiveC)
+        guard let classe = NSClassFromString("XCUIApplicationProcess") else { return false }
+        var fait = false
+        let rien1: @convention(block) (AnyObject, Bool) -> Void = { _, _ in }
+        let rien2: @convention(block) (AnyObject, Bool, Bool) -> Void = { _, _, _ in }
+        if let m = class_getInstanceMethod(classe, NSSelectorFromString("waitForQuiescenceIncludingAnimationsIdle:")) { method_setImplementation(m, imp_implementationWithBlock(rien1)); fait = true }
+        if let m = class_getInstanceMethod(classe, NSSelectorFromString("waitForQuiescenceIncludingAnimationsIdle:isPreEvent:")) { method_setImplementation(m, imp_implementationWithBlock(rien2)); fait = true }
+        return fait
+        #else
+        return false
+        #endif
+    }()
+
     private func variable(_ nom: String, _ defaut: String) -> String { ProcessInfo.processInfo.environment[nom] ?? defaut }
     lazy var langue = variable("LANGUE_APP", "en")
     lazy var site = variable("SITE", "https://www.fooddashy.com")
@@ -88,20 +104,33 @@ final class EssaiUITests: XCTestCase {
     }
 
     // ── Agir et noter ──
+    // Un programme du simulateur peut écrire sur le disque du Mac : chaque image et chaque note y sont déposées tout de suite. Si le Mac
+    // lâche au milieu de l'essai (vu au passage 2), tout ce qui précède est déjà là.
+    lazy var dossier = variable("DOSSIER", "")
+    @discardableResult
+    func depose(_ nom: String, _ donnees: Data) -> Bool {
+        guard !dossier.isEmpty else { return false }
+        do { try donnees.write(to: URL(fileURLWithPath: dossier).appendingPathComponent(nom), options: .atomic); return true } catch { return false }
+    }
     func note(_ texte: String) {
         let ligne = String(format: "[%4.0f s] ", Date().timeIntervalSince(debut)) + texte
         releve.append(ligne); print("NOTE \(ligne)")
+        depose("releve.txt", Data((releve.joined(separator: "\n") + "\n").utf8))
     }
     func attends(_ secondes: TimeInterval) { Thread.sleep(forTimeInterval: secondes) }
     func cadre(_ f: CGRect) -> String { String(format: "x=%.1f y=%.1f l=%.1f h=%.1f milieu=%.1f", f.minX, f.minY, f.width, f.height, f.midX) }
 
     func garde(_ nom: String, arbre apps: [XCUIApplication] = []) {
         numero += 1
-        let image = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
-        image.name = String(format: "%02d-%@", numero, nom); image.lifetime = .keepAlways; add(image)
-        for app in apps {
-            let texte = XCTAttachment(string: app.debugDescription)
-            texte.name = String(format: "%02d-%@-arbre%@", numero, nom, app == bureau ? "-systeme" : ""); texte.lifetime = .keepAlways; add(texte)
+        let complet = String(format: "%02d-%@", numero, nom), capture = XCUIScreen.main.screenshot()
+        if !depose("\(complet).png", capture.pngRepresentation) {
+            let image = XCTAttachment(screenshot: capture); image.name = complet; image.lifetime = .keepAlways; add(image)
+        }
+        for app in apps where app.state != .notRunning {
+            let titre = "\(complet)-arbre\(app == bureau ? "-systeme" : "")", arbre = app.debugDescription
+            if !depose("\(titre).txt", Data(arbre.utf8)) {
+                let texte = XCTAttachment(string: arbre); texte.name = titre; texte.lifetime = .keepAlways; add(texte)
+            }
         }
     }
 
@@ -170,6 +199,7 @@ final class EssaiUITests: XCTestCase {
     }
 
     func ecris() {
+        guard dossier.isEmpty else { return }
         let texte = XCTAttachment(string: releve.joined(separator: "\n") + "\n"); texte.name = "00-releve"; texte.lifetime = .keepAlways; add(texte)
     }
 
@@ -177,6 +207,7 @@ final class EssaiUITests: XCTestCase {
     func testInstallation() {
         let m = mots[langue]!
         ecran = bureau.frame
+        note("attente des animations retirée : \(Self.sansAttente ? "oui" : "non")")
         let version = Int(UIDevice.current.systemVersion.split(separator: ".")[0]) ?? 0
         note("iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height)) ; app \(langue) ; début \(ISO8601DateFormatter().string(from: debut))")
         defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
@@ -248,6 +279,7 @@ final class EssaiUITests: XCTestCase {
     func testPages() {
         let onglets = mots[langue]!.onglets
         ecran = bureau.frame
+        note("attente des animations retirée : \(Self.sansAttente ? "oui" : "non")")
         note("PAGES : iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height)) ; app \(langue) ; début \(ISO8601DateFormatter().string(from: debut))")
         defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
         for (nom, chemin) in pages {
@@ -270,6 +302,7 @@ final class EssaiUITests: XCTestCase {
     func testSombre() {
         let m = mots[langue]!
         ecran = bureau.frame
+        note("attente des animations retirée : \(Self.sansAttente ? "oui" : "non")")
         note("SOMBRE : iOS \(UIDevice.current.systemVersion) ; app \(langue) ; début \(ISO8601DateFormatter().string(from: debut))")
         defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
         guard ouvre("/\(langue)", jusqua: [m.installer]) else { note("ABSENT bandeau"); garde("absent-bandeau", arbre: [safari, bureau]); return }

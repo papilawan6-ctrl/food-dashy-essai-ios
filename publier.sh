@@ -1,13 +1,21 @@
 #!/bin/bash
-# Range les images et les relevés dans une branche à part, une par passage. Le dossier du robot n'est pas touché.
-set -eu
-BRANCHE="resultats-$GITHUB_RUN_NUMBER-$1"
+# publier.sh <nom> : met à jour la branche des résultats de ce passage. Appelé toutes les minutes pendant les essais, puis une dernière fois :
+# si le Mac lâche, tout ce qui a déjà été vu est publié. Le dossier du robot n'est pas touché.
+set -u
+NOM=$1 BRANCHE="resultats-$GITHUB_RUN_NUMBER-$1" A="$RUNNER_TEMP/branche-$1"
 [ -d sortie ] || { echo "rien à publier"; exit 0; }
-git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-A="$RUNNER_TEMP/branche-$1"
-git worktree add -q --orphan -b "$BRANCHE" "$A"
-cp -R sortie/. "$A/"
-git -C "$A" add -A -f
-git -C "$A" commit -qm "Résultats du passage $GITHUB_RUN_NUMBER, $1"
-git -C "$A" push -q origin "$BRANCHE"
-echo "branche $BRANCHE publiée"
+# Images déposées par le test : passées en JPEG une seule fois ; notes et arbres recopiés.
+[ -d bruts ] && find bruts -path '*/direct/*' -type f | while read -r f; do
+  d="sortie/$(dirname "$(dirname "${f#bruts/}")")"; mkdir -p "$d"
+  case $f in
+    *.png) j="$d/$(basename "${f%.png}").jpg"; [ -f "$j" ] || sips -s format jpeg -s formatOptions 82 -Z 1500 "$f" --out "$j" > /dev/null 2>&1;;
+    *) cp "$f" "$d/";;
+  esac
+done
+if [ ! -d "$A" ]; then
+  git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+  git worktree add -q --orphan -b "$BRANCHE" "$A" || exit 1
+fi
+cp -R sortie/. "$A/"; git -C "$A" add -A -f
+git -C "$A" diff --cached --quiet || git -C "$A" commit -qm "Résultats du passage $GITHUB_RUN_NUMBER, $NOM"
+git -C "$A" push -q origin "$BRANCHE" && echo "$(date -u +%H:%M:%S) branche $BRANCHE à jour"

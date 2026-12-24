@@ -4,7 +4,7 @@ Un robot ouvre le site public https://www.fooddashy.com dans Safari, sur le simu
 
 Il sert à vérifier que le guide montre les bons boutons dans chaque version d'iOS, sur plusieurs tailles d'iPhone et dans quatre langues.
 
-- `configurations.txt` : les téléphones et les langues à essayer.
+- `configurations-26.txt`, `-27.txt`, `-273.txt` : les téléphones, les langues et les essais, par version d'iOS.
 - `EssaiUITests/EssaiUITests.swift` : le parcours.
 - `choisir.py`, `xcode.py` : prennent le système iOS et le Xcode les plus récents qui conviennent.
 - Résultats : une branche `resultats-<passage>-<version>` par passage.
