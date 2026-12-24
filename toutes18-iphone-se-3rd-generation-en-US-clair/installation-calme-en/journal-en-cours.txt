@@ -1,22 +1,3 @@
-NOTE [  46 s] bouton du bas : « refresh » id=ReloadButton x=322.0 y=587.5 l=18.0 h=20.0 milieu=331.0
-NOTE [  46 s] bouton du bas : « Tabs » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
-NOTE [  46 s] OK S3 : flèche à x=187.5, bouton « Share » à x=187.5, écart 0.0 points (6 au plus)
-    t =    45.65s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
-    t =    45.65s     Find the Application 'com.apple.mobilesafari'
-    t =    45.68s     Check for interrupting elements affecting "Safari" Application
-    t =    45.72s     Synthesize event
-    t =    45.72s         Find the Application 'com.apple.mobilesafari'
-    t =    45.75s         Find the Application 'com.apple.mobilesafari'
-    t =    45.78s         Find the Application 'com.apple.mobilesafari'
-    t =    48.76s Requesting snapshot of accessibility hierarchy for app with pid 30899
-    t =    49.98s Requesting snapshot of accessibility hierarchy for app with pid 30899
-    t =    50.12s Find the Application 'com.apple.mobilesafari'
-    t =    50.26s Find the Application 'com.apple.mobilesafari'
-    t =    51.20s Find the Application 'com.apple.mobilesafari'
-    t =    51.35s Requesting snapshot of accessibility hierarchy for app with pid 30899
-    t =    52.03s Requesting snapshot of accessibility hierarchy for app with pid 30899
-    t =    52.17s Press Application 'com.apple.mobilesafari'[0.50, 0.85] for 0.1 seconds, then drag to Application 'com.apple.mobilesafari'[0.50, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
-    t =    52.17s     Find the Application 'com.apple.mobilesafari'
     t =    52.24s     Check for interrupting elements affecting "Safari" Application
     t =    52.33s     Synthesize event
     t =    52.34s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +39,22 @@ NOTE [ 100 s] OK S5 : icône « Food Dashy »
     t =   100.14s     Find the "Food Dashy" Icon
     t =   100.27s     Check for interrupting elements affecting "Food Dashy" Icon
     t =   100.33s     Synthesize event
+NOTE [ 121 s] fin 2026-12-24T17:13:25Z
+    t =   120.84s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' passed (121.225 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 17:13:26.159.
+	 Executed 1 test, with 0 failures (0 unexpected) in 121.225 (121.226) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 17:13:26.159.
+	 Executed 1 test, with 0 failures (0 unexpected) in 121.225 (121.227) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 17:13:26.160.
+	 Executed 1 test, with 0 failures (0 unexpected) in 121.225 (121.230) seconds
+2026-12-24 17:13:27.432 xcodebuild[29101:79175] [MT] IDETestOperationsObserverDebug: 155.339 elapsed -- Testing started completed.
+2026-12-24 17:13:27.432 xcodebuild[29101:79175] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 17:13:27.432 xcodebuild[29101:79175] [MT] IDETestOperationsObserverDebug: 155.339 sec, +155.339 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes18-iphone-se-3rd-generation-en-US-clair/installation-calme-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
