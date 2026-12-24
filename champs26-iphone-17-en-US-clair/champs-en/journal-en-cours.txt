@@ -7,3 +7,22 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:4EB7D168-D5DD-4BF5-A566-8E915531F8F2, OS:26.5, name:essai-champs26-iphone-17-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:4EB7D168-D5DD-4BF5-A566-8E915531F8F2, OS:26.5, name:essai-champs26-iphone-17-en-US-clair }
+2026-12-24 17:29:16.481769+0000 EssaiUITests-Runner[36418:99804] [Default] Running tests...
+objc[36418]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a064310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 17:29:24.660.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 17:29:24.661.
+Test Suite 'EssaiUITests' started at 2026-12-24 17:29:24.661.
+Test Case '-[EssaiUITests.EssaiUITests testChamps]' started.
+    t =     0.00s Start Test at 2026-12-24 17:29:24.662
+    t =     0.78s Set Up
+    t =     0.78s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] CHAMPS : iOS 26.5 ; écran 402 x 874 ; app en ; début 2026-12-24T17:29:24Z
+    t =     1.02s Open com.apple.mobilesafari
+    t =     1.02s     Launch com.apple.mobilesafari
+    t =     2.76s         Setting up automation session
+    t =     7.22s Find the Application 'com.apple.mobilesafari'
+    t =     8.13s Opening default application for URL https://www.fooddashy.com/en
+    t =    10.65s Find the Application 'com.apple.mobilesafari'
+    t =    12.82s Find the Application 'com.apple.mobilesafari'
