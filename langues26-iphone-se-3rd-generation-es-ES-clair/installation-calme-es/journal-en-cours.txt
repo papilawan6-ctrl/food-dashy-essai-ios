@@ -1,11 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=6FA72DD3-62AF-4506-91A6-7C681D57FD8D" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/langues26-iphone-se-3rd-generation-es-ES-clair/installation-calme-es/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:6FA72DD3-62AF-4506-91A6-7C681D57FD8D, OS:26.5, name:essai-langues26-iphone-se-3rd-generation-es-ES-clair }
-{ platform:iOS Simulator, arch:x86_64, id:6FA72DD3-62AF-4506-91A6-7C681D57FD8D, OS:26.5, name:essai-langues26-iphone-se-3rd-generation-es-ES-clair }
-2026-12-24 06:18:11.135200+0000 EssaiUITests-Runner[87979:230088] [Default] Running tests...
-objc[87979]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x109608310) 
+NOTE [   2 s] attente des animations retirée : oui
+NOTE [   2 s] iOS 26.5 ; écran 375 x 667 ; app es ; début 2026-12-24T06:18:19Z
+    t =     1.53s Open com.apple.mobilesafari
+    t =     1.53s     Launch com.apple.mobilesafari
+    t =     3.15s         Setting up automation session
+    t =     7.84s Find the Application 'com.apple.mobilesafari'
+    t =     8.97s Opening default application for URL https://www.fooddashy.com/es
+    t =    11.52s Find the Application 'com.apple.mobilesafari'
+    t =    13.69s Find the Application 'com.apple.mobilesafari'
+    t =    16.14s Find the Application 'com.apple.mobilesafari'
+    t =    20.48s Find the Application 'com.apple.mobilesafari'
+    t =    23.41s Find the Application 'com.apple.mobilesafari'
+    t =    25.52s Find the Application 'com.apple.mobilesafari'
+    t =    27.59s Find the Application 'com.apple.mobilesafari'
+    t =    29.66s Find the Application 'com.apple.mobilesafari'
+    t =    31.73s Find the Application 'com.apple.mobilesafari'
+    t =    33.81s Find the Application 'com.apple.mobilesafari'
+    t =    35.89s Find the Application 'com.apple.mobilesafari'
+    t =    36.26s Requesting snapshot of accessibility hierarchy for app with pid 88375
+    t =    37.01s Requesting snapshot of accessibility hierarchy for app with pid 88375
+    t =    37.14s Opening default application for URL https://www.fooddashy.com/es
+NOTE [  37 s] page redemandée (2)
+    t =    39.29s Find the Application 'com.apple.mobilesafari'
+    t =    41.50s Find the Application 'com.apple.mobilesafari'
+    t =    41.86s Requesting snapshot of accessibility hierarchy for app with pid 88375
+    t =    42.56s Requesting snapshot of accessibility hierarchy for app with pid 88375
+    t =    42.66s Find the Application 'com.apple.mobilesafari'
+NOTE [  43 s] barre de Safari : « Más » id=MoreMenuButton x=293.0 y=585.0 l=48.0 h=48.0 milieu=317.0
+NOTE [  43 s] barre de Safari : « actualizar » id=ReloadButton x=254.0 y=598.5 l=18.0 h=21.5 milieu=263.0
+NOTE [  43 s] barre de Safari : « Dirección » id=TabBarItemTitle x=136.0 y=599.0 l=105.0 h=20.5 milieu=188.5
+NOTE [  43 s] barre de Safari : « Menú de página » id=PageFormatMenuButton x=94.0 y=589.0 l=40.0 h=40.0 milieu=114.0
+NOTE [  43 s] barre de Safari : « Retroceder » id=BackButton x=34.0 y=585.0 l=48.0 h=48.0 milieu=58.0
+NOTE [  43 s] barre de l'app : « Introduce tu ciudad o país » id= x=16.0 y=584.0 l=343.0 h=50.0 milieu=187.5
+NOTE [  43 s] barre de l'app : « Sorpréndeme » id= x=228.0 y=528.0 l=120.0 h=38.0 milieu=288.0
+NOTE [  43 s] barre de l'app : « Un plato específico » id= x=94.0 y=528.0 l=127.0 h=38.0 milieu=157.5
+NOTE [  43 s] barre de l'app : « Por país » id= x=27.0 y=528.0 l=60.0 h=38.0 milieu=57.0
+NOTE [  43 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  43 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  43 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    42.78s Find the Application 'com.apple.mobilesafari'
+    t =    43.75s Find the Application 'com.apple.mobilesafari'
+NOTE [  44 s] installer : « Instalar » dans Safari id= type=9 x=33.0 y=158.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
+    t =    43.91s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 176.0)
+    t =    43.91s     Find the Application 'com.apple.mobilesafari'
+    t =    43.96s     Check for interrupting elements affecting "Safari" Application
+    t =    44.01s     Synthesize event
+    t =    44.02s         Find the Application 'com.apple.mobilesafari'
+    t =    44.05s         Find the Application 'com.apple.mobilesafari'
+    t =    44.10s         Find the Application 'com.apple.mobilesafari'
+    t =    44.56s Find the Application 'com.apple.mobilesafari'
+    t =    45.29s Requesting snapshot of accessibility hierarchy for app with pid 88375
+    t =    45.85s Requesting snapshot of accessibility hierarchy for app with pid 88375
+    t =    45.96s Find the Application 'com.apple.mobilesafari'
+    t =    46.07s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 527.0)
+    t =    46.07s     Find the Application 'com.apple.mobilesafari'
+    t =    46.11s     Check for interrupting elements affecting "Safari" Application
+    t =    46.14s     Synthesize event
+    t =    46.15s         Find the Application 'com.apple.mobilesafari'
+    t =    46.19s         Find the Application 'com.apple.mobilesafari'
+    t =    46.22s         Find the Application 'com.apple.mobilesafari'
