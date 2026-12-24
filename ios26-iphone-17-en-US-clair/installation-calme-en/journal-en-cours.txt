@@ -1,31 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=ACB9F0E7-047D-471C-953C-6AAB6D4728E0" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios26-iphone-17-en-US-clair/installation-calme-en/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:ACB9F0E7-047D-471C-953C-6AAB6D4728E0, OS:26.5, name:essai-ios26-iphone-17-en-US-clair }
-{ platform:iOS Simulator, arch:x86_64, id:ACB9F0E7-047D-471C-953C-6AAB6D4728E0, OS:26.5, name:essai-ios26-iphone-17-en-US-clair }
-2026-12-24 05:45:42.609053+0000 EssaiUITests-Runner[30474:86139] [Default] Running tests...
-2026-12-24 05:45:42.724336+0000 EssaiUITests-Runner[30474:86425] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
-2026-12-24 05:45:42.765565+0000 EssaiUITests-Runner[30474:86421] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
-objc[30474]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108028310) 
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-24 05:45:48.728.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-24 05:45:48.730.
-Test Suite 'EssaiUITests' started at 2026-12-24 05:45:48.731.
-Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
-    t =     0.00s Start Test at 2026-12-24 05:45:48.732
-    t =     0.89s Set Up
-    t =     0.89s Find the Application 'com.apple.springboard'
-NOTE [   1 s] attente des animations retirée : oui
-NOTE [   1 s] iOS 26.5 ; écran 402 x 874 ; app en ; début 2026-12-24T05:45:48Z
-    t =     1.22s Open com.apple.mobilesafari
-    t =     1.22s     Launch com.apple.mobilesafari
-    t =     2.70s         Setting up automation session
-    t =     7.52s Find the Application 'com.apple.mobilesafari'
-    t =     9.52s Opening default application for URL https://www.fooddashy.com/en
-    t =    12.11s Find the Application 'com.apple.mobilesafari'
-    t =    14.72s Find the Application 'com.apple.mobilesafari'
-    t =    17.08s Find the Application 'com.apple.mobilesafari'
+    t =    39.51s     Find the Application 'com.apple.mobilesafari'
+    t =    39.58s     Check for interrupting elements affecting "Safari" Application
+    t =    39.66s     Synthesize event
+    t =    39.67s         Find the Application 'com.apple.mobilesafari'
+    t =    39.74s         Find the Application 'com.apple.mobilesafari'
+    t =    39.79s         Find the Application 'com.apple.mobilesafari'
+    t =    40.16s Find the Application 'com.apple.mobilesafari'
+    t =    41.21s Requesting snapshot of accessibility hierarchy for app with pid 31018
+    t =    41.81s Requesting snapshot of accessibility hierarchy for app with pid 31018
+    t =    41.88s Find the Application 'com.apple.mobilesafari'
+    t =    42.00s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 734.0)
+    t =    42.00s     Find the Application 'com.apple.mobilesafari'
+    t =    42.06s     Check for interrupting elements affecting "Safari" Application
+    t =    42.10s     Synthesize event
+    t =    42.10s         Find the Application 'com.apple.mobilesafari'
+    t =    42.14s         Find the Application 'com.apple.mobilesafari'
+    t =    42.20s         Find the Application 'com.apple.mobilesafari'
+    t =    44.62s Find the Application 'com.apple.mobilesafari'
+    t =    44.87s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 734.0)
+    t =    44.87s     Find the Application 'com.apple.mobilesafari'
+    t =    44.95s     Check for interrupting elements affecting "Safari" Application
+    t =    45.02s     Synthesize event
+    t =    45.03s         Find the Application 'com.apple.mobilesafari'
+    t =    45.09s         Find the Application 'com.apple.mobilesafari'
+    t =    45.14s         Find the Application 'com.apple.mobilesafari'
+    t =    47.58s Find the Application 'com.apple.mobilesafari'
+    t =    47.78s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 734.0)
+    t =    47.78s     Find the Application 'com.apple.mobilesafari'
+    t =    47.83s     Check for interrupting elements affecting "Safari" Application
+    t =    47.89s     Synthesize event
+    t =    47.91s         Find the Application 'com.apple.mobilesafari'
+    t =    47.96s         Find the Application 'com.apple.mobilesafari'
+    t =    48.01s         Find the Application 'com.apple.mobilesafari'
+    t =    50.63s Find the Application 'com.apple.mobilesafari'
+    t =    50.80s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 734.0)
+    t =    50.80s     Find the Application 'com.apple.mobilesafari'
+    t =    50.85s     Check for interrupting elements affecting "Safari" Application
+    t =    50.91s     Synthesize event
+    t =    50.92s         Find the Application 'com.apple.mobilesafari'
+    t =    50.97s         Find the Application 'com.apple.mobilesafari'
+    t =    51.03s         Find the Application 'com.apple.mobilesafari'
+    t =    53.37s Find the Application 'com.apple.mobilesafari'
+    t =    53.54s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 734.0)
+    t =    53.54s     Find the Application 'com.apple.mobilesafari'
+    t =    53.60s     Check for interrupting elements affecting "Safari" Application
+    t =    53.67s     Synthesize event
+    t =    53.68s         Find the Application 'com.apple.mobilesafari'
+    t =    53.73s         Find the Application 'com.apple.mobilesafari'
+    t =    53.77s         Find the Application 'com.apple.mobilesafari'
+    t =    56.05s Find the Application 'com.apple.mobilesafari'
+    t =    56.99s Find the Application 'com.apple.mobilesafari'
+NOTE [  57 s] je-le-fais : « I'm ready » dans Safari id= type=9 x=128.0 y=708.0 l=258.0 h=52.0 milieu=257.0 ; visible sans glisser
+    t =    57.17s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (257.0, 734.0)
+    t =    57.17s     Find the Application 'com.apple.mobilesafari'
+    t =    57.23s     Check for interrupting elements affecting "Safari" Application
+    t =    57.29s     Synthesize event
+    t =    57.30s         Find the Application 'com.apple.mobilesafari'
+    t =    57.35s         Find the Application 'com.apple.mobilesafari'
+    t =    57.44s         Find the Application 'com.apple.mobilesafari'
+    t =    57.92s Find the Application 'com.apple.mobilesafari'
