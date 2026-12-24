@@ -1,0 +1,126 @@
+Attributes: Application, 0x115c1a6c0, pid: 28326, label: 'Safari'
+Element subtree:
+ →Application, 0x115c1a6c0, pid: 28326, label: 'Safari'
+    Window (Main), 0x115c1a580, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x115c1a800, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x115c1a440, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x115c19680, {{0.0, 0.0}, {375.0, 667.0}}
+            Other, 0x115c1b700, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x115c19540, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x115c18f00, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x115c18b40, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x115c19180, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x115c18a00, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=76C9AA1A-DA00-4DE0-9058-2247D0359207&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false'
+                        Other, 0x115c18c80, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x115c192c0, {{0.0, 0.0}, {375.0, 667.0}}
+                            Other, 0x115c18000, {{0.0, 0.0}, {375.0, 7.0}}
+                              Other, 0x115c18780, {{0.0, 0.0}, {375.0, 7.0}}
+                              Other, 0x115c18500, {{0.0, 0.0}, {375.0, 7.0}}
+                            Other, 0x115c18280, {{0.0, 0.0}, {375.0, 20.0}}
+                            ScrollView, 0x115c188c0, {{0.0, 0.0}, {375.0, 667.0}}
+                              Other, 0x115c1bd40, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=793B0A20-8CE5-4087-92A9-5C8A19834324&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=28334'
+                                WebView, 0x115c18640, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'WebView'
+                                  WebView, 0x115c19400, {{0.0, 0.0}, {375.0, 667.0}}
+                                    Other, 0x115c1be80, {{0.0, 0.0}, {375.0, 20.0}}
+                                    Other, 0x115c1ad00, {{0.0, 0.0}, {375.0, 667.0}}
+                                    WebView, 0x115c183c0, {{0.0, 0.0}, {375.0, 667.0}}
+                                      Other, 0x115c19e00, {{0.0, 0.0}, {375.0, 667.0}}
+                                        Other, 0x115c1aa80, {{0.0, 0.0}, {375.0, 667.0}}
+                                          Other, 0x115c1ae40, {{0.0, 20.0}, {375.0, 667.0}}
+                                            Other, 0x115c1bc00, {{0.0, 20.0}, {375.0, 949.0}}, label: 'Food Dashy — What should I eat?'
+                                              Other, 0x115c18dc0, {{0.0, 0.0}, {0.0, 0.0}}, Disabled
+                                              Other, 0x115c1b0c0, {{0.0, 0.0}, {0.0, 0.0}}, Disabled
+                                              Other, 0x115c1abc0, {{0.0, 20.0}, {375.0, 549.0}}, label: 'Install Food Dashy, web dialog', Focused
+                                                Button, 0x115c1a080, {{16.0, 30.0}, {53.0, 22.0}}, label: 'Step 1 of 5', Focused
+                                                Button, 0x115c1b480, {{74.0, 30.0}, {53.0, 22.0}}, label: 'Step 2 of 5', Focused
+                                                Button, 0x115c1b200, {{132.0, 30.0}, {53.0, 22.0}}, label: 'Step 3 of 5', Focused
+                                                Button, 0x115c1b340, {{190.0, 30.0}, {53.0, 22.0}}, label: 'Step 4 of 5', Focused
+                                                Button, 0x115c1b5c0, {{248.0, 30.0}, {53.0, 22.0}}, label: 'Step 5 of 5', Focused
+                                                Button, 0x115c1a1c0, {{306.0, 30.0}, {53.0, 22.0}}, label: 'Done', Focused
+                                                Image, 0x115c1b980, {{16.0, 61.0}, {84.0, 26.0}}, label: 'Food Dashy', Focused
+                                                StaticText, 0x115c18140, {{243.0, 65.0}, {70.0, 18.0}}, label: 'Step 1 of 5', value: Step 1 of 5, Focused
+                                                Button, 0x115c1a300, {{323.0, 52.0}, {44.0, 44.0}}, label: 'Close', Focused
+                                                Other, 0x115c19b80, {{16.0, 99.0}, {343.0, 38.0}}, label: 'Tap', value: 2, Focused
+                                                  StaticText, 0x115c19cc0, {{16.0, 99.0}, {50.0, 34.0}}, label: 'Tap ', value: Tap , Focused
+                                                Other, 0x115c19f40, {{16.0, 141.0}, {343.0, 22.0}}, Focused
+                                                  StaticText, 0x115c19a40, {{16.0, 142.0}, {309.0, 20.0}}, label: 'At the bottom right, next to the address bar.', value: At the bottom righ..., Focused
+                                                Button, 0x115c19040, {{6.0, 159.0}, {292.0, 45.0}}, label: 'Already see at the bottom? Tap here.', Focused
+                                                Other, 0x115c197c0, {{0.0, 20.0}, {1.0, 1.0}}, Focused
+                                                  Other, 0x115c19900, {{0.0, 20.0}, {409.0, 23.0}}, label: 'Tap (•••). At the bottom right, next to the address bar.', Focused
+                                                    StaticText, 0x1166c9f40, {{0.0, 21.0}, {72.0, 20.0}}, label: 'Tap (•••)', value: Tap (•••), Focused
+                                                    StaticText, 0x1166cb340, {{71.0, 21.0}, {5.0, 20.0}}, label: '.', value: ., Focused
+                                                    StaticText, 0x1166cb5c0, {{80.0, 21.0}, {330.0, 20.0}}, label: 'At the bottom right, next to the address bar.', value: At the bottom righ..., Focused
+                                                  Other, 0x1166c8280, {{0.0, 43.0}, {320.0, 23.0}}, label: 'Tap “Share”. In the menu that just opened.', Focused
+                                                    StaticText, 0x1166caf80, {{0.0, 44.0}, {90.0, 20.0}}, label: 'Tap “Share”', value: Tap “Share”, Focused
+                                                    StaticText, 0x1166caa80, {{89.0, 44.0}, {6.0, 20.0}}, label: '.', value: ., Focused
+                                                    StaticText, 0x1166c8c80, {{99.0, 44.0}, {221.0, 20.0}}, label: 'In the menu that just opened.', value: In the menu that j..., Focused
+                                                  Other, 0x1166c8f00, {{0.0, 66.0}, {437.0, 23.0}}, label: 'Tap “View More”. It's the round button with a down arrow.', Focused
+                                                    StaticText, 0x1166c8dc0, {{0.0, 67.0}, {127.0, 20.0}}, label: 'Tap “View More”', value: Tap “View More”, Focused
+                                                    StaticText, 0x1166c9a40, {{126.0, 67.0}, {6.0, 20.0}}, label: '.', value: ., Focused
+                                                    StaticText, 0x1166c9900, {{135.0, 67.0}, {302.0, 20.0}}, label: 'It's the round button with a down arrow.', value: It's the round but..., Focused
+                                                  Other, 0x1166c9680, {{0.0, 89.0}, {358.0, 23.0}}, label: 'Tap “Add to Home Screen”. Look for the + icon.', Focused
+                                                    StaticText, 0x1166c9b80, {{0.0, 90.0}, {202.0, 20.0}}, label: 'Tap “Add to Home Screen”', value: Tap “Add to Home S..., Focused
+                                                    StaticText, 0x1166c9cc0, {{201.0, 90.0}, {6.0, 20.0}}, label: '.', value: ., Focused
+                                                    StaticText, 0x1166c8640, {{210.0, 90.0}, {149.0, 20.0}}, label: 'Look for the + icon.', value: Look for the + icon., Focused
+                                                  Other, 0x1166c9540, {{0.0, 112.0}, {313.0, 23.0}}, label: 'Tap “Add”. Leave “Open as Web App” on.', Focused
+                                                    StaticText, 0x1166c9e00, {{0.0, 113.0}, {76.0, 20.0}}, label: 'Tap “Add”', value: Tap “Add”, Focused
+                                                    StaticText, 0x1166c8b40, {{75.0, 113.0}, {6.0, 20.0}}, label: '.', value: ., Focused
+                                                    StaticText, 0x1166cb480, {{84.0, 113.0}, {229.0, 20.0}}, label: 'Leave “Open as Web App” on.', value: Leave “Open as Web..., Focused
+                                                  Other, 0x1166cabc0, {{0.0, 135.0}, {459.0, 23.0}}, label: 'All set! Food Dashy opens full screen, just like any other app.', Focused
+                                                    StaticText, 0x1166cae40, {{0.0, 136.0}, {51.0, 20.0}}, label: 'All set!', value: All set!, Focused
+                                                    StaticText, 0x1166cb0c0, {{55.0, 136.0}, {405.0, 20.0}}, label: 'Food Dashy opens full screen, just like any other app.', value: Food Dashy opens f..., Focused
+                                                Button, 0x1166cad00, {{16.0, 504.0}, {46.0, 46.0}}, label: 'Previous step', Focused
+                                                Button, 0x1166cb700, {{70.0, 504.0}, {46.0, 46.0}}, label: 'Next step', Focused
+                                                Button, 0x1166ca940, {{128.0, 501.0}, {231.0, 52.0}}, label: 'I'm ready', Focused
+                                    Other, 0x1166cb200, {{0.0, 0.0}, {375.0, 667.0}}
+                                    Other, 0x1166ca080, {{0.0, 569.0}, {375.0, 98.0}}
+                                    Other, 0x1166cb840, {{342.0, 20.0}, {30.0, 647.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                                      Other, 0x1166c9180, {{369.0, 23.0}, {3.0, 641.0}}
+                                    Other, 0x1166c8000, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                      Other, 0x1166c88c0, {{3.0, 661.0}, {369.0, 3.0}}
+                                    Other, 0x1166cbac0, {{342.0, 20.0}, {30.0, 647.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                                      Other, 0x1166c8780, {{369.0, 23.0}, {3.0, 641.0}}
+                                    Other, 0x1166ca1c0, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                      Other, 0x1166cbe80, {{3.0, 661.0}, {369.0, 3.0}}
+                              Other, 0x1166c9040, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                Other, 0x1166cbc00, {{3.0, 661.0}, {369.0, 3.0}}
+                              Other, 0x1166c8a00, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                Other, 0x1166cb980, {{3.0, 661.0}, {369.0, 3.0}}
+                        Other, 0x1166ca800, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'CapsuleViewController'
+                          Other, 0x108bf8000, {{0.0, 569.0}, {375.0, 98.0}}
+                            Other, 0x108bf8140, {{0.0, 569.0}, {375.0, 98.0}}
+                              Other, 0x108bf8280, {{0.0, 569.0}, {375.0, 98.0}}
+                                Other, 0x108bf83c0, {{0.0, 569.0}, {375.0, 98.0}}
+                                  Other, 0x108bf8500, {{0.0, 569.0}, {375.0, 98.0}}
+                                    Other, 0x108bf8640, {{0.0, 569.0}, {375.0, 98.0}}
+                                      Other, 0x108bf8780, {{0.0, 569.0}, {375.0, 98.0}}
+                                  Other, 0x108bf88c0, {{0.0, 569.0}, {375.0, 98.0}}
+                                    Other, 0x108bf8a00, {{0.0, 569.0}, {375.0, 98.0}}
+                            Other, 0x108bf8b40, {{34.0, 585.0}, {48.0, 48.0}}
+                              Other, 0x108bf8c80, {{34.0, 585.0}, {48.0, 48.0}}
+                                Button, 0x108bf8dc0, {{34.0, 585.0}, {48.0, 48.0}}, identifier: 'BackButton', label: 'Back', Disabled
+                            Other, 0x108bf8f00, {{90.0, 585.0}, {195.0, 48.0}}
+                              Other, 0x108bf9040, {{90.0, 585.0}, {195.0, 48.0}}
+                                Other, 0x108bf9180, {{90.0, 585.0}, {195.0, 48.0}}
+                                  Other, 0x108bf92c0, {{90.0, 585.0}, {195.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                                    Button, 0x108bf9400, {{94.0, 589.0}, {40.0, 40.0}}, identifier: 'PageFormatMenuButton', label: 'Page Menu'
+                                      StaticText, 0x108bf9540, {{94.0, 589.0}, {0.0, 0.0}}
+                                    TextField, 0x108bf9680, {{136.0, 599.0}, {105.0, 20.5}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎fooddashy.com
+                                    Button, 0x108bf97c0, {{254.0, 598.5}, {18.0, 21.5}}, identifier: 'ReloadButton', label: 'refresh'
+                            Other, 0x108bf9900, {{293.0, 585.0}, {48.0, 48.0}}
+                              Other, 0x108bf9a40, {{293.0, 585.0}, {48.0, 48.0}}
+                                Button, 0x108bf9b80, {{293.0, 585.0}, {48.0, 48.0}}, identifier: 'MoreMenuButton', label: 'More'
+                  Other, 0x108bf9cc0, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x108bf9e00, {{0.0, 0.0}, {375.0, 667.0}}
+            Other, 0x108bf9f40, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x108bfa080, {{0.0, 0.0}, {375.0, 667.0}}
+    Window, 0x108bfa1c0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x108bfa300, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x108bfa440, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x115c1a6c0, pid: 28326, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x108bfa580, pid: 28326, label: 'Safari'
+  }
