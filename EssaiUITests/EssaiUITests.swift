@@ -296,7 +296,9 @@ final class EssaiUITests: XCTestCase {
             attends(2.5); garde("liste", arbre: [safari])
         }
         guard touche("sur-ecran", surEcran, .telephone) else { return }
-        attends(3); garde("fenetre-ajouter", arbre: [safari])
+        // Sur un Mac lent, la fenêtre d'Apple s'affiche vide, puis se remplit et prend le clavier. L'app s'en sert pour compter une installation
+        // probable (pwa_install_add_shown) : laisser le temps, sinon on ne sait pas si le signe manque ou si le robot a été trop rapide (passage 21).
+        attends(3); garde("fenetre-ajouter-vide"); attends(22); garde("fenetre-ajouter", arbre: [safari])
         guard touche("ajouter", ajouter, .telephone, voisin: false) else { return }
 
         // S5 : l'app installée.
