@@ -11,6 +11,7 @@ final class EssaiUITests: XCTestCase {
     var numero = 0
     var releve: [String] = []
     var ecran = CGRect.zero
+    let systeme27 = (Int(UIDevice.current.systemVersion.split(separator: ".")[0]) ?? 0) >= 27
 
     // Avant chaque geste, l'outil d'Apple attend jusqu'à une minute que l'écran ne bouge plus. Le guide bouge sans fin : cette attente est
     // retirée (même procédé que WebDriverAgent). Le robot attend déjà lui-même de voir ce qu'il cherche.
@@ -97,9 +98,9 @@ final class EssaiUITests: XCTestCase {
         var tour = 0
         repeat {
             if let v = trouve(libelles, zone, parmi: vue(safari)) { return (v, safari) }
-            // La feuille et la fenêtre d'Apple appartiennent parfois au système (iOS 27). Lire le système coûte très cher en iOS 27 (les Mac de
-            // GitHub se figent, passages 9 et 10) : une fois sur quatre seulement.
-            if zone == .telephone && tour % 4 == 1, let v = trouve(libelles, zone, parmi: vue(bureau)) { return (v, bureau) }
+            // La feuille et la fenêtre d'Apple pourraient appartenir au système. En iOS 27, tout s'est trouvé dans Safari, et lire le système fait
+            // perdre les Mac de GitHub (passages 9, 10 et 20) : jamais. En iOS 26, une fois sur quatre.
+            if zone == .telephone && !systeme27 && tour % 4 == 1, let v = trouve(libelles, zone, parmi: vue(bureau)) { return (v, bureau) }
             tour += 1; attends(1)
         } while Date() < fin
         return nil
@@ -299,6 +300,7 @@ final class EssaiUITests: XCTestCase {
         guard touche("ajouter", ajouter, .telephone, voisin: false) else { return }
 
         // S5 : l'app installée.
+        attends(8); garde("apres-ajouter")
         let icone = bureau.icons["Food Dashy"].firstMatch
         guard icone.waitForExistence(timeout: 60) else { note("NON S5 : icône « Food Dashy » absente"); garde("absent-icone"); return }
         attends(3); garde("bureau")
@@ -344,8 +346,12 @@ final class EssaiUITests: XCTestCase {
         guard ouvre("/\(langue)", jusqua: [m.installer]) else { note("ABSENT bandeau"); garde("absent-bandeau", arbre: [safari]); return }
         attends(6); garde("accueil-avant", arbre: [safari])
         for v in vue(safari) where !v.page && !v.label.isEmpty && v.cadre.width > 1 { note("Safari : « \(v.label.prefix(80)) » type=\(v.type.rawValue) \(cadre(v.cadre))") }
-        let essayer = ["Try", "Try It", "Try Now", "Essayer", "Probar", "تجربة"]
-        if touche("essayer", essayer, .telephone, attente: 20, voisin: false) { attends(5); garde("accueil-apres", arbre: [safari]) } else { note("S7 : aucune proposition de Safari") }
+        // Vu au passage 20 : un bandeau sombre de 140 points en haut de la page, « Try Adaptive Dark Mode for All Websites », avec « Not Now » et
+        // « Try Adaptive Dark Mode ». Il ne vient que sur les sites qui ne déclarent pas leur color-scheme.
+        let essayer = ["Try Adaptive Dark Mode", "Try", "Essayer", "Probar", "تجربة"]
+        let bandeau = vue(safari).contains { !$0.page && $0.id == "AutoDarkModeSuggestionBanner" } || trouve(essayer, .telephone, parmi: vue(safari)) != nil
+        note("S7 : Safari \(bandeau ? "PROPOSE" : "ne propose pas") son mode sombre adaptatif")
+        if touche("essayer", essayer, .telephone, attente: 20, voisin: false) { attends(6); garde("accueil-apres", arbre: [safari]) } else { note("S7 : aucune proposition de Safari après 20 secondes") }
         guard touche("installer", [m.installer], .page) else { return }
         attends(6); garde("guide", arbre: [safari])
         if touche("je-le-fais", [m.pret], .page) { attends(5); garde("carte", arbre: [safari]) }
