@@ -5,3 +5,52 @@ Writing result bundle at path:
 	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios27se-iphone-se-3rd-generation-en-US-clair/pages-ar/resultat.xcresult
 
 2026-12-24 05:47:32.386173+0000 EssaiUITests-Runner[71277:185499] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 05:47:38.771.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 05:47:38.772.
+Test Suite 'EssaiUITests' started at 2026-12-24 05:47:38.772.
+Test Case '-[EssaiUITests.EssaiUITests testPages]' started.
+    t =     0.01s Start Test at 2026-12-24 05:47:38.781
+    t =     0.13s Set Up
+    t =     0.13s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] PAGES : iOS 27.2 ; écran 375 x 667 ; app ar ; début 2026-12-24T05:47:38Z
+    t =     0.35s Find the Application 'com.apple.mobilesafari'
+    t =     0.49s Opening default application for URL https://www.fooddashy.com/ar
+objc[71277]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.JxznlZ/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Access
+    t =     2.67s Find the Application 'com.apple.mobilesafari'
+    t =     2.78s Ignoring failure to get hierarchy for remote element in process 70029 (Error getting main window kAXErrorServerNotFound)
+    t =     4.90s Find the Application 'com.apple.mobilesafari'
+    t =     7.09s Find the Application 'com.apple.mobilesafari'
+    t =     8.82s Find the Application 'com.apple.mobilesafari'
+NOTE [   9 s] OK S1 accueil, haut : barre de l'app de 479 à 570, barre de Safari à partir de 585
+    t =     8.92s Swipe up Application 'com.apple.mobilesafari'
+    t =     8.92s     Find the Application 'com.apple.mobilesafari'
+    t =     8.96s     Check for interrupting elements affecting "Safari" Application
+    t =     9.00s     Synthesize event
+    t =    10.31s Find the Application 'com.apple.mobilesafari'
+    t =    10.41s Swipe up Application 'com.apple.mobilesafari'
+    t =    10.41s     Find the Application 'com.apple.mobilesafari'
+    t =    10.44s     Check for interrupting elements affecting "Safari" Application
+    t =    10.48s     Synthesize event
+    t =    11.79s Find the Application 'com.apple.mobilesafari'
+    t =    11.90s Swipe up Application 'com.apple.mobilesafari'
+    t =    11.90s     Find the Application 'com.apple.mobilesafari'
+    t =    11.94s     Check for interrupting elements affecting "Safari" Application
+    t =    11.97s     Synthesize event
+    t =    13.29s Find the Application 'com.apple.mobilesafari'
+    t =    13.46s Find the Application 'com.apple.mobilesafari'
+NOTE [  14 s] OK S1 accueil, bas : barre de l'app de 479 à 570, barre de Safari à partir de 585
+NOTE [  14 s] OK R5 accueil : dernier élément « السجل » finit à 410, barre de l'app à 479
+    t =    13.57s Find the Application 'com.apple.mobilesafari'
+    t =    13.67s Opening default application for URL https://www.fooddashy.com/ar?tab=analyse
+    t =    15.73s Find the Application 'com.apple.mobilesafari'
+    t =    15.74s Ignoring failure to get hierarchy for remote element in process 72473 (Error getting main window kAXErrorServerNotFound)
+    t =    17.78s Find the Application 'com.apple.mobilesafari'
+    t =    19.92s Find the Application 'com.apple.mobilesafari'
+    t =    21.59s Find the Application 'com.apple.mobilesafari'
+NOTE [  22 s] OK S1 analyse, haut : barre de l'app de 479 à 570, barre de Safari à partir de 585
+    t =    21.70s Swipe up Application 'com.apple.mobilesafari'
+    t =    21.70s     Find the Application 'com.apple.mobilesafari'
+    t =    21.74s     Check for interrupting elements affecting "Safari" Application
+    t =    21.78s     Synthesize event
