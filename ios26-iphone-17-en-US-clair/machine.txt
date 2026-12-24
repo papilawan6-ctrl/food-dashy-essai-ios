@@ -66,3 +66,16 @@
   4.3  0.3 Ss   /usr/libexec/diskimagesiod
   3.8  0.2 Ss   /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
   3.5  0.4 Ss   /usr/libexec/diskimagesiod
+04:13:49 charge 203.37 1024.00M  échange 20.94M   libre 53%
+ %CPU %MEM STAT COMM
+171.7  4.3 Rs   SIM /System/Library/PrivateFrameworks/MediaAnalysis.framework/mediaanalysisd
+ 30.2  0.6 Ss   SIM /usr/libexec/diagnosticd
+ 25.3  1.2 Ss   SIM /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+ 21.8  0.1 Ss   /usr/libexec/diagnosticd
+  2.9  0.7 Rs   SIM /usr/libexec/trustd
+  2.5  0.2 R    (diskutil)
+  1.4  1.1 Ss   SIM /usr/libexec/securityd
+  1.2  0.2 Ss   /sbin/launchd
+  1.1  0.3 S    /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/C
+  1.0  0.3 Ss   SIM /usr/sbin/cfprefsd
+  0.7  0.3 Ss   /usr/sbin/mDNSResponder
