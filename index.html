@@ -15,7 +15,10 @@ h1{font-size:23px;line-height:1.25;margin-bottom:6px}.info{font-size:13px;color:
   var base=location.origin+location.pathname.replace(/\/$/,'/index.html'),par=p.get('par'),depuis=p.get('depuis');
   var info='<p class=info>App : <b>'+app+' '+num+'</b> · iOS '+ios.replace(/_/g,'.')+' · page '+innerWidth+' × '+innerHeight+' · écran '+screen.width+' × '+screen.height+' · '+navigator.language+'</p>';
   if(app==='Safari'||app==='Chrome'){
-    z.innerHTML='<div class=ok>✓ ARRIVÉ DANS '+app.toUpperCase()+'<br>'+(par?'par l’essai '+par:'par le menu « ••• »')+'</div>'+info+'<div class=note>Adresse suivie : <b>'+(p.get('install')==='1'?'oui, install=1 est là':'non, install=1 manque')+'</b>'+(depuis?'<br>Depuis : '+depuis:'')+'</div><div class=note><b>Fais une capture de cet écran</b>, puis retourne dans '+(depuis||'l’app')+'.</div>';
+    var suivie=p.get('install')==='1';
+    // Ouvert directement dans Safari, sans passer par une app : ce n'est pas une arrivée.
+    if(!par&&!depuis){z.innerHTML='<div class=ok style="background:#1d4ed8">Tu es dans Safari</div>'+info+'<div class=note><b>Pour l’essai, ce lien doit être ouvert DANS Instagram :</b> envoie-le en message Instagram, puis touche-le dans la conversation.</div>';return}
+    z.innerHTML='<div class=ok>✓ ARRIVÉ DANS '+app.toUpperCase()+'<br>'+(par?'par l’essai '+par:'par le menu « ••• »')+'</div>'+info+'<div class=note>Adresse suivie : <b>'+(suivie?'oui, install=1 est là':'non, install=1 manque')+'</b>'+(depuis?'<br>Depuis : '+depuis:'')+'</div><div class=note><b>Fais une capture de cet écran</b>, puis retourne dans '+(depuis||'l’app')+'.</div>';
     return;
   }
   // L'adresse change sans rechargement, comme le fera Food Dashy : le menu de l'app l'emporte-t-il ?
