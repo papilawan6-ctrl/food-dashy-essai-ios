@@ -7,3 +7,23 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:8F421F4F-5F09-49EB-A3E9-BD1C7D9E2190, OS:18.6, name:essai-toutes18-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:8F421F4F-5F09-49EB-A3E9-BD1C7D9E2190, OS:18.6, name:essai-toutes18-iphone-se-3rd-generation-en-US-clair }
+2026-12-24 17:11:17.724506+0000 EssaiUITests-Runner[30654:83166] [Default] Running tests...
+2026-12-24 17:11:17.802625+0000 EssaiUITests-Runner[30654:83592] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-24 17:11:17.846432+0000 EssaiUITests-Runner[30654:83592] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 17:11:24.930.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 17:11:24.932.
+Test Suite 'EssaiUITests' started at 2026-12-24 17:11:24.933.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-24 17:11:24.934
+    t =     0.67s Set Up
+    t =     0.68s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 18.6 ; écran 375 x 667 ; app en ; début 2026-12-24T17:11:24Z
+    t =     1.00s Open com.apple.mobilesafari
+    t =     1.00s     Launch com.apple.mobilesafari
+    t =     8.44s         Setting up automation session
+    t =    12.49s Find the Application 'com.apple.mobilesafari'
+    t =    12.65s Opening default application for URL https://www.fooddashy.com/en
+    t =    14.90s Find the Application 'com.apple.mobilesafari'
+    t =    18.60s Find the Application 'com.apple.mobilesafari'
