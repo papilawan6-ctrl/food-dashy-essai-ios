@@ -1,0 +1,15 @@
+# Règle d'Apple : quel fichier de langue pour quelle langue et quelle région. Dix secondes, sans simulateur.
+name: regles
+on:
+  workflow_dispatch:
+jobs:
+  regles:
+    strategy:
+      fail-fast: false
+      matrix:
+        image: [macos-14, macos-15, macos-26]
+    runs-on: ${{ matrix.image }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift regles.swift
