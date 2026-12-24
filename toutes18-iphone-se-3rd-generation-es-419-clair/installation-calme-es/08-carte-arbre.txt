@@ -1,0 +1,89 @@
+Attributes: Application, 0x101b46b50, pid: 43363, label: 'Safari'
+Element subtree:
+ →Application, 0x101b46b50, pid: 43363, label: 'Safari'
+    Window (Main), 0x101b3eab0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x101b50650, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x101b38ab0, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x101b48370, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=2F962E06-47C6-4DB8-A1B8-111EF7FA6FEC&UsingLoweredBar=true&IsSecure=true'
+            Other, 0x101b494d0, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x101b4f890, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x101b3d650, {{0.0, 0.0}, {375.0, 20.0}}
+                  Other, 0x101b509a0, {{0.0, 0.0}, {375.0, 20.0}}
+                    Other, 0x101b3c8b0, {{0.0, 0.0}, {375.0, 20.0}}
+                Other, 0x101b460c0, {{0.0, 0.0}, {375.0, 20.0}}
+                ScrollView, 0x101b15f20, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x101b4c8a0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=D2AF3983-6554-4711-A20B-77A40186D70D&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=43400'
+                    WebView, 0x101b51760, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'WebView'
+                      WebView, 0x101b40350, {{0.0, 0.0}, {375.0, 667.0}}
+                        WebView, 0x101b441d0, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x101b3ad10, {{0.0, 0.0}, {375.0, 667.0}}
+                            Other, 0x101b4fbe0, {{0.0, 0.0}, {375.0, 667.0}}
+                              Other, 0x101b49f20, {{0.0, 20.0}, {375.0, 667.0}}
+                                Other, 0x101b3dd30, {{0.0, 20.0}, {375.0, 949.0}}, label: '↑ Busca «Agregar a Inicio»'
+                                  Other, 0x101b4acb0, {{0.0, 0.0}, {0.0, 0.0}}, Disabled
+                                  Other, 0x101b47220, {{0.0, 0.0}, {0.0, 0.0}}, Disabled
+                                  Other, 0x101b39ba0, {{0.0, 20.0}, {375.0, 547.0}}, label: 'Instalar Food Dashy, cuadro de diálogo web'
+                                    Other, 0x101b4dcf0, {{27.0, 42.0}, {133.0, 26.0}}, label: 'Continúa abajo', value: 2, Focused
+                                      StaticText, 0x101b486f0, {{27.0, 43.0}, {133.0, 23.0}}, label: 'Continúa abajo', value: Continúa abajo, Focused
+                                    Button, 0x101b4cf50, {{238.0, 33.0}, {65.0, 44.0}}, label: 'Repetir'
+                                    Button, 0x101b43460, {{312.0, 33.0}, {44.0, 44.0}}, label: 'Cerrar'
+                                    Other, 0x101b3c550, {{131.0, 79.0}, {222.0, 192.0}}
+                                      Other, 0x101b47580, {{131.0, 87.0}, {222.0, 63.0}}
+                                        StaticText, 0x101b467b0, {{149.0, 109.0}, {10.0, 19.0}}, label: '2', value: 2
+                                        StaticText, 0x101b3e760, {{174.0, 95.0}, {167.0, 23.0}}, label: 'Desliza la lista hacia', value: Desliza la lista h...
+                                        StaticText, 0x101b51aa0, {{174.0, 118.0}, {50.0, 23.0}}, label: 'arriba', value: arriba
+                                      Other, 0x101b3a970, {{131.0, 162.0}, {222.0, 45.0}}
+                                        StaticText, 0x101b4a930, {{149.0, 174.0}, {10.0, 19.0}}, label: '3', value: 3
+                                        StaticText, 0x101b394c0, {{174.0, 170.0}, {86.0, 23.0}}, label: 'Agregar a', value: Agregar a 
+                                        StaticText, 0x101b51090, {{259.0, 170.0}, {45.0, 23.0}}, label: 'Inicio', value: Inicio
+                                      Other, 0x101b1f560, {{131.0, 218.0}, {222.0, 45.0}}
+                                        StaticText, 0x101b3d300, {{149.0, 230.0}, {10.0, 19.0}}, label: '4', value: 4
+                                        StaticText, 0x101b3f8a0, {{174.0, 229.0}, {68.0, 23.0}}, label: 'Agregar', value: Agregar
+                        Other, 0x101b478f0, {{342.0, 20.0}, {30.0, 547.0}}, label: 'Barra de desplazamiento vertical, 2 páginas', value: 0%
+                          Other, 0x101b47c70, {{369.0, 23.0}, {3.0, 541.0}}
+                        Other, 0x101b1d9c0, {{0.0, 534.0}, {375.0, 30.0}}, label: 'Barra de desplazamiento horizontal, 1 página', value: 0%
+                          Other, 0x101b41860, {{3.0, 561.0}, {369.0, 3.0}}
+                        Other, 0x101b41150, {{342.0, 20.0}, {30.0, 547.0}}, label: 'Barra de desplazamiento vertical, 2 páginas', value: 0%
+                          Other, 0x101b43af0, {{369.0, 23.0}, {3.0, 541.0}}
+                        Other, 0x101b3b090, {{0.0, 534.0}, {375.0, 30.0}}, label: 'Barra de desplazamiento horizontal, 1 página', value: 0%
+                          Other, 0x101b3be60, {{3.0, 561.0}, {369.0, 3.0}}
+                  Other, 0x101b41f40, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Barra de desplazamiento horizontal, 1 página', value: 0%
+                    Other, 0x101b406f0, {{-39.0, 661.0}, {36.0, 3.0}}
+            Other, 0x101b51400, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'CapsuleViewController'
+              Other, 0x101b414c0, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x101b4f510, {{0.0, 0.0}, {375.0, 667.0}}
+                  Image, 0x101b4ea80, {{-16.0, 536.0}, {407.0, 123.0}}, identifier: 'capsule_with_toolbar_shadow'
+                  Other, 0x101b45d40, {{0.0, 567.0}, {375.0, 100.0}}
+                    Other, 0x101b430f0, {{0.0, 567.0}, {375.0, 100.0}}
+                    Other, 0x101b4d2c0, {{0.0, 567.0}, {375.0, 100.0}}
+                      Other, 0x101b52160, {{0.0, 567.0}, {375.0, 0.5}}
+                  Other, 0x101b46440, {{22.0, 575.0}, {331.0, 45.0}}
+                    Other, 0x101b16280, {{22.0, 575.0}, {331.0, 45.0}}
+                      Other, 0x101b22bb0, {{22.0, 575.0}, {331.0, 45.0}}
+                      Other, 0x101b43e60, {{22.0, 575.0}, {331.0, 45.0}}
+                      Other, 0x101b39f10, {{22.0, 575.0}, {331.0, 45.0}}
+                    Other, 0x101b452a0, {{22.0, 575.0}, {331.0, 45.0}}
+                      Other, 0x101b49830, {{22.0, 575.0}, {331.0, 45.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x101b39820, {{22.0, 575.0}, {50.5, 45.0}}, identifier: 'PageFormatMenuButton', label: 'Menú de página'
+                          StaticText, 0x101b48000, {{22.0, 575.0}, {0.0, 0.0}}
+                        TextField, 0x101b4e390, {{129.5, 587.5}, {116.5, 20.5}}, identifier: 'TabBarItemTitle', label: 'Dirección', value: ‎fooddashy.com
+                        Button, 0x101b40a50, {{322.0, 587.5}, {18.0, 20.0}}, identifier: 'ReloadButton', label: 'actualizar'
+                  Toolbar, 0x101b39160, {{0.0, 623.0}, {375.0, 44.0}}, identifier: 'BottomBrowserToolbar', label: 'Barra de herramientas'
+                    Other, 0x101b45600, {{0.0, 623.0}, {375.0, 44.0}}
+                      Other, 0x101b52b60, {{0.0, 623.0}, {375.0, 44.0}}
+                        Button, 0x101b4a5e0, {{0.0, 623.0}, {60.0, 44.0}}, identifier: 'BackButton', label: 'Atrás', Disabled
+                        Button, 0x101b4e040, {{79.0, 623.0}, {60.0, 44.0}}, identifier: 'ForwardButton', label: 'Adelante', Disabled
+                        Button, 0x101b3e090, {{157.5, 623.0}, {60.0, 44.0}}, identifier: 'ShareButton', label: 'Compartir'
+                        Button, 0x101b46ec0, {{236.0, 623.0}, {61.0, 44.0}}, identifier: 'SidebarButton', label: 'Mostrar marcadores'
+                        Button, 0x101b3cc00, {{315.0, 623.0}, {60.0, 44.0}}, identifier: 'TabOverviewButton', label: 'Pestañas'
+                Other, 0x101b3fc30, {{0.0, 575.0}, {375.0, 92.0}}
+    Window, 0x101b4f170, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x101b459a0, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x101b4d990, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x101b46b50, pid: 43363, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x10173ead0, pid: 43363, label: 'Safari'
+  }
