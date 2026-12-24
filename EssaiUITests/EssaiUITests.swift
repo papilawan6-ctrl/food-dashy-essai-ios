@@ -264,8 +264,15 @@ final class EssaiUITests: XCTestCase {
         // S4 : les étapes du guide, dans l'ordre. iOS 18 : la feuille s'ouvre tout de suite, sans « En voir plus ».
         if version >= 26 {
             guard touche("partager", partager, .telephone) else { return }
-            attends(3); garde("feuille", arbre: [safari, bureau])
-            guard touche("en-voir-plus", voirPlus, .telephone) else { return }
+            // La feuille glisse vers le haut : son contenu est annoncé à sa place de départ avant d'arriver. Un appui trop tôt tombe à côté
+            // (passage 14) : attendre, puis recommencer tant que la liste complète ne s'est pas ouverte.
+            _ = cherche(voirPlus, .telephone, attente: 40); attends(6); garde("feuille", arbre: [safari])
+            var ouverte = false
+            for essai in 1...4 where !ouverte {
+                guard touche("en-voir-plus", voirPlus, .telephone) else { return }
+                ouverte = cherche(surEcran, .telephone, attente: 14) != nil
+                if !ouverte { note("la liste ne s'est pas ouverte, essai \(essai)"); garde("liste-fermee-\(essai)", arbre: [safari]) }
+            }
             attends(2.5); garde("liste", arbre: [safari])
         }
         guard touche("sur-ecran", surEcran, .telephone) else { return }
