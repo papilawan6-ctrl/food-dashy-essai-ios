@@ -1,26 +1,3 @@
-    t =    56.85s         Find the Application 'com.apple.mobilesafari'
-    t =    60.39s Requesting snapshot of accessibility hierarchy for app with pid 44093
-    t =    63.86s Requesting snapshot of accessibility hierarchy for app with pid 44093
-    t =    64.10s Find the Application 'com.apple.mobilesafari'
-    t =    65.09s Find the Application 'com.apple.mobilesafari'
-    t =    65.15s Requesting snapshot of accessibility hierarchy for app with pid 44093
-    t =    65.86s Requesting snapshot of accessibility hierarchy for app with pid 44093
-NOTE [  66 s] partager : « Share » dans Safari id=ShareButton type=9 x=90.0 y=300.0 l=250.0 h=42.0 milieu=215.0 ; visible sans glisser
-    t =    65.94s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (215.0, 321.0)
-    t =    65.94s     Find the Application 'com.apple.mobilesafari'
-    t =    65.97s     Check for interrupting elements affecting "Safari" Application
-    t =    66.02s     Synthesize event
-    t =    66.03s         Find the Application 'com.apple.mobilesafari'
-    t =    66.06s         Find the Application 'com.apple.mobilesafari'
-    t =    66.11s         Find the Application 'com.apple.mobilesafari'
-    t =    66.50s Find the Application 'com.apple.mobilesafari'
-    t =    69.31s Find the Application 'com.apple.mobilesafari'
-    t =    69.38s Requesting snapshot of accessibility hierarchy for app with pid 44093
-    t =    69.77s Requesting snapshot of accessibility hierarchy for app with pid 44093
-    t =    70.83s Find the Application 'com.apple.mobilesafari'
-    t =    71.90s Find the Application 'com.apple.mobilesafari'
-    t =    72.39s Requesting snapshot of accessibility hierarchy for app with pid 44093
-    t =    73.45s Requesting snapshot of accessibility hierarchy for app with pid 44093
     t =    74.69s Find the Application 'com.apple.mobilesafari'
     t =    81.12s Requesting snapshot of accessibility hierarchy for app with pid 44093
     t =    82.24s Requesting snapshot of accessibility hierarchy for app with pid 44093
@@ -58,3 +35,26 @@ NOTE [  99 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCel
     t =    99.01s         Find the Application 'com.apple.mobilesafari'
     t =    99.14s         Find the Application 'com.apple.mobilesafari'
     t =   125.75s Requesting snapshot of accessibility hierarchy for app with pid 44093
+    t =   127.99s Requesting snapshot of accessibility hierarchy for app with pid 44093
+    t =   128.35s Find the Application 'com.apple.mobilesafari'
+    t =   129.57s Find the Application 'com.apple.mobilesafari'
+    t =   129.78s Requesting snapshot of accessibility hierarchy for app with pid 44093
+    t =   131.68s Requesting snapshot of accessibility hierarchy for app with pid 44093
+    t =   132.82s Find the Application 'com.apple.mobilesafari'
+NOTE [ 133 s] ajouter : « Add » dans Safari id=AddToHomeScreenAddButton type=9 x=314.0 y=67.0 l=56.0 h=36.0 milieu=342.0 ; visible sans glisser
+    t =   133.06s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (342.0, 85.0)
+    t =   133.06s     Find the Application 'com.apple.mobilesafari'
+    t =   133.23s     Check for interrupting elements affecting "Safari" Application
+    t =   133.44s     Synthesize event
+    t =   133.46s         Find the Application 'com.apple.mobilesafari'
+    t =   133.60s         Find the Application 'com.apple.mobilesafari'
+    t =   133.80s         Find the Application 'com.apple.mobilesafari'
+    t =   142.68s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =   143.75s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =   143.75s         Checking existence of `"Food Dashy" Icon`
+    t =   147.14s Find the "Food Dashy" Icon
+NOTE [ 147 s] OK S5 : icône « Food Dashy »
+    t =   147.25s Tap "Food Dashy" Icon
+    t =   147.25s     Find the "Food Dashy" Icon
+    t =   147.33s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =   147.39s     Synthesize event
