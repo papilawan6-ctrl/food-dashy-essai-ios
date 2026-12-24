@@ -1,0 +1,80 @@
+    t =    64.22s Find the Application 'com.apple.mobilesafari'
+    t =    64.36s Find the Application 'com.apple.springboard'
+    t =    65.60s Find the Application 'com.apple.mobilesafari'
+    t =    66.70s Find the Application 'com.apple.mobilesafari'
+    t =    67.83s Find the Application 'com.apple.mobilesafari'
+    t =    75.01s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    76.75s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    76.92s Find the Application 'com.apple.mobilesafari'
+    t =    77.85s Find the Application 'com.apple.mobilesafari'
+    t =    78.01s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    79.23s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    80.14s Find the Application 'com.apple.mobilesafari'
+    t =    80.27s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    81.08s Requesting snapshot of accessibility hierarchy for app with pid 35744
+NOTE [  82 s] en-voir-plus : « View More » dans Safari id=actionGroupCell type=75 x=269.5 y=524.5 l=82.0 h=133.5 milieu=310.5 ; visible sans glisser
+    t =    81.20s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (310.5, 591.2)
+    t =    81.20s     Find the Application 'com.apple.mobilesafari'
+    t =    81.26s     Check for interrupting elements affecting "Safari" Application
+    t =    81.34s     Synthesize event
+    t =    81.36s         Find the Application 'com.apple.mobilesafari'
+    t =    81.43s         Find the Application 'com.apple.mobilesafari'
+    t =    81.51s         Find the Application 'com.apple.mobilesafari'
+    t =    81.86s Find the Application 'com.apple.mobilesafari'
+    t =    85.16s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    86.33s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    86.55s Find the Application 'com.apple.mobilesafari'
+    t =    87.58s Find the Application 'com.apple.mobilesafari'
+    t =    87.75s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    88.86s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    89.84s Find the Application 'com.apple.mobilesafari'
+    t =    90.02s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    90.99s Requesting snapshot of accessibility hierarchy for app with pid 35744
+NOTE [  92 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCell type=75 x=16.0 y=562.0 l=343.0 h=50.5 milieu=187.5 ; visible sans glisser
+    t =    91.21s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 587.2)
+    t =    91.21s     Find the Application 'com.apple.mobilesafari'
+    t =    91.30s     Check for interrupting elements affecting "Safari" Application
+    t =    91.44s     Synthesize event
+    t =    91.46s         Find the Application 'com.apple.mobilesafari'
+    t =    91.55s         Find the Application 'com.apple.mobilesafari'
+    t =    91.69s         Find the Application 'com.apple.mobilesafari'
+    t =    95.34s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    96.90s Requesting snapshot of accessibility hierarchy for app with pid 35744
+    t =    97.20s Find the Application 'com.apple.mobilesafari'
+    t =    98.21s Find the Application 'com.apple.mobilesafari'
+NOTE [ 103 s] ajouter : « Add » dans Safari id= type=9 x=299.0 y=40.0 l=56.0 h=36.0 milieu=327.0 ; visible sans glisser
+    t =   102.39s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (327.0, 58.0)
+    t =   102.39s     Find the Application 'com.apple.mobilesafari'
+    t =   102.81s     Check for interrupting elements affecting "Safari" Application
+    t =   103.02s     Synthesize event
+    t =   103.25s         Find the Application 'com.apple.mobilesafari'
+    t =   103.50s         Find the Application 'com.apple.mobilesafari'
+    t =   103.62s         Find the Application 'com.apple.mobilesafari'
+    t =   104.19s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =   105.34s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =   105.34s         Checking existence of `"Food Dashy" Icon`
+    t =   108.95s Find the "Food Dashy" Icon
+NOTE [ 109 s] OK S5 : icône « Food Dashy »
+    t =   109.00s Tap "Food Dashy" Icon
+    t =   109.00s     Find the "Food Dashy" Icon
+    t =   109.07s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =   109.13s     Synthesize event
+NOTE [ 130 s] fin 2026-12-24T04:39:42Z
+    t =   129.86s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' passed (130.241 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 04:39:42.923.
+	 Executed 1 test, with 0 failures (0 unexpected) in 130.241 (130.276) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 04:39:42.928.
+	 Executed 1 test, with 0 failures (0 unexpected) in 130.241 (130.281) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 04:39:42.929.
+	 Executed 1 test, with 0 failures (0 unexpected) in 130.241 (130.284) seconds
+2026-12-24 04:39:43.710 xcodebuild[33841:93504] [MT] IDETestOperationsObserverDebug: 167.341 elapsed -- Testing started completed.
+2026-12-24 04:39:43.710 xcodebuild[33841:93504] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 04:39:43.710 xcodebuild[33841:93504] [MT] IDETestOperationsObserverDebug: 167.341 sec, +167.341 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios27se-iphone-se-3rd-generation-en-US-clair/installation-calme-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
