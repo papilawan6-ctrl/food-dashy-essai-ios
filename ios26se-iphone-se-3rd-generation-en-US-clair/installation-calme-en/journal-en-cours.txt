@@ -7,3 +7,22 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:DF9AFFB3-33DF-4406-8B83-8C96AE26BAFB, OS:26.5, name:essai-ios26se-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:DF9AFFB3-33DF-4406-8B83-8C96AE26BAFB, OS:26.5, name:essai-ios26se-iphone-se-3rd-generation-en-US-clair }
+2026-12-24 05:05:03.081965+0000 EssaiUITests-Runner[39382:107436] [Default] Running tests...
+objc[39382]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108bb4310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 05:05:09.931.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 05:05:09.931.
+Test Suite 'EssaiUITests' started at 2026-12-24 05:05:09.931.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-24 05:05:09.933
+    t =     0.63s Set Up
+    t =     0.63s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 26.5 ; écran 375 x 667 ; app en ; début 2026-12-24T05:05:09Z
+    t =     0.84s Open com.apple.mobilesafari
+    t =     0.84s     Launch com.apple.mobilesafari
+    t =     3.29s         Setting up automation session
+    t =     7.64s Find the Application 'com.apple.mobilesafari'
+    t =     7.81s Ignoring failure to get hierarchy for remote element in process 40116 (Error getting main window kAXErrorServerNotFound)
+    t =     7.96s Opening default application for URL https://www.fooddashy.com/en
+    t =    10.41s Find the Application 'com.apple.mobilesafari'
