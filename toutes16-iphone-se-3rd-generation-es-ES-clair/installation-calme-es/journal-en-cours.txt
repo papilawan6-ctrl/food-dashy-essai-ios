@@ -7,3 +7,19 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:C0A36B5D-682E-4C5B-B039-74F58A45F037, OS:16.4, name:essai-toutes16-iphone-se-3rd-generation-es-ES-clair }
 { platform:iOS Simulator, arch:x86_64, id:C0A36B5D-682E-4C5B-B039-74F58A45F037, OS:16.4, name:essai-toutes16-iphone-se-3rd-generation-es-ES-clair }
+
+
+*** If you believe this error represents a bug, please attach the result bundle at /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-se-3rd-generation-es-ES-clair/installation-calme-es/resultat.xcresult
+
+2026-12-24 23:50:42.376 xcodebuild[91442:228345] [MT] IDETestOperationsObserverDebug: 366.584 elapsed -- Testing started completed.
+2026-12-24 23:50:42.376 xcodebuild[91442:228345] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 23:50:42.376 xcodebuild[91442:228345] [MT] IDETestOperationsObserverDebug: 366.584 sec, +366.584 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-se-3rd-generation-es-ES-clair/installation-calme-es/resultat.xcresult
+
+Testing failed:
+	EssaiUITests-Runner (92086) encountered an error (Test runner never began executing tests after launching)
+
+** TEST EXECUTE FAILED **
+
