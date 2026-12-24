@@ -1,60 +1,60 @@
-NOTE [  52 s] OK S1 analyse, bas : barre de l'app de 656 à 747, barre de Safari à partir de 762
-NOTE [  52 s] OK R5 analyse : dernier élément « Choose a photo » finit à 558, barre de l'app à 656
-    t =    51.42s Find the Application 'com.apple.mobilesafari'
-    t =    51.54s Opening default application for URL https://www.fooddashy.com/en?tab=ingredients
-    t =    53.75s Find the Application 'com.apple.mobilesafari'
-    t =    53.78s Ignoring failure to get hierarchy for remote element in process 65570 (Error getting main window kAXErrorServerNotFound)
-    t =    55.85s Find the Application 'com.apple.mobilesafari'
-    t =    59.58s Find the Application 'com.apple.mobilesafari'
-    t =    61.53s Find the Application 'com.apple.mobilesafari'
-NOTE [  62 s] OK S1 chez-moi, haut : barre de l'app de 656 à 747, barre de Safari à partir de 762
-    t =    61.66s Swipe up Application 'com.apple.mobilesafari'
-    t =    61.66s     Find the Application 'com.apple.mobilesafari'
-    t =    61.72s     Check for interrupting elements affecting "Safari" Application
-    t =    61.78s     Synthesize event
-    t =    63.11s Find the Application 'com.apple.mobilesafari'
-    t =    63.26s Swipe up Application 'com.apple.mobilesafari'
-    t =    63.27s     Find the Application 'com.apple.mobilesafari'
-    t =    63.31s     Check for interrupting elements affecting "Safari" Application
-    t =    63.34s     Synthesize event
-    t =    64.65s Find the Application 'com.apple.mobilesafari'
-    t =    64.79s Swipe up Application 'com.apple.mobilesafari'
-    t =    64.79s     Find the Application 'com.apple.mobilesafari'
-    t =    64.83s     Check for interrupting elements affecting "Safari" Application
-    t =    64.87s     Synthesize event
-    t =    66.18s Find the Application 'com.apple.mobilesafari'
-    t =    66.50s Find the Application 'com.apple.mobilesafari'
-NOTE [  67 s] OK S1 chez-moi, bas : barre de l'app de 656 à 747, barre de Safari à partir de 762
-NOTE [  67 s] OK R5 chez-moi : dernier élément « History » finit à 562, barre de l'app à 656
-    t =    66.61s Find the Application 'com.apple.mobilesafari'
-    t =    66.74s Opening default application for URL https://www.fooddashy.com/en?tab=vegan
-    t =    68.78s Find the Application 'com.apple.mobilesafari'
-    t =    68.80s Ignoring failure to get hierarchy for remote element in process 65769 (Error getting main window kAXErrorServerNotFound)
-    t =    70.84s Find the Application 'com.apple.mobilesafari'
-    t =    73.64s Find the Application 'com.apple.mobilesafari'
-    t =    75.54s Find the Application 'com.apple.mobilesafari'
-NOTE [  76 s] OK S1 vegetarien, haut : barre de l'app de 656 à 747, barre de Safari à partir de 762
-    t =    75.73s Swipe up Application 'com.apple.mobilesafari'
-    t =    75.73s     Find the Application 'com.apple.mobilesafari'
-    t =    75.78s     Check for interrupting elements affecting "Safari" Application
-    t =    75.83s     Synthesize event
-    t =    77.16s Find the Application 'com.apple.mobilesafari'
-    t =    77.29s Swipe up Application 'com.apple.mobilesafari'
-    t =    77.29s     Find the Application 'com.apple.mobilesafari'
-    t =    77.32s     Check for interrupting elements affecting "Safari" Application
-    t =    77.36s     Synthesize event
-    t =    78.65s Find the Application 'com.apple.mobilesafari'
-    t =    78.75s Swipe up Application 'com.apple.mobilesafari'
-    t =    78.75s     Find the Application 'com.apple.mobilesafari'
-    t =    78.79s     Check for interrupting elements affecting "Safari" Application
-    t =    78.84s     Synthesize event
-    t =    80.14s Find the Application 'com.apple.mobilesafari'
-    t =    80.48s Find the Application 'com.apple.mobilesafari'
-NOTE [  81 s] OK S1 vegetarien, bas : barre de l'app de 656 à 747, barre de Safari à partir de 762
-NOTE [  81 s] OK R5 vegetarien : dernier élément « History » finit à 586, barre de l'app à 656
-    t =    80.61s Find the Application 'com.apple.mobilesafari'
-    t =    80.70s Opening default application for URL https://www.fooddashy.com/en/guide
-    t =    82.77s Find the Application 'com.apple.mobilesafari'
-    t =    82.80s Ignoring failure to get hierarchy for remote element in process 66862 (Error getting main window kAXErrorServerNotFound)
     t =    84.87s Find the Application 'com.apple.mobilesafari'
     t =    88.34s Find the Application 'com.apple.mobilesafari'
+    t =    90.13s Find the Application 'com.apple.mobilesafari'
+NOTE [  90 s] OK S1 guide, haut : barre de l'app de 656 à 747, barre de Safari à partir de 762
+    t =    90.25s Swipe up Application 'com.apple.mobilesafari'
+    t =    90.25s     Find the Application 'com.apple.mobilesafari'
+    t =    90.30s     Check for interrupting elements affecting "Safari" Application
+    t =    90.36s     Synthesize event
+    t =    91.68s Find the Application 'com.apple.mobilesafari'
+    t =    91.87s Swipe up Application 'com.apple.mobilesafari'
+    t =    91.87s     Find the Application 'com.apple.mobilesafari'
+    t =    91.92s     Check for interrupting elements affecting "Safari" Application
+    t =    92.00s     Synthesize event
+    t =    93.32s Find the Application 'com.apple.mobilesafari'
+    t =    93.56s Swipe up Application 'com.apple.mobilesafari'
+    t =    93.56s     Find the Application 'com.apple.mobilesafari'
+    t =    93.62s     Check for interrupting elements affecting "Safari" Application
+    t =    93.68s     Synthesize event
+    t =    95.00s Find the Application 'com.apple.mobilesafari'
+    t =    95.20s Swipe up Application 'com.apple.mobilesafari'
+    t =    95.20s     Find the Application 'com.apple.mobilesafari'
+    t =    95.26s     Check for interrupting elements affecting "Safari" Application
+    t =    95.32s     Synthesize event
+    t =    96.63s Find the Application 'com.apple.mobilesafari'
+    t =    96.75s Swipe up Application 'com.apple.mobilesafari'
+    t =    96.76s     Find the Application 'com.apple.mobilesafari'
+    t =    96.80s     Check for interrupting elements affecting "Safari" Application
+    t =    96.84s     Synthesize event
+    t =    98.16s Find the Application 'com.apple.mobilesafari'
+    t =    98.45s Find the Application 'com.apple.mobilesafari'
+NOTE [  99 s] OK S1 guide, bas : barre de l'app de 656 à 747, barre de Safari à partir de 762
+NOTE [  99 s] OK R5 guide : dernier élément « 11. Support and privacy » finit à 597, barre de l'app à 656
+    t =    98.58s Find the Application 'com.apple.mobilesafari'
+    t =    98.70s Opening default application for URL https://www.fooddashy.com/en/connexion
+    t =   100.75s Find the Application 'com.apple.mobilesafari'
+    t =   100.78s Ignoring failure to get hierarchy for remote element in process 67718 (Error getting main window kAXErrorServerNotFound)
+    t =   102.83s Find the Application 'com.apple.mobilesafari'
+    t =   105.47s Find the Application 'com.apple.mobilesafari'
+    t =   107.25s Find the Application 'com.apple.mobilesafari'
+NOTE [ 108 s] OK S1 connexion, haut : barre de l'app de 656 à 747, barre de Safari à partir de 762
+    t =   107.36s Swipe up Application 'com.apple.mobilesafari'
+    t =   107.36s     Find the Application 'com.apple.mobilesafari'
+    t =   107.39s     Check for interrupting elements affecting "Safari" Application
+    t =   107.43s     Synthesize event
+    t =   108.75s Find the Application 'com.apple.mobilesafari'
+    t =   108.83s Swipe up Application 'com.apple.mobilesafari'
+    t =   108.83s     Find the Application 'com.apple.mobilesafari'
+    t =   108.86s     Check for interrupting elements affecting "Safari" Application
+    t =   108.90s     Synthesize event
+    t =   110.21s Find the Application 'com.apple.mobilesafari'
+    t =   110.29s Swipe up Application 'com.apple.mobilesafari'
+    t =   110.29s     Find the Application 'com.apple.mobilesafari'
+    t =   110.33s     Check for interrupting elements affecting "Safari" Application
+    t =   110.38s     Synthesize event
+    t =   111.70s Find the Application 'com.apple.mobilesafari'
+    t =   111.94s Find the Application 'com.apple.mobilesafari'
+NOTE [ 112 s] OK S1 connexion, bas : barre de l'app de 656 à 747, barre de Safari à partir de 762
+NOTE [ 112 s] OK R5 connexion : dernier élément « Sign up » finit à 581, barre de l'app à 656
+    t =   112.03s Find the Application 'com.apple.mobilesafari'
+    t =   112.11s Opening default application for URL https://www.fooddashy.com/en/inscription
