@@ -1,0 +1,9 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=ACB9F0E7-047D-471C-953C-6AAB6D4728E0" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
+
+Writing result bundle at path:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios26-iphone-17-en-US-clair/installation-calme-en/resultat.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:ACB9F0E7-047D-471C-953C-6AAB6D4728E0, OS:26.5, name:essai-ios26-iphone-17-en-US-clair }
+{ platform:iOS Simulator, arch:x86_64, id:ACB9F0E7-047D-471C-953C-6AAB6D4728E0, OS:26.5, name:essai-ios26-iphone-17-en-US-clair }
