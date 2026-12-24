@@ -1,13 +1,3 @@
-    t =   233.17s Find the Application 'com.apple.mobilesafari'
-NOTE [ 233 s] OK S1 jus, bas : barre de l'app de 628 à 718, barre de Safari à partir de 726
-NOTE [ 233 s] OK R5 jus : dernier élément « Fresh lemonade » finit à 529, barre de l'app à 628
-    t =   233.26s Find the Application 'com.apple.mobilesafari'
-    t =   233.35s Opening default application for URL https://www.fooddashy.com/en/planning
-    t =   235.39s Find the Application 'com.apple.mobilesafari'
-    t =   237.46s Find the Application 'com.apple.mobilesafari'
-    t =   239.17s Find the Application 'com.apple.mobilesafari'
-NOTE [ 239 s] OK S1 planning, haut : barre de l'app de 629 à 718, barre de Safari à partir de 726
-    t =   239.24s Swipe up Application 'com.apple.mobilesafari'
     t =   239.24s     Find the Application 'com.apple.mobilesafari'
     t =   239.27s     Check for interrupting elements affecting "Safari" Application
     t =   239.31s     Synthesize event
@@ -58,3 +48,13 @@ Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 23:03:08.987.
 	 Executed 1 test, with 0 failures (0 unexpected) in 255.293 (255.295) seconds
 Test Suite 'Selected tests' passed at 2026-12-24 23:03:08.987.
 	 Executed 1 test, with 0 failures (0 unexpected) in 255.293 (255.296) seconds
+2026-12-24 23:03:09.927 xcodebuild[47114:594786] [MT] IDETestOperationsObserverDebug: 269.942 elapsed -- Testing started completed.
+2026-12-24 23:03:09.928 xcodebuild[47114:594786] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 23:03:09.928 xcodebuild[47114:594786] [MT] IDETestOperationsObserverDebug: 269.942 sec, +269.942 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes17-iphone-16-en-GB-clair/pages-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
