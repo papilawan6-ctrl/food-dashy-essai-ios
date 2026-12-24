@@ -1,30 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=C5768253-275E-4F25-9A5C-47D6DCBB9621" -destination-timeout 900 -parallel-testing-en
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios273-iphone-14-en-US-sombre/pages-en/resultat.xcresult
-
-2026-12-24 05:52:04.233028+0000 EssaiUITests-Runner[58693:151572] [Default] Running tests...
-objc[58693]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.DJqxMh/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Accessib
-objc[58693]: Class AXSpringBoardUtilities is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.DJqxMh/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBun
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-24 05:52:13.380.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-24 05:52:13.381.
-Test Suite 'EssaiUITests' started at 2026-12-24 05:52:13.382.
-Test Case '-[EssaiUITests.EssaiUITests testPages]' started.
-    t =     0.06s Start Test at 2026-12-24 05:52:13.439
-    t =     0.99s Set Up
-    t =     0.99s Find the Application 'com.apple.springboard'
-NOTE [   2 s] attente des animations retirée : oui
-NOTE [   2 s] PAGES : iOS 27.3 ; écran 390 x 844 ; app en ; début 2026-12-24T05:52:12Z
-    t =     1.37s Open com.apple.mobilesafari
-    t =     1.37s     Launch com.apple.mobilesafari
-    t =     1.82s         Setting up automation session
-    t =     9.10s Find the Application 'com.apple.mobilesafari'
-    t =     9.92s Opening default application for URL https://www.fooddashy.com/en
-    t =    12.46s Find the Application 'com.apple.mobilesafari'
-    t =    14.55s Find the Application 'com.apple.mobilesafari'
-    t =    16.88s Find the Application 'com.apple.mobilesafari'
     t =    18.97s Find the Application 'com.apple.mobilesafari'
     t =    21.30s Find the Application 'com.apple.mobilesafari'
     t =    23.60s Find the Application 'com.apple.mobilesafari'
+    t =    25.80s Find the Application 'com.apple.mobilesafari'
+    t =    27.87s Find the Application 'com.apple.mobilesafari'
+    t =    30.28s Find the Application 'com.apple.mobilesafari'
+    t =    32.17s Find the Application 'com.apple.mobilesafari'
+NOTE [  33 s] OK S1 accueil, haut : barre de l'app de 656 à 747, barre de Safari à partir de 762
+    t =    32.32s Swipe up Application 'com.apple.mobilesafari'
+    t =    32.32s     Find the Application 'com.apple.mobilesafari'
+    t =    32.36s     Check for interrupting elements affecting "Safari" Application
+    t =    32.42s     Synthesize event
+    t =    33.94s Find the Application 'com.apple.mobilesafari'
+    t =    34.26s Swipe up Application 'com.apple.mobilesafari'
+    t =    34.26s     Find the Application 'com.apple.mobilesafari'
+    t =    34.32s     Check for interrupting elements affecting "Safari" Application
+    t =    34.38s     Synthesize event
+    t =    35.72s Find the Application 'com.apple.mobilesafari'
+    t =    35.86s Swipe up Application 'com.apple.mobilesafari'
+    t =    35.86s     Find the Application 'com.apple.mobilesafari'
+    t =    35.91s     Check for interrupting elements affecting "Safari" Application
+    t =    35.98s     Synthesize event
+    t =    37.29s Find the Application 'com.apple.mobilesafari'
+    t =    37.68s Find the Application 'com.apple.mobilesafari'
+NOTE [  38 s] OK S1 accueil, bas : barre de l'app de 656 à 747, barre de Safari à partir de 762
+NOTE [  38 s] OK R5 accueil : dernier élément « History » finit à 586, barre de l'app à 656
+    t =    37.84s Find the Application 'com.apple.mobilesafari'
+    t =    38.00s Opening default application for URL https://www.fooddashy.com/en?tab=analyse
+    t =    40.08s Find the Application 'com.apple.mobilesafari'
+    t =    42.85s Find the Application 'com.apple.mobilesafari'
+    t =    44.87s Find the Application 'com.apple.mobilesafari'
+NOTE [  46 s] OK S1 analyse, haut : barre de l'app de 656 à 747, barre de Safari à partir de 762
+    t =    45.03s Swipe up Application 'com.apple.mobilesafari'
+    t =    45.03s     Find the Application 'com.apple.mobilesafari'
+    t =    45.06s     Check for interrupting elements affecting "Safari" Application
+    t =    45.12s     Synthesize event
+    t =    46.45s Find the Application 'com.apple.mobilesafari'
+    t =    46.57s Swipe up Application 'com.apple.mobilesafari'
+    t =    46.58s     Find the Application 'com.apple.mobilesafari'
+    t =    46.63s     Check for interrupting elements affecting "Safari" Application
+    t =    46.71s     Synthesize event
+    t =    48.03s Find the Application 'com.apple.mobilesafari'
+    t =    48.22s Swipe up Application 'com.apple.mobilesafari'
+    t =    48.22s     Find the Application 'com.apple.mobilesafari'
+    t =    48.28s     Check for interrupting elements affecting "Safari" Application
+    t =    48.33s     Synthesize event
+    t =    49.65s Find the Application 'com.apple.mobilesafari'
+    t =    50.05s Find the Application 'com.apple.mobilesafari'
+NOTE [  51 s] OK S1 analyse, bas : barre de l'app de 656 à 747, barre de Safari à partir de 762
+NOTE [  51 s] OK R5 analyse : dernier élément « Choose a photo » finit à 558, barre de l'app à 656
+    t =    50.23s Find the Application 'com.apple.mobilesafari'
+    t =    50.42s Opening default application for URL https://www.fooddashy.com/en?tab=ingredients
+    t =    52.51s Find the Application 'com.apple.mobilesafari'
+    t =    55.35s Find the Application 'com.apple.mobilesafari'
+    t =    57.37s Find the Application 'com.apple.mobilesafari'
+NOTE [  58 s] OK S1 chez-moi, haut : barre de l'app de 656 à 747, barre de Safari à partir de 762
+    t =    57.52s Swipe up Application 'com.apple.mobilesafari'
+    t =    57.52s     Find the Application 'com.apple.mobilesafari'
+    t =    57.56s     Check for interrupting elements affecting "Safari" Application
+    t =    57.62s     Synthesize event
