@@ -1,7 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_27.2.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=6E000D4E-9A71-4E33-9C17-293ED7FEBA42" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/langues27-iphone-se-3rd-generation-ar-SA-clair/installation-calme-ar/resultat.xcresult
-
-2026-12-24 06:42:25.175349+0000 EssaiUITests-Runner[18816:313777] [Default] Running tests...
+    t =    34.27s     Synthesize event
+    t =    34.27s         Find the Application 'com.apple.mobilesafari'
+    t =    34.31s         Find the Application 'com.apple.mobilesafari'
+    t =    34.36s         Find the Application 'com.apple.mobilesafari'
+    t =    36.50s Find the Application 'com.apple.mobilesafari'
+    t =    36.61s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 527.0)
+    t =    36.61s     Find the Application 'com.apple.mobilesafari'
+    t =    36.64s     Check for interrupting elements affecting "سفاري" Application
+    t =    36.69s     Synthesize event
+    t =    36.70s         Find the Application 'com.apple.mobilesafari'
+    t =    36.73s         Find the Application 'com.apple.mobilesafari'
+    t =    36.77s         Find the Application 'com.apple.mobilesafari'
+    t =    38.93s Find the Application 'com.apple.mobilesafari'
+    t =    39.05s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 527.0)
+    t =    39.05s     Find the Application 'com.apple.mobilesafari'
+    t =    39.09s     Check for interrupting elements affecting "سفاري" Application
+    t =    39.13s     Synthesize event
+    t =    39.14s         Find the Application 'com.apple.mobilesafari'
+    t =    39.17s         Find the Application 'com.apple.mobilesafari'
+    t =    39.22s         Find the Application 'com.apple.mobilesafari'
+    t =    41.40s Find the Application 'com.apple.mobilesafari'
+    t =    41.50s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 527.0)
+    t =    41.50s     Find the Application 'com.apple.mobilesafari'
+    t =    41.55s     Check for interrupting elements affecting "سفاري" Application
+    t =    41.59s     Synthesize event
+    t =    41.60s         Find the Application 'com.apple.mobilesafari'
+    t =    41.65s         Find the Application 'com.apple.mobilesafari'
+    t =    41.69s         Find the Application 'com.apple.mobilesafari'
+    t =    43.92s Find the Application 'com.apple.mobilesafari'
+    t =    44.82s Find the Application 'com.apple.mobilesafari'
+NOTE [  45 s] je-le-fais : « سأفعلها الآن » dans Safari id= type=9 x=16.0 y=501.0 l=231.0 h=52.0 milieu=131.5 ; visible sans glisser
+    t =    44.93s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (131.5, 527.0)
+    t =    44.93s     Find the Application 'com.apple.mobilesafari'
+    t =    44.96s     Check for interrupting elements affecting "سفاري" Application
+    t =    45.01s     Synthesize event
+    t =    45.01s         Find the Application 'com.apple.mobilesafari'
+    t =    45.05s         Find the Application 'com.apple.mobilesafari'
+    t =    45.11s         Find the Application 'com.apple.mobilesafari'
+    t =    45.44s Find the Application 'com.apple.mobilesafari'
+    t =    48.27s Requesting snapshot of accessibility hierarchy for app with pid 19561
+    t =    48.73s Requesting snapshot of accessibility hierarchy for app with pid 19561
+    t =    48.80s Find the Application 'com.apple.mobilesafari'
+NOTE [  49 s] bouton du bas : « علامات التبويب » id=TabOverviewButton x=34.0 y=585.0 l=48.0 h=48.0 milieu=58.0
+NOTE [  49 s] bouton du bas : « تحديث » id=ReloadButton x=103.0 y=598.0 l=18.0 h=22.0 milieu=112.0
+NOTE [  49 s] bouton du bas : « قائمة الصفحة » id=MoreMenuButton x=237.0 y=585.0 l=48.0 h=48.0 milieu=261.0
+NOTE [  49 s] bouton du bas : « رجوع » id=BackButton x=293.0 y=585.0 l=48.0 h=48.0 milieu=317.0
+NOTE [  49 s] OK S3 : flèche à x=260.3, bouton « قائمة الصفحة » à x=261.0, écart 0.7 points (6 au plus)
+    t =    48.92s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (260.3, 609.0)
+    t =    48.92s     Find the Application 'com.apple.mobilesafari'
+    t =    48.95s     Check for interrupting elements affecting "سفاري" Application
+    t =    48.98s     Synthesize event
+    t =    48.98s         Find the Application 'com.apple.mobilesafari'
+    t =    49.01s         Find the Application 'com.apple.mobilesafari'
+    t =    49.05s         Find the Application 'com.apple.mobilesafari'
+    t =    51.98s Requesting snapshot of accessibility hierarchy for app with pid 19561
+    t =    52.78s Requesting snapshot of accessibility hierarchy for app with pid 19561
+    t =    52.87s Find the Application 'com.apple.mobilesafari'
+    t =    53.77s Find the Application 'com.apple.mobilesafari'
+    t =    53.85s Requesting snapshot of accessibility hierarchy for app with pid 19561
+    t =    54.49s Requesting snapshot of accessibility hierarchy for app with pid 19561
