@@ -1,0 +1,80 @@
+    t =    75.24s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    76.23s Find the Application 'com.apple.mobilesafari'
+    t =    76.36s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    77.07s Requesting snapshot of accessibility hierarchy for app with pid 88484
+NOTE [  77 s] en-voir-plus : « Ver más » dans Safari id=actionGroupCell type=75 x=269.5 y=509.0 l=82.0 h=133.5 milieu=310.5 ; visible sans glisser
+    t =    77.20s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (310.5, 575.8)
+    t =    77.20s     Find the Application 'com.apple.mobilesafari'
+    t =    77.25s     Check for interrupting elements affecting "Safari" Application
+    t =    77.33s     Synthesize event
+    t =    77.33s         Find the Application 'com.apple.mobilesafari'
+    t =    77.42s         Find the Application 'com.apple.mobilesafari'
+    t =    77.51s         Find the Application 'com.apple.mobilesafari'
+NOTE [  78 s] OK MOT en-voir-plus : l'iPhone affiche « Ver más », le guide aussi
+    t =    77.93s Find the Application 'com.apple.mobilesafari'
+    t =    81.08s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    82.35s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    82.54s Find the Application 'com.apple.mobilesafari'
+    t =    83.55s Find the Application 'com.apple.mobilesafari'
+    t =    83.76s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    84.81s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    85.82s Find the Application 'com.apple.mobilesafari'
+    t =    86.00s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    87.15s Requesting snapshot of accessibility hierarchy for app with pid 88484
+NOTE [  87 s] sur-ecran : « Añadir a pantalla de inicio » dans Safari id=actionGroupCell type=75 x=16.0 y=578.5 l=343.0 h=50.5 milieu=187.5 ; visible sans glisser
+    t =    87.39s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 603.8)
+    t =    87.39s     Find the Application 'com.apple.mobilesafari'
+    t =    87.48s     Check for interrupting elements affecting "Safari" Application
+    t =    87.58s     Synthesize event
+    t =    87.59s         Find the Application 'com.apple.mobilesafari'
+    t =    87.70s         Find the Application 'com.apple.mobilesafari'
+    t =    87.83s         Find the Application 'com.apple.mobilesafari'
+NOTE [  88 s] OK MOT sur-ecran : l'iPhone affiche « Añadir a pantalla de inicio », le guide aussi
+    t =   113.65s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =   115.71s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =   115.98s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =   117.42s Requesting snapshot of accessibility hierarchy for app with pid 88484
+NOTE [ 118 s] titre de la fenêtre : « Añadir a pantalla de inicio » x=16.0 y=578.5 l=343.0 h=50.5 milieu=187.5
+NOTE [ 118 s] OK MOT app-web : l'iPhone affiche « Abrir como app web », le guide aussi
+    t =   117.71s Find the Application 'com.apple.mobilesafari'
+    t =   118.90s Find the Application 'com.apple.mobilesafari'
+    t =   119.11s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =   120.44s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =   121.49s Find the Application 'com.apple.mobilesafari'
+NOTE [ 122 s] ajouter : « Añadir » dans Safari id= type=9 x=278.5 y=60.0 l=76.5 h=36.0 milieu=316.8 ; visible sans glisser
+    t =   121.67s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (316.8, 78.0)
+    t =   121.67s     Find the Application 'com.apple.mobilesafari'
+    t =   121.82s     Check for interrupting elements affecting "Safari" Application
+    t =   122.01s     Synthesize event
+    t =   122.03s         Find the Application 'com.apple.mobilesafari'
+    t =   122.20s         Find the Application 'com.apple.mobilesafari'
+    t =   122.37s         Find the Application 'com.apple.mobilesafari'
+NOTE [ 123 s] OK MOT ajouter : l'iPhone affiche « Añadir », le guide aussi
+    t =   130.99s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =   132.04s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =   132.04s         Checking existence of `"Food Dashy" Icon`
+    t =   135.25s Find the "Food Dashy" Icon
+NOTE [ 135 s] OK S5 : icône « Food Dashy »
+    t =   135.31s Tap "Food Dashy" Icon
+    t =   135.31s     Find the "Food Dashy" Icon
+    t =   135.37s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =   135.43s     Synthesize event
+NOTE [ 156 s] fin 2026-12-24T23:02:52Z
+    t =   156.16s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' passed (156.701 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 23:02:52.684.
+	 Executed 1 test, with 0 failures (0 unexpected) in 156.701 (156.707) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 23:02:52.685.
+	 Executed 1 test, with 0 failures (0 unexpected) in 156.701 (156.708) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 23:02:52.686.
+	 Executed 1 test, with 0 failures (0 unexpected) in 156.701 (156.710) seconds
+2026-12-24 23:02:53.912 xcodebuild[85843:226277] [MT] IDETestOperationsObserverDebug: 182.156 elapsed -- Testing started completed.
+2026-12-24 23:02:53.913 xcodebuild[85843:226277] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 23:02:53.913 xcodebuild[85843:226277] [MT] IDETestOperationsObserverDebug: 182.156 sec, +182.156 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/langues26-iphone-se-3rd-generation-es-ES-clair/installation-calme-es/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
