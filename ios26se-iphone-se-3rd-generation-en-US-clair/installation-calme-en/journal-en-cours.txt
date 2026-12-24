@@ -7,3 +7,13 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:FCB33DEB-ACEC-46EA-8738-52F0F5BA5E78, OS:26.5, name:essai-ios26se-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:FCB33DEB-ACEC-46EA-8738-52F0F5BA5E78, OS:26.5, name:essai-ios26se-iphone-se-3rd-generation-en-US-clair }
+2026-12-24 22:51:24.713187+0000 EssaiUITests-Runner[27696:78686] [Default] Running tests...
+objc[27696]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10873c310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 22:51:32.336.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 22:51:32.339.
+Test Suite 'EssaiUITests' started at 2026-12-24 22:51:32.339.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-24 22:51:32.342
+    t =     0.73s Set Up
+    t =     0.73s Find the Application 'com.apple.springboard'
