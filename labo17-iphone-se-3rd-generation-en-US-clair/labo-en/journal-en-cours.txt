@@ -23,3 +23,33 @@ NOTE [   1 s] LABO : iOS 17.5 ; écran 375 x 667
     t =     2.13s         Wait for com.apple.mobilesafari to idle
     t =     7.65s Opening default application for URL http://localhost:8123/labo.html
     t =     7.99s     Wait for com.apple.mobilesafari to idle
+    t =    18.34s Find the Application 'com.apple.mobilesafari'
+NOTE [  19 s] page lue : oui
+    t =    18.54s Find the Application 'com.apple.mobilesafari'
+    t =    18.73s Requesting snapshot of accessibility hierarchy for app with pid 35889
+    t =    19.18s Requesting snapshot of accessibility hierarchy for app with pid 35889
+    t =    19.28s Swipe up Application 'com.apple.mobilesafari'
+    t =    19.28s     Wait for com.apple.mobilesafari to idle
+    t =    19.28s     Find the Application 'com.apple.mobilesafari'
+    t =    19.31s     Check for interrupting elements affecting "Safari" Application
+    t =    19.36s     Synthesize event
+    t =    19.93s     Wait for com.apple.mobilesafari to idle
+NOTE [  23 s] fin 2026-12-24T20:18:51Z
+    t =    22.56s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testLabo]' passed (22.816 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 20:18:51.387.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.816 (22.817) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 20:18:51.388.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.816 (22.817) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 20:18:51.388.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.816 (22.822) seconds
+2026-12-24 20:18:51.976 xcodebuild[34671:94049] [MT] IDETestOperationsObserverDebug: 43.910 elapsed -- Testing started completed.
+2026-12-24 20:18:51.976 xcodebuild[34671:94049] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 20:18:51.976 xcodebuild[34671:94049] [MT] IDETestOperationsObserverDebug: 43.910 sec, +43.910 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/labo17-iphone-se-3rd-generation-en-US-clair/labo-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

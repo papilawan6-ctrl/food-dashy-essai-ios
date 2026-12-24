@@ -1,0 +1,119 @@
+Attributes: Application, 0x101638100, pid: 35889, label: 'Safari'
+Element subtree:
+ →Application, 0x101638100, pid: 35889, label: 'Safari'
+    Window (Main), 0x101637d90, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x10163a690, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x10163ad70, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x101638480, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=4E334227-E92B-48A5-88BD-04BD6F1FFF48&SupportsTabBar=false&UsingLoweredBar=true&UsingUnifiedBar=false'
+            Other, 0x101637a20, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x10163b110, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x10163b470, {{0.0, 0.0}, {375.0, 20.0}}
+                  Other, 0x10163aa00, {{0.0, 0.0}, {375.0, 20.0}}
+                    Other, 0x10163bb80, {{0.0, 0.0}, {375.0, 20.0}}
+                Other, 0x10163bf20, {{0.0, 0.0}, {375.0, 20.0}}
+                ScrollView, 0x10163b7f0, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x10163c640, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=D43E64D4-7DEC-4B9B-8CDD-4F926FA004C4&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=35947'
+                    WebView, 0x10163c9a0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'WebView'
+                      WebView, 0x10163c2a0, {{0.0, 0.0}, {375.0, 667.0}}
+                        WebView, 0x10163cd20, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x10163d410, {{0.0, 0.0}, {375.0, 667.0}}
+                            Other, 0x10163d7b0, {{0.0, 0.0}, {375.0, 667.0}}
+                              Other, 0x10163db30, {{0.0, 20.0}, {375.0, 667.0}}
+                                Other, 0x10163d0a0, {{0.0, 20.0}, {376.0, 1028.0}}, label: 'Labo', Focused
+                                  StaticText, 0x10163e1e0, {{16.0, 40.0}, {134.0, 14.0}}, label: 'A actuel : balance + bloc', value: A actuel : balance..., Focused
+                                  Other, 0x10163ecf0, {{16.0, 55.0}, {343.0, 44.0}}, label: 'Tap “Share” ↑', value: 2, Focused
+                                    StaticText, 0x10163de90, {{16.0, 55.0}, {47.0, 32.0}}, label: 'Tap ', value: Tap , Focused
+                                    StaticText, 0x10163f3b0, {{62.0, 55.0}, {90.0, 32.0}}, label: '“Share”', value: “Share”, Focused
+                                    StaticText, 0x10163f6f0, {{166.0, 62.0}, {22.0, 33.0}}, label: '↑', value: ↑, Focused
+                                  Other, 0x10163f040, {{16.0, 97.0}, {343.0, 33.0}}, label: 'Touchez « Ajouter »', value: 2, Focused
+                                    StaticText, 0x10163fa40, {{16.0, 97.0}, {103.0, 33.0}}, label: 'Touchez ', value: Touchez , Focused
+                                    StaticText, 0x101640120, {{118.0, 97.0}, {130.0, 33.0}}, label: '« Ajouter »', value: « Ajouter », Focused
+                                  Other, 0x101640470, {{16.0, 128.0}, {343.0, 95.0}}, label: 'Touchez « Ajouter sur l’écran d’accueil »', value: 2, Focused
+                                    StaticText, 0x1016407d0, {{16.0, 128.0}, {98.0, 33.0}}, label: 'Touchez', value: Touchez, Focused
+                                    StaticText, 0x10163fdb0, {{16.0, 159.0}, {206.0, 64.0}}, label: '« Ajouter sur l’écran d’accueil »', value: « Ajouter sur l’éc..., Focused
+                                  StaticText, 0x101640e90, {{16.0, 232.0}, {119.0, 15.0}}, label: 'B balance + insécable', value: B balance + inséca..., Focused
+                                  Other, 0x1016411f0, {{16.0, 247.0}, {343.0, 44.0}}, label: 'Tap “Share” ↑', value: 2, Focused
+                                    StaticText, 0x101640b30, {{16.0, 247.0}, {47.0, 33.0}}, label: 'Tap ', value: Tap , Focused
+                                    StaticText, 0x101641930, {{62.0, 247.0}, {90.0, 33.0}}, label: '“Share”', value: “Share”, Focused
+                                    StaticText, 0x101641cb0, {{166.0, 255.0}, {22.0, 33.0}}, label: '↑', value: ↑, Focused
+                                  Other, 0x101641590, {{16.0, 289.0}, {343.0, 33.0}}, label: 'Touchez « Ajouter »', value: 2, Focused
+                                    StaticText, 0x101642030, {{16.0, 289.0}, {103.0, 33.0}}, label: 'Touchez ', value: Touchez , Focused
+                                    StaticText, 0x101642740, {{118.0, 289.0}, {130.0, 33.0}}, label: '« Ajouter »', value: « Ajouter », Focused
+                                  Other, 0x101642ab0, {{16.0, 320.0}, {360.0, 64.0}}, label: 'Touchez « Ajouter sur l’écran d’accueil »', value: 2, Focused
+                                    StaticText, 0x101642e10, {{16.0, 320.0}, {98.0, 33.0}}, label: 'Touchez', value: Touchez, Focused
+                                    StaticText, 0x1016423a0, {{16.0, 351.0}, {360.0, 33.0}}, label: '« Ajouter sur l’écran d’accueil »', value: « Ajouter sur l’éc..., Focused
+                                  StaticText, 0x1016434e0, {{16.0, 393.0}, {120.0, 15.0}}, label: 'C sans balance + bloc', value: C sans balance + b..., Focused
+                                  Other, 0x101643860, {{16.0, 408.0}, {343.0, 45.0}}, label: 'Tap “Share” ↑', value: 2, Focused
+                                    StaticText, 0x101643170, {{16.0, 408.0}, {47.0, 33.0}}, label: 'Tap ', value: Tap , Focused
+                                    StaticText, 0x101643f60, {{62.0, 408.0}, {90.0, 33.0}}, label: '“Share”', value: “Share”, Focused
+                                    StaticText, 0x1016442d0, {{166.0, 416.0}, {22.0, 33.0}}, label: '↑', value: ↑, Focused
+                                  Other, 0x101643bf0, {{16.0, 450.0}, {343.0, 33.0}}, label: 'Touchez « Ajouter »', value: 2, Focused
+                                    StaticText, 0x101644650, {{16.0, 450.0}, {103.0, 33.0}}, label: 'Touchez ', value: Touchez , Focused
+                                    StaticText, 0x101644d40, {{118.0, 450.0}, {130.0, 33.0}}, label: '« Ajouter »', value: « Ajouter », Focused
+                                  Other, 0x1016450a0, {{16.0, 481.0}, {343.0, 95.0}}, label: 'Touchez « Ajouter sur l’écran d’accueil »', value: 2, Focused
+                                    StaticText, 0x101645420, {{16.0, 481.0}, {98.0, 33.0}}, label: 'Touchez', value: Touchez, Focused
+                                    StaticText, 0x1016449f0, {{16.0, 512.0}, {338.0, 64.0}}, label: '« Ajouter sur l’écran d’accueil »', value: « Ajouter sur l’éc..., Focused
+                                  StaticText, 0x101645790, {{16.0, 585.0}, {82.0, 15.0}}, label: 'D pretty + bloc', value: D pretty + bloc, Focused
+                                  Other, 0x101645e50, {{16.0, 600.0}, {343.0, 45.0}}, label: 'Tap “Share” ↑', value: 2, Focused
+                                    StaticText, 0x1016461a0, {{16.0, 600.0}, {47.0, 33.0}}, label: 'Tap ', value: Tap , Focused
+                                    StaticText, 0x101645af0, {{62.0, 600.0}, {90.0, 33.0}}, label: '“Share”', value: “Share”, Focused
+                                    StaticText, 0x101646520, {{166.0, 608.0}, {22.0, 33.0}}, label: '↑', value: ↑, Focused
+                                  Other, 0x101646bd0, {{16.0, 643.0}, {343.0, 33.0}}, label: 'Touchez « Ajouter »', value: 2, Focused
+                                    StaticText, 0x1016476d0, {{16.0, 643.0}, {103.0, 33.0}}, label: 'Touchez ', value: Touchez , Focused
+                                    StaticText, 0x101646880, {{118.0, 643.0}, {130.0, 33.0}}, label: '« Ajouter »', value: « Ajouter », Focused
+                                  Other, 0x101647a50, {{16.0, 674.0}, {343.0, 95.0}}, label: 'Touchez « Ajouter sur l’écran d’accueil »', value: 2, Focused
+                                    StaticText, 0x10163a330, {{16.0, 674.0}, {98.0, 33.0}}, label: 'Touchez', value: Touchez, Focused
+                                    StaticText, 0x101639fd0, {{16.0, 705.0}, {338.0, 64.0}}, label: '« Ajouter sur l’écran d’accueil »', value: « Ajouter sur l’éc..., Focused
+                                  StaticText, 0x101639c60, {{16.0, 778.0}, {116.0, 15.0}}, label: 'P1 point dehors, bloc', value: P1 point dehors, b..., Focused
+                                  Other, 0x1016398f0, {{16.0, 794.0}, {343.0, 41.0}}, Focused
+                                    StaticText, 0x1016395a0, {{16.0, 794.0}, {178.0, 21.0}}, label: 'Keep going until you see', value: Keep going until y..., Focused
+                                    StaticText, 0x101647da0, {{16.0, 814.0}, {163.0, 21.0}}, label: '“Add to Home Screen”', value: “Add to Home Screen”, Focused
+                                    StaticText, 0x101648100, {{178.0, 814.0}, {5.0, 21.0}}, label: '.', value: ., Focused
+                                  StaticText, 0x101639220, {{16.0, 844.0}, {119.0, 15.0}}, label: 'P2 point dedans, bloc', value: P2 point dedans, b..., Focused
+                                  Other, 0x101638ea0, {{16.0, 860.0}, {343.0, 41.0}}, Focused
+                                    StaticText, 0x101638b50, {{16.0, 860.0}, {178.0, 21.0}}, label: 'Keep going until you see', value: Keep going until y..., Focused
+                                    StaticText, 0x1016387f0, {{16.0, 880.0}, {164.0, 21.0}}, label: '“Add to Home Screen”.', value: “Add to Home Scree..., Focused
+                                  StaticText, 0x1016376c0, {{16.0, 910.0}, {148.0, 15.0}}, label: 'P3 point dedans, insécable', value: P3 point dedans, i..., Focused
+                                  Other, 0x101637330, {{16.0, 926.0}, {345.0, 21.0}}, Focused
+                                    StaticText, 0x1016487e0, {{16.0, 926.0}, {182.0, 21.0}}, label: 'Keep going until you see', value: Keep going until y..., Focused
+                                    StaticText, 0x101648ea0, {{197.0, 926.0}, {165.0, 21.0}}, label: '“Add to Home Screen”.', value: “Add to Home Scree..., Focused
+                                  Button, 0x101649540, {{16.0, 948.0}, {85.0, 21.0}}, label: 'LABO PRET', Focused
+                        Other, 0x1016491f0, {{342.0, 20.0}, {30.0, 546.5}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                        Other, 0x101648b40, {{0.0, 533.5}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 2 pages', value: 0%
+            Other, 0x1016498c0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'CapsuleViewController'
+              Image, 0x10164a320, {{-16.0, 535.5}, {407.0, 123.5}}, identifier: 'capsule_with_toolbar_shadow'
+              Other, 0x10164a6c0, {{0.0, 566.5}, {375.0, 100.5}}
+                Other, 0x10164aa40, {{0.0, 566.5}, {375.0, 100.5}}
+                Other, 0x101649fa0, {{0.0, 566.5}, {375.0, 100.5}}
+                  Other, 0x10164b7e0, {{0.0, 566.5}, {375.0, 0.5}}
+              Other, 0x10164b480, {{0.0, 574.5}, {375.0, 92.5}}
+              Other, 0x10164bee0, {{22.0, 574.5}, {331.0, 45.5}}
+                Other, 0x10164bb70, {{22.0, 574.5}, {331.0, 45.5}}
+                  Other, 0x10164c240, {{22.0, 574.5}, {331.0, 45.5}}
+                  Other, 0x10164b100, {{22.0, 574.5}, {331.0, 45.5}}
+                  Other, 0x10164ad90, {{22.0, 574.5}, {331.0, 45.5}}
+                Other, 0x101649c30, {{22.0, 574.5}, {331.0, 45.5}}
+                  Other, 0x10164cf90, {{22.0, 574.5}, {331.0, 45.5}}, identifier: 'CapsuleNavigationBar?isSelected=true', Selected
+                    Button, 0x10164d2e0, {{22.0, 574.5}, {50.5, 45.5}}, identifier: 'PageFormatMenuButton', label: 'Page Settings'
+                      StaticText, 0x10164d640, {{22.0, 574.5}, {0.0, 0.0}}
+                    TextField, 0x10164d9a0, {{153.0, 587.0}, {69.0, 20.5}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎localhost
+                      Image, 0x10164dd20, {{153.0, 586.5}, {14.0, 20.5}}, identifier: 'lock.fill', label: 'lock'
+                    Button, 0x10164cc40, {{322.0, 587.5}, {18.0, 20.0}}, identifier: 'ReloadButton', label: 'refresh'
+              Toolbar, 0x10164c8f0, {{0.0, 623.0}, {375.0, 44.0}}, identifier: 'BottomBrowserToolbar', label: 'Toolbar'
+                Other, 0x10164c580, {{0.0, 623.0}, {375.0, 44.0}}
+                  Other, 0x101648470, {{0.0, 623.0}, {375.0, 44.0}}
+                    Button, 0x1016294c0, {{0.0, 623.0}, {60.0, 44.0}}, identifier: 'BackButton', label: 'Back', Disabled
+                    Button, 0x10164e7a0, {{79.0, 623.0}, {60.0, 44.0}}, identifier: 'ForwardButton', label: 'Forward', Disabled
+                    Button, 0x10164e450, {{157.5, 623.0}, {60.0, 44.0}}, identifier: 'ShareButton', label: 'Share'
+                    Button, 0x10164e0b0, {{236.0, 623.0}, {61.0, 44.0}}, identifier: 'SidebarButton', label: 'Show Bookmarks'
+                    Button, 0x10164eb30, {{315.0, 623.0}, {60.0, 44.0}}, identifier: 'TabOverviewButton', label: 'Tabs'
+    Window, 0x10164eeb0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x10164f200, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x10164f5a0, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x101638100, pid: 35889, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x101526760, pid: 35889, label: 'Safari'
+  }
