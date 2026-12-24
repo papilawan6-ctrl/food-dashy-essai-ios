@@ -7,3 +7,6 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:B5F7F6DE-F6B2-4F64-BB57-3593BFB04025, OS:18.6, name:essai-toutes18-iphone-se-3rd-generation-fr-CA-clair }
 { platform:iOS Simulator, arch:x86_64, id:B5F7F6DE-F6B2-4F64-BB57-3593BFB04025, OS:18.6, name:essai-toutes18-iphone-se-3rd-generation-fr-CA-clair }
+2026-12-24 23:57:57.962889+0000 EssaiUITests-Runner[97214:485391] [Default] Running tests...
+2026-12-24 23:57:58.034149+0000 EssaiUITests-Runner[97214:485662] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-24 23:57:58.078499+0000 EssaiUITests-Runner[97214:485665] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
