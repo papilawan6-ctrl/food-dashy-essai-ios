@@ -1,0 +1,29 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=2180196F-D1EF-4496-88E5-D726AD1D93B2" -destination-timeout 900 -parallel-testing-enabled NO "-only-testing:EssaiUITests/EssaiUITests/testInstallation" -resultBundlePath bruts/toutes16-iphone-se-3rd-generation-es-419-clair/installation-calme-es/resultat.xcresult
+
+Writing result bundle at path:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-se-3rd-generation-es-419-clair/installation-calme-es/resultat.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:2180196F-D1EF-4496-88E5-D726AD1D93B2, OS:16.4, name:essai-toutes16-iphone-se-3rd-generation-es-419-clair }
+{ platform:iOS Simulator, arch:x86_64, id:2180196F-D1EF-4496-88E5-D726AD1D93B2, OS:16.4, name:essai-toutes16-iphone-se-3rd-generation-es-419-clair }
+
+
+*** If you believe this error represents a bug, please attach the result bundle at /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-se-3rd-generation-es-419-clair/installation-calme-es/resultat.xcresult
+
+2026-12-24 18:16:57.193 xcodebuild[88948:457403] [MT] IDETestOperationsObserverDebug: 380.578 elapsed -- Testing started completed.
+2026-12-24 18:16:57.194 xcodebuild[88948:457403] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 18:16:57.194 xcodebuild[88948:457403] [MT] IDETestOperationsObserverDebug: 380.578 sec, +380.578 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-se-3rd-generation-es-419-clair/installation-calme-es/resultat.xcresult
+
+Testing failed:
+	EssaiUITests-Runner (89720) encountered an error (Test runner never began executing tests after launching)
+
+** TEST EXECUTE FAILED **
+
+Testing started
+Skipped export for EssaiUITests-Runner (89720) encountered an error: no matching attachments
+
+Generated manifest file with attachment details: /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-se-3rd-generation-es-419-clair/installation-calme-es/pieces/manifest.json
