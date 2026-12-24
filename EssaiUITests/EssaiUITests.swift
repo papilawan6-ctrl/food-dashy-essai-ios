@@ -74,6 +74,25 @@ final class EssaiUITests: XCTestCase {
         return []
     }
 
+    // La même chose, lue dans la description complète d'Apple. Plus lent, mais plus sûr pour les fenêtres dessinées par un autre programme : en
+    // iOS 26.5, la fenêtre « Ajouter » n'est pas du tout dans la lecture rapide (passage 21).
+    static let noms: [String: XCUIElement.ElementType] = ["Button": .button, "Link": .link, "Cell": .cell, "MenuItem": .menuItem, "StaticText": .staticText, "TextField": .textField, "WebView": .webView]
+    static let ligneComplete = try! NSRegularExpression(pattern: #"^ *→?([A-Za-z]+)[^{]*\{\{(-?[0-9.]+), (-?[0-9.]+)\}, \{([0-9.]+), ([0-9.]+)\}\}(?:, identifier: '(.*?)')?(?:, label: '(.*?)')?(?:,|$)"#)
+    func vueDecrite(_ app: XCUIApplication) -> [Vu] {
+        var liste: [Vu] = [], page = -1
+        for ligne in app.debugDescription.split(separator: "\n") {
+            let l = String(ligne), retrait = l.prefix(while: { $0 == " " }).count
+            if page >= 0 && retrait <= page { page = -1 }
+            guard let m = Self.ligneComplete.firstMatch(in: l, range: NSRange(l.startIndex..., in: l)) else { continue }
+            func groupe(_ i: Int) -> String { Range(m.range(at: i), in: l).map { String(l[$0]) } ?? "" }
+            let type = Self.noms[groupe(1)] ?? .other
+            if type == .webView && page < 0 { page = retrait }
+            let place = CGRect(x: Double(groupe(2)) ?? 0, y: Double(groupe(3)) ?? 0, width: Double(groupe(4)) ?? 0, height: Double(groupe(5)) ?? 0)
+            liste.append(Vu(label: propre(groupe(7)), id: groupe(6), type: type, cadre: place, page: page >= 0))
+        }
+        return liste
+    }
+
     func propre(_ texte: String) -> String {
         texte.replacingOccurrences(of: "\u{00A0}", with: " ").replacingOccurrences(of: "’", with: "'").trimmingCharacters(in: .whitespacesAndNewlines)
     }
@@ -98,6 +117,7 @@ final class EssaiUITests: XCTestCase {
         var tour = 0
         repeat {
             if let v = trouve(libelles, zone, parmi: vue(safari)) { return (v, safari) }
+            if zone == .telephone && tour % 2 == 1, let v = trouve(libelles, zone, parmi: vueDecrite(safari)) { return (v, safari) }
             // La feuille et la fenêtre d'Apple pourraient appartenir au système. En iOS 27, tout s'est trouvé dans Safari, et lire le système fait
             // perdre les Mac de GitHub (passages 9, 10 et 20) : jamais. En iOS 26, une fois sur quatre.
             if zone == .telephone && !systeme27 && tour % 4 == 1, let v = trouve(libelles, zone, parmi: vue(bureau)) { return (v, bureau) }
