@@ -45,10 +45,10 @@ jobs:
       - name: Essais
         timeout-minutes: 140
         run: |
-          grep -v '^#' configurations.txt | while read -r modele tel app theme essais; do
+          grep -v '^#' configurations.txt | while read -r modele tel theme essais; do
             [ -n "$modele" ] || continue
-            nom="ios${{ matrix.ios }}-$(echo "$modele" | tr 'A-Z_' 'a-z-')-$tel-$app-$theme"
-            bash essai.sh ${{ matrix.ios }} "${modele//_/ }" "$tel" "$app" "$theme" "$nom" "$essais" < /dev/null
+            nom="ios${{ matrix.ios }}-$(echo "$modele" | tr 'A-Z_' 'a-z-')-$tel-$theme"
+            bash essai.sh ${{ matrix.ios }} "${modele//_/ }" "$tel" "$theme" "$nom" "$essais" < /dev/null
           done
       - name: Publier les images
         if: always()

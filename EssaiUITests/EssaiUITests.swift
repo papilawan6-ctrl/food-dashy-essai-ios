@@ -38,6 +38,7 @@ final class EssaiUITests: XCTestCase {
     struct Vu { let label, id: String; let type: XCUIElement.ElementType; let cadre: CGRect; let page: Bool }
 
     func vue(_ app: XCUIApplication) -> [Vu] {
+        guard app.state == .runningForeground || app.state == .runningBackground else { return [] }
         for essai in 1...3 {
             do {
                 var liste: [Vu] = []
@@ -141,7 +142,9 @@ final class EssaiUITests: XCTestCase {
     // Chaque page ouvre un nouvel onglet. L'ancienne reste affichée un moment sur un Mac lent : la nouvelle est là quand le contenu a changé.
     func empreinte(_ liste: [Vu]) -> String { liste.filter { $0.page && !$0.label.isEmpty }.prefix(80).map { "\($0.label)@\(Int($0.cadre.midY.rounded()))" }.joined(separator: "|") }
     func ouvre(_ chemin: String, jusqua libelles: [String], attente: TimeInterval = 240) -> Bool {
-        let avant = safari.state == .runningForeground ? empreinte(vue(safari)) : ""
+        // Safari lancé par le robot : ouvert par le système seulement, l'outil d'Apple le croit arrêté et refuse de le lire (passage 1).
+        if safari.state != .runningForeground { safari.activate(); attends(3) }
+        let avant = empreinte(vue(safari))
         XCUIDevice.shared.system.open(URL(string: site + chemin)!)
         let fin = Date().addingTimeInterval(attente)
         repeat {
@@ -153,9 +156,17 @@ final class EssaiUITests: XCTestCase {
                 appuie(CGPoint(x: e.cadre.midX, y: e.cadre.midY), dans: safari)
                 continue
             }
-            if trouve(libelles, .page, parmi: liste) != nil && empreinte(liste) != avant { attends(2); return true }
+            if trouve(libelles, .page, parmi: liste) != nil && empreinte(liste) != avant { attends(2); fermeLaBulle(); return true }
         } while Date() < fin
         return false
+    }
+
+    // iOS 26, premier lancement de Safari : une bulle d'Apple (« View Bookmarks, Share Menu, and Open Tabs ») couvre le bas de la page.
+    let fermer = ["Close", "close", "Dismiss", "Fermer", "Cerrar", "إغلاق"]
+    func fermeLaBulle() {
+        guard let e = trouve(fermer, .telephone, parmi: vue(safari)), e.type == .button else { return }
+        note("bulle de Safari fermée : « \(e.label) » \(cadre(e.cadre))"); garde("bulle-de-safari", arbre: [safari])
+        appuie(CGPoint(x: e.cadre.midX, y: e.cadre.midY), dans: safari); attends(1.5)
     }
 
     func ecris() {
@@ -251,6 +262,24 @@ final class EssaiUITests: XCTestCase {
             }
             garde("\(nom)-bas"); bas(nom, "bas", onglets)
         }
+    }
+
+    // ── S7 : téléphone en mode sombre, Safari 27.3 et suivants. Safari propose d'assombrir les sites clairs ; un site qui déclare son
+    // color-scheme n'est pas touché. L'essai note tout ce que Safari affiche autour de la page, accepte la proposition si elle vient, et
+    // garde l'accueil et le guide dans cet état.
+    func testSombre() {
+        let m = mots[langue]!
+        ecran = bureau.frame
+        note("SOMBRE : iOS \(UIDevice.current.systemVersion) ; app \(langue) ; début \(ISO8601DateFormatter().string(from: debut))")
+        defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
+        guard ouvre("/\(langue)", jusqua: [m.installer]) else { note("ABSENT bandeau"); garde("absent-bandeau", arbre: [safari, bureau]); return }
+        attends(6); garde("accueil-avant", arbre: [safari])
+        for v in vue(safari) where !v.page && !v.label.isEmpty && v.cadre.width > 1 { note("Safari : « \(v.label.prefix(80)) » type=\(v.type.rawValue) \(cadre(v.cadre))") }
+        let essayer = ["Try", "Try It", "Try Now", "Essayer", "Probar", "تجربة"]
+        if touche("essayer", essayer, .telephone, attente: 20, voisin: false) { attends(5); garde("accueil-apres", arbre: [safari]) } else { note("S7 : aucune proposition de Safari") }
+        guard touche("installer", [m.installer], .page) else { return }
+        attends(6); garde("guide", arbre: [safari])
+        if touche("je-le-fais", [m.pret], .page) { attends(5); garde("carte", arbre: [safari]) }
     }
 
     // La barre de l'app et celle de Safari se recouvrent-elles ? Tout en bas de la page, le dernier élément est-il caché derrière la barre de l'app ?
