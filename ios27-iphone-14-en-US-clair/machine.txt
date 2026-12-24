@@ -96,3 +96,15 @@
 04:45:13 installation-calme:en : code du test 0, charge 154.68
 04:48:07 démarré, charge 226.29
 04:48:07 charge 226.29 0.00M  échange 0.00M   libre 60%
+ %CPU %MEM STAT COMM
+ 31.0  1.0 Ss   SIM /usr/libexec/diagnosticd
+ 13.7  3.4 Rs   SIM /System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod
+ 13.4  0.1 Ss   /usr/libexec/diagnosticd
+  6.9  1.1 Ss   SIM /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+  6.5  2.1 Rs   SIM /System/Library/CoreServices/iconservicesagent
+  6.4  0.4 Rs   SIM /usr/libexec/logd_helper
+  4.8  3.2 Rs   SIM /usr/libexec/remindd
+  4.5  0.1 R<   (sudo)
+  4.3  1.6 Rs   SIM /usr/libexec/linkd
+  4.3  8.2 Rs   SIM /System/Library/CoreServices/SpringBoard.app/SpringBoard
+  4.2  4.1 Rs   SIM /Applications/WidgetRenderer_Default.app/WidgetRenderer_Default
