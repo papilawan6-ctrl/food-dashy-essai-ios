@@ -1,42 +1,3 @@
-NOTE [ 191 s] OK S1 liste-de-courses, bas : barre de l'app de 656 à 747, barre de Safari à partir de 762
-NOTE [ 191 s] OK R5 liste-de-courses : dernier élément « Your shopping list is empty. » finit à 532, barre de l'app à 656
-    t =   190.97s Find the Application 'com.apple.mobilesafari'
-    t =   191.06s Opening default application for URL https://www.fooddashy.com/en/jus-fruits
-    t =   193.12s Find the Application 'com.apple.mobilesafari'
-    t =   193.14s Ignoring failure to get hierarchy for remote element in process 72425 (Error getting main window kAXErrorServerNotFound)
-    t =   195.19s Find the Application 'com.apple.mobilesafari'
-    t =   197.47s Find the Application 'com.apple.mobilesafari'
-    t =   199.33s Find the Application 'com.apple.mobilesafari'
-NOTE [ 200 s] OK S1 jus, haut : barre de l'app de 656 à 747, barre de Safari à partir de 762
-    t =   199.47s Swipe up Application 'com.apple.mobilesafari'
-    t =   199.47s     Find the Application 'com.apple.mobilesafari'
-    t =   199.52s     Check for interrupting elements affecting "Safari" Application
-    t =   199.57s     Synthesize event
-    t =   200.90s Find the Application 'com.apple.mobilesafari'
-    t =   201.03s Swipe up Application 'com.apple.mobilesafari'
-    t =   201.03s     Find the Application 'com.apple.mobilesafari'
-    t =   201.08s     Check for interrupting elements affecting "Safari" Application
-    t =   201.12s     Synthesize event
-    t =   202.45s Find the Application 'com.apple.mobilesafari'
-    t =   202.57s Swipe up Application 'com.apple.mobilesafari'
-    t =   202.57s     Find the Application 'com.apple.mobilesafari'
-    t =   202.61s     Check for interrupting elements affecting "Safari" Application
-    t =   202.66s     Synthesize event
-    t =   203.97s Find the Application 'com.apple.mobilesafari'
-    t =   204.26s Find the Application 'com.apple.mobilesafari'
-NOTE [ 205 s] OK S1 jus, bas : barre de l'app de 656 à 747, barre de Safari à partir de 762
-NOTE [ 205 s] OK R5 jus : dernier élément « • Fresh lemonade » finit à 557, barre de l'app à 656
-    t =   204.37s Find the Application 'com.apple.mobilesafari'
-    t =   204.48s Opening default application for URL https://www.fooddashy.com/en/planning
-    t =   206.54s Find the Application 'com.apple.mobilesafari'
-    t =   206.56s Ignoring failure to get hierarchy for remote element in process 72889 (Error getting main window kAXErrorServerNotFound)
-    t =   208.65s Find the Application 'com.apple.mobilesafari'
-    t =   210.99s Find the Application 'com.apple.mobilesafari'
-    t =   212.79s Find the Application 'com.apple.mobilesafari'
-NOTE [ 213 s] OK S1 planning, haut : barre de l'app de 656 à 747, barre de Safari à partir de 762
-    t =   212.88s Swipe up Application 'com.apple.mobilesafari'
-    t =   212.88s     Find the Application 'com.apple.mobilesafari'
-    t =   212.92s     Check for interrupting elements affecting "Safari" Application
     t =   212.97s     Synthesize event
     t =   214.28s Find the Application 'com.apple.mobilesafari'
     t =   214.38s Swipe up Application 'com.apple.mobilesafari'
@@ -58,3 +19,42 @@ NOTE [ 218 s] OK R5 planning : dernier élément « Create a free account » fin
     t =   219.83s Ignoring failure to get hierarchy for remote element in process 74026 (Error getting main window kAXErrorServerNotFound)
     t =   221.88s Find the Application 'com.apple.mobilesafari'
     t =   224.13s Find the Application 'com.apple.mobilesafari'
+    t =   225.92s Find the Application 'com.apple.mobilesafari'
+NOTE [ 226 s] OK S1 confidentialite, haut : barre de l'app de 656 à 747, barre de Safari à partir de 762
+    t =   226.04s Swipe up Application 'com.apple.mobilesafari'
+    t =   226.04s     Find the Application 'com.apple.mobilesafari'
+    t =   226.08s     Check for interrupting elements affecting "Safari" Application
+    t =   226.12s     Synthesize event
+    t =   227.44s Find the Application 'com.apple.mobilesafari'
+    t =   227.53s Swipe up Application 'com.apple.mobilesafari'
+    t =   227.53s     Find the Application 'com.apple.mobilesafari'
+    t =   227.57s     Check for interrupting elements affecting "Safari" Application
+    t =   227.62s     Synthesize event
+    t =   228.93s Find the Application 'com.apple.mobilesafari'
+    t =   229.03s Swipe up Application 'com.apple.mobilesafari'
+    t =   229.03s     Find the Application 'com.apple.mobilesafari'
+    t =   229.09s     Check for interrupting elements affecting "Safari" Application
+    t =   229.14s     Synthesize event
+    t =   230.46s Find the Application 'com.apple.mobilesafari'
+    t =   230.78s Find the Application 'com.apple.mobilesafari'
+NOTE [ 231 s] OK S1 confidentialite, bas : barre de l'app de 656 à 747, barre de Safari à partir de 762
+NOTE [ 231 s] OK R5 confidentialite : dernier élément « 10. Changes » finit à 597, barre de l'app à 656
+NOTE [ 231 s] fin 2026-12-24T07:08:39Z
+    t =   230.91s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testPages]' passed (231.943 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 07:08:40.713.
+	 Executed 1 test, with 0 failures (0 unexpected) in 231.943 (231.974) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 07:08:40.718.
+	 Executed 1 test, with 0 failures (0 unexpected) in 231.943 (231.980) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 07:08:40.719.
+	 Executed 1 test, with 0 failures (0 unexpected) in 231.943 (231.982) seconds
+2026-12-24 07:08:42.364 xcodebuild[62919:166748] [MT] IDETestOperationsObserverDebug: 260.068 elapsed -- Testing started completed.
+2026-12-24 07:08:42.365 xcodebuild[62919:166748] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 07:08:42.365 xcodebuild[62919:166748] [MT] IDETestOperationsObserverDebug: 260.069 sec, +260.068 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios27-iphone-14-en-US-clair/pages-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
