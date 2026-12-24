@@ -324,6 +324,47 @@ final class EssaiUITests: XCTestCase {
         if touche("je-le-fais", [m.pret], .page) { attends(5); garde("carte", arbre: [safari]) }
     }
 
+    // ── S8 et S9 : les champs de moins de 16 points, et le téléphone couché ──
+    // S8 : Safari agrandit-il la page quand on touche une liste ou un champ écrit en petit ? Mesuré sur la barre de l'app, qui est fixe : sa largeur
+    // change avec l'agrandissement. S9 : téléphone couché, que cache l'encoche ? Rien n'est tapé, rien n'est envoyé.
+    func testChamps() {
+        let m = mots[langue]!, objectif = ["Goal", "Orientation", "Orientación", "التوجه"]
+        let choix = ["Choose language", "Choisir la langue", "Elegir idioma", "اختر اللغة"], ville = ["Enter your city or country"]
+        ecran = bureau.frame
+        note("attente des animations retirée : \(Self.sansAttente ? "oui" : "non")")
+        note("CHAMPS : iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height)) ; app \(langue) ; début \(ISO8601DateFormatter().string(from: debut))")
+        defer { XCUIDevice.shared.orientation = .portrait; note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
+        let repere = propre(m.onglets[1])
+        func largeur() -> CGFloat? { vue(safari).filter { $0.page && $0.type == .button && $0.label == repere }.map { $0.cadre.width }.max() }
+        for (nom, libelles) in [("orientation", objectif), ("langue", choix), ("ville", ville)] {
+            guard ouvre("/\(langue)", jusqua: [m.installer]) else { note("ABSENT accueil"); return }
+            guard let avant = largeur() else { note("barre de l'app non lue"); continue }
+            // La liste et son titre portent le même nom : la liste est la plus haute des deux.
+            guard let v = vue(safari).filter({ v in v.page && libelles.map(propre).contains(v.label) }).max(by: { $0.cadre.height < $1.cadre.height }) else { note("ABSENT \(nom)"); garde("absent-\(nom)", arbre: [safari]); continue }
+            note("\(nom) : « \(v.label) » type=\(v.type.rawValue) \(cadre(v.cadre))"); garde("\(nom)-avant")
+            appuie(CGPoint(x: v.cadre.midX, y: v.cadre.midY), dans: safari)
+            attends(3); garde("\(nom)-touche", arbre: [safari])
+            if let apres = largeur() {
+                let rapport = apres / avant
+                note(String(format: "%@ S8 %@ : page agrandie de %.0f %% (onglet de %.1f à %.1f points)", abs(rapport - 1) < 0.02 ? "OK" : "NON", nom, (rapport - 1) * 100, avant, apres))
+            } else { note("S8 \(nom) : barre de l'app non lue pendant la saisie") }
+            // Un appui en haut de la page ferme la liste ou le clavier ; la page est de toute façon rouverte ensuite.
+            appuie(CGPoint(x: ecran.width / 2, y: ecran.height * 0.2), dans: safari); attends(2); garde("\(nom)-ferme")
+        }
+        for (sens, orientation) in [("gauche", UIDeviceOrientation.landscapeLeft), ("droite", .landscapeRight)] {
+            XCUIDevice.shared.orientation = orientation; attends(5)
+            for (nom, chemin) in [("accueil", ""), ("connexion", "/connexion"), ("guide", "/guide")] {
+                if !ouvre("/\(langue)\(chemin)", jusqua: ["Food Dashy"], attente: 90) { note("NON S9 \(nom) : page absente") }
+                attends(2); garde("couche-\(sens)-\(nom)", arbre: sens == "gauche" ? [safari] : [])
+                let cadreSafari = safari.frame
+                let page = vue(safari).filter { $0.page && !$0.label.isEmpty && $0.cadre.width > 1 && $0.cadre.width < cadreSafari.width * 0.9 && $0.cadre.midY > 0 && $0.cadre.midY < cadreSafari.height }
+                if let g = page.map({ $0.cadre.minX }).min(), let d = page.map({ $0.cadre.maxX }).max() {
+                    note(String(format: "S9 %@, %@ : fenêtre de %.0f, contenu de %.0f à %.0f, soit %.0f à gauche et %.0f à droite", nom, sens, cadreSafari.width, g, d, g - cadreSafari.minX, cadreSafari.maxX - d))
+                }
+            }
+        }
+    }
+
     // La barre de l'app et celle de Safari se recouvrent-elles ? Tout en bas de la page, le dernier élément est-il caché derrière la barre de l'app ?
     func bas(_ nom: String, _ ou: String, _ onglets: [String]) {
         let liste = vue(safari), noms = onglets.map(propre)

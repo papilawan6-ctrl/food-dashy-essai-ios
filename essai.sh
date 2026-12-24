@@ -58,6 +58,7 @@ for E in ${ESSAIS//,/ }; do
     installation-calme) TEST=testInstallation CALMES=1;; # « Réduire les animations » : images fixes, bien moins de travail pour le Mac
     pages) TEST=testPages;;
     sombre) TEST=testSombre;;
+    champs) TEST=testChamps;;
     *) dit "essai inconnu : $ESSAI"; continue;;
   esac
   S=$D/$ESSAI-$APP; B=bruts/$NOM/$ESSAI-$APP; J=$B/journal.txt; mkdir -p "$S" "$B/direct"
