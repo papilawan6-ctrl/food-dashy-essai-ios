@@ -1,44 +1,3 @@
-    t =    38.03s Find the Application 'com.apple.mobilesafari'
-NOTE [  38 s] langue : « Choose language » type=1 x=189.0 y=79.0 l=57.0 h=30.0 milieu=217.5
-    t =    38.24s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (217.5, 94.0)
-    t =    38.24s     Find the Application 'com.apple.mobilesafari'
-    t =    38.27s     Check for interrupting elements affecting "Safari" Application
-    t =    38.30s     Synthesize event
-    t =    38.31s         Find the Application 'com.apple.mobilesafari'
-    t =    38.33s         Find the Application 'com.apple.mobilesafari'
-    t =    38.36s         Find the Application 'com.apple.mobilesafari'
-    t =    41.82s Requesting snapshot of accessibility hierarchy for app with pid 41660
-    t =    42.49s Requesting snapshot of accessibility hierarchy for app with pid 41660
-    t =    42.58s Find the Application 'com.apple.mobilesafari'
-NOTE [  43 s] S8 langue : une liste ouverte cache la page au robot, juger sur l'image
-    t =    42.62s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (201.0, 174.8)
-    t =    42.62s     Find the Application 'com.apple.mobilesafari'
-    t =    42.65s     Check for interrupting elements affecting "Safari" Application
-    t =    42.70s     Synthesize event
-    t =    42.70s         Find the Application 'com.apple.mobilesafari'
-    t =    42.73s         Find the Application 'com.apple.mobilesafari'
-    t =    42.76s         Find the Application 'com.apple.mobilesafari'
-    t =    45.25s Find the Application 'com.apple.mobilesafari'
-    t =    45.34s Opening default application for URL https://www.fooddashy.com/en
-    t =    47.40s Find the Application 'com.apple.mobilesafari'
-    t =    49.51s Find the Application 'com.apple.mobilesafari'
-    t =    49.60s Find the Application 'com.apple.mobilesafari'
-    t =    49.70s Find the Application 'com.apple.mobilesafari'
-NOTE [  50 s] ville : « Enter your city or country » type=49 x=16.0 y=626.0 l=370.0 h=50.0 milieu=201.0
-    t =    49.93s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (201.0, 651.0)
-    t =    49.93s     Find the Application 'com.apple.mobilesafari'
-    t =    49.96s     Check for interrupting elements affecting "Safari" Application
-    t =    49.99s     Synthesize event
-    t =    50.00s         Find the Application 'com.apple.mobilesafari'
-    t =    50.02s         Find the Application 'com.apple.mobilesafari'
-    t =    50.06s         Find the Application 'com.apple.mobilesafari'
-    t =    53.54s Requesting snapshot of accessibility hierarchy for app with pid 41660
-    t =    53.99s Requesting snapshot of accessibility hierarchy for app with pid 41660
-    t =    54.09s Find the Application 'com.apple.mobilesafari'
-NOTE [  54 s] OK S8 ville : page agrandie de 0 % (onglet de 81.0 à 81.0 points)
-    t =    54.20s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (201.0, 174.8)
-    t =    54.20s     Find the Application 'com.apple.mobilesafari'
-    t =    54.24s     Check for interrupting elements affecting "Safari" Application
     t =    54.29s     Synthesize event
     t =    54.29s         Find the Application 'com.apple.mobilesafari'
     t =    54.33s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +17,44 @@ NOTE [  69 s] S9 accueil, gauche : fenêtre de 874, contenu de 16 à 871, soit 1
     t =    69.34s Find the Application 'com.apple.mobilesafari'
     t =    69.49s Opening default application for URL https://www.fooddashy.com/en/connexion
     t =    71.58s Find the Application 'com.apple.mobilesafari'
+    t =    74.18s Find the Application 'com.apple.mobilesafari'
+NOTE [  74 s] bulle de Safari fermée : « Close » x=438.3 y=66.0 l=32.0 h=32.0 milieu=454.3
+    t =    74.48s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    74.98s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    75.07s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (454.3, 82.0)
+    t =    75.07s     Find the Application 'com.apple.mobilesafari'
+    t =    75.10s     Check for interrupting elements affecting "Safari" Application
+    t =    75.15s     Synthesize event
+    t =    75.15s         Find the Application 'com.apple.mobilesafari'
+    t =    75.19s         Find the Application 'com.apple.mobilesafari'
+    t =    75.23s         Find the Application 'com.apple.mobilesafari'
+    t =    79.23s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    79.74s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    79.82s Find the Application 'com.apple.mobilesafari'
+    t =    79.85s Find the Application 'com.apple.mobilesafari'
+NOTE [  80 s] S9 connexion, gauche : fenêtre de 874, contenu de 16 à 871, soit 16 à gauche et 3 à droite
+    t =    79.94s Find the Application 'com.apple.mobilesafari'
+    t =    80.03s Opening default application for URL https://www.fooddashy.com/en/guide
+    t =    82.09s Find the Application 'com.apple.mobilesafari'
+    t =    84.42s Find the Application 'com.apple.mobilesafari'
+NOTE [  85 s] bulle de Safari fermée : « Close » x=438.3 y=66.0 l=32.0 h=32.0 milieu=454.3
+    t =    84.71s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    85.44s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    85.57s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (454.3, 82.0)
+    t =    85.57s     Find the Application 'com.apple.mobilesafari'
+    t =    85.62s     Check for interrupting elements affecting "Safari" Application
+    t =    85.68s     Synthesize event
+    t =    85.68s         Find the Application 'com.apple.mobilesafari'
+    t =    85.72s         Find the Application 'com.apple.mobilesafari'
+    t =    85.77s         Find the Application 'com.apple.mobilesafari'
+    t =    89.77s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    90.25s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    90.34s Find the Application 'com.apple.mobilesafari'
+    t =    90.37s Find the Application 'com.apple.mobilesafari'
+NOTE [  91 s] S9 guide, gauche : fenêtre de 874, contenu de 16 à 871, soit 16 à gauche et 3 à droite
+    t =    90.47s Setting device orientation to Landscape Right
+    t =    90.48s     Device orientation changed to Landscape Right
+    t =    90.62s     Interface orientation changed to Landscape Left
+    t =    95.64s Find the Application 'com.apple.mobilesafari'
+    t =    95.73s Opening default application for URL https://www.fooddashy.com/en
+    t =    97.84s Find the Application 'com.apple.mobilesafari'
