@@ -6,6 +6,9 @@ on:
       adresses:
         description: "adresses séparées par des espaces, sans le nom du site"
         required: true
+      preuve:
+        description: "texte à chercher dans les fichiers chargés par /fr : prouve la version servie (facultatif)"
+        default: ""
 jobs:
   ligne:
     runs-on: ubuntu-latest
@@ -23,3 +26,9 @@ jobs:
             cache=$(grep -iE '^(x-vercel-cache|cache-control):' tete.txt | tr -d '\r' | tr '\n' ' ')
             echo "$code | $a | $langue| $titre | $vers | protections $prot | $robots | $cache | $(wc -c < corps.html) octets"
           done
+      - if: inputs.preuve != ''
+        env:
+          PREUVE: ${{ inputs.preuve }}
+        run: |
+          curl -sS --max-time 30 "https://www.fooddashy.com/fr" -o page.html; n=0
+          for f in $(grep -oE '/_next/static/[^"\\ ]+\.js[^"\\ ]*' page.html | sort -u); do n=$((n+1)); curl -sS --max-time 30 "https://www.fooddashy.com$f" -o f.js; grep -qF -- "$PREUVE" f.js && echo "TROUVÉ « $PREUVE » dans $f"; done; echo "$n fichiers lus"
