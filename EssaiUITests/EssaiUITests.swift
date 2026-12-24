@@ -370,10 +370,11 @@ final class EssaiUITests: XCTestCase {
         for v in vue(safari) where !v.page && !v.label.isEmpty && v.cadre.width > 1 { note("Safari : « \(v.label.prefix(80)) » type=\(v.type.rawValue) \(cadre(v.cadre))") }
         // Vu au passage 20 : un bandeau sombre de 140 points en haut de la page, « Try Adaptive Dark Mode for All Websites », avec « Not Now » et
         // « Try Adaptive Dark Mode ». Il ne vient que sur les sites qui ne déclarent pas leur color-scheme.
-        let essayer = ["Try Adaptive Dark Mode", "Try", "Essayer", "Probar", "تجربة"]
-        let bandeau = vueDecrite(safari).contains { !$0.page && $0.id == "AutoDarkModeSuggestionBanner" }
-        note("S7 : Safari \(bandeau ? "PROPOSE" : "ne propose pas") son mode sombre adaptatif")
-        if touche("essayer", essayer, .telephone, attente: 20, voisin: false) { attends(6); garde("accueil-apres", arbre: [safari]) } else { note("S7 : aucune proposition de Safari après 20 secondes") }
+        // Le bandeau est rangé par Apple dans la même boîte que la page : il se reconnaît à son identifiant, pas à sa place.
+        if let bouton = vueDecrite(safari).first(where: { $0.id == "TryAutoDarkModeBannerButton" }) {
+            note("S7 : Safari PROPOSE son mode sombre adaptatif, bouton « \(bouton.label) » \(cadre(bouton.cadre))")
+            appuie(CGPoint(x: bouton.cadre.midX, y: bouton.cadre.midY), dans: safari); attends(8); garde("accueil-apres", arbre: [safari])
+        } else { note("S7 : Safari ne propose pas son mode sombre adaptatif") }
         guard touche("installer", [m.installer], .page) else { return }
         attends(6); garde("guide", arbre: [safari])
         if touche("je-le-fais", [m.pret], .page) { attends(5); garde("carte", arbre: [safari]) }
