@@ -1,0 +1,29 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=2E0F7D40-B394-41D8-A470-5ABCFD35E5A1" -destination-timeout 900 -parallel-testing-enabled NO "-only-testing:EssaiUITests/EssaiUITests/testPages" -resultBundlePath bruts/toutes16-iphone-16-en-GB-clair/pages-en/resultat.xcresult
+
+Writing result bundle at path:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-16-en-GB-clair/pages-en/resultat.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:2E0F7D40-B394-41D8-A470-5ABCFD35E5A1, OS:16.4, name:essai-toutes16-iphone-16-en-GB-clair }
+{ platform:iOS Simulator, arch:x86_64, id:2E0F7D40-B394-41D8-A470-5ABCFD35E5A1, OS:16.4, name:essai-toutes16-iphone-16-en-GB-clair }
+
+
+*** If you believe this error represents a bug, please attach the result bundle at /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-16-en-GB-clair/pages-en/resultat.xcresult
+
+2026-12-24 18:36:03.009 xcodebuild[51890:600607] [MT] IDETestOperationsObserverDebug: 374.769 elapsed -- Testing started completed.
+2026-12-24 18:36:03.010 xcodebuild[51890:600607] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 18:36:03.010 xcodebuild[51890:600607] [MT] IDETestOperationsObserverDebug: 374.769 sec, +374.769 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-16-en-GB-clair/pages-en/resultat.xcresult
+
+Testing failed:
+	EssaiUITests-Runner (53397) encountered an error (Test runner never began executing tests after launching)
+
+** TEST EXECUTE FAILED **
+
+Testing started
+Skipped export for EssaiUITests-Runner (53397) encountered an error: no matching attachments
+
+Generated manifest file with attachment details: /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-16-en-GB-clair/pages-en/pieces/manifest.json
