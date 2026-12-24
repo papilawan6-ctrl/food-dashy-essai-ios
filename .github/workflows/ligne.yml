@@ -1,0 +1,25 @@
+# Contrôle d'adresses publiques : code de réponse, langue de la page et en-têtes, vus depuis Internet. Rien d'autre.
+name: ligne
+on:
+  workflow_dispatch:
+    inputs:
+      adresses:
+        description: "adresses séparées par des espaces, sans le nom du site"
+        required: true
+jobs:
+  ligne:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          ADRESSES: ${{ inputs.adresses }}
+        run: |
+          set -f
+          for a in $ADRESSES; do
+            curl -sS -o corps.html -D tete.txt -w "%{http_code}" --max-time 30 -A "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1" "https://www.fooddashy.com$a" > code.txt || true
+            code=$(cat code.txt); langue=$(grep -o '<html[^>]*>' corps.html | head -1 | grep -oE '(lang|dir)="[^"]*"' | tr '\n' ' ')
+            titre=$(grep -oE '<h1[^>]*>[^<]*' corps.html | head -1 | sed 's/<h1[^>]*>//'); robots=$(grep -oE '<meta name="robots"[^>]*>' corps.html | head -1)
+            vers=$(grep -i '^location:' tete.txt | tr -d '\r' | cut -c1-120); prot=$(grep -icE '^(content-security-policy|strict-transport-security|x-frame-options|x-content-type-options|referrer-policy|permissions-policy):' tete.txt)
+            cache=$(grep -iE '^(x-vercel-cache|cache-control):' tete.txt | tr -d '\r' | tr '\n' ' ')
+            echo "$code | $a | $langue| $titre | $vers | protections $prot | $robots | $cache | $(wc -c < corps.html) octets"
+          done

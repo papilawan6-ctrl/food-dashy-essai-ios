@@ -19,9 +19,15 @@ for r in json.loads(subprocess.run(["xcrun", "simctl", "list", "runtimes", "-j"]
     racine = r.get("runtimeRoot") or os.path.join(r["bundlePath"], "Contents/Resources/RuntimeRoot")
     print("=====", r["name"], r["buildversion"]); vus = {}
     for dossier, _, fichiers in os.walk(racine):
-        if not PROGRAMMES.search(dossier): continue
+        connu = bool(PROGRAMMES.search(dossier))
         for nom in fichiers:
             chemin = os.path.join(dossier, nom); base = os.path.basename(dossier); langues = {}
+            if not connu:  # ailleurs dans le système : seulement les fichiers qui contiennent « View More » en clair
+                if not nom.endswith((".loctable", ".strings")): continue
+                try:
+                    with open(chemin, "rb") as f: brut = f.read()
+                except OSError: continue
+                if b"View More" not in brut: continue
             if nom.endswith(".loctable"): langues = {k: v for k, v in lire(chemin).items() if LANGUE.match(k) and isinstance(v, dict)}
             elif nom.endswith(".strings") and base in ("en.lproj", "English.lproj"):
                 parent = os.path.dirname(dossier)
