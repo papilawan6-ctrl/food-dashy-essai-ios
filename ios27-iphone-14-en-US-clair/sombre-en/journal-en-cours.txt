@@ -4,3 +4,18 @@ Command line invocation:
 Writing result bundle at path:
 	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios27-iphone-14-en-US-clair/sombre-en/resultat.xcresult
 
+2026-12-24 07:16:57.746477+0000 EssaiUITests-Runner[91761:235233] [Default] Running tests...
+objc[91761]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.x9lbwc/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Access
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 07:17:03.587.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 07:17:03.588.
+Test Suite 'EssaiUITests' started at 2026-12-24 07:17:03.588.
+Test Case '-[EssaiUITests.EssaiUITests testSombre]' started.
+    t =     0.00s Start Test at 2026-12-24 07:17:03.591
+    t =     0.91s Set Up
+    t =     0.91s Find the Application 'com.apple.springboard'
+NOTE [   2 s] attente des animations retirée : oui
+NOTE [   2 s] SOMBRE : iOS 27.2 ; app en ; début 2026-12-24T07:17:03Z
+    t =     1.27s Open com.apple.mobilesafari
+    t =     1.27s     Launch com.apple.mobilesafari
+    t =     2.93s         Setting up automation session
