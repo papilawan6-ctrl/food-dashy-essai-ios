@@ -7,3 +7,43 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:FCB33DEB-ACEC-46EA-8738-52F0F5BA5E78, OS:26.5, name:essai-ios26se-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:FCB33DEB-ACEC-46EA-8738-52F0F5BA5E78, OS:26.5, name:essai-ios26se-iphone-se-3rd-generation-en-US-clair }
+2026-12-24 23:04:30.798358+0000 EssaiUITests-Runner[58437:156143] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 23:04:33.251.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 23:04:33.252.
+Test Suite 'EssaiUITests' started at 2026-12-24 23:04:33.252.
+Test Case '-[EssaiUITests.EssaiUITests testPages]' started.
+    t =     0.00s Start Test at 2026-12-24 23:04:33.253
+    t =     0.15s Set Up
+    t =     0.16s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] PAGES : iOS 26.5 ; écran 375 x 667 ; app ar ; début 2026-12-24T23:04:33Z
+    t =     0.72s Find the Application 'com.apple.mobilesafari'
+objc[58437]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10665c310) 
+    t =     1.03s Opening default application for URL https://www.fooddashy.com/ar
+    t =     3.40s Find the Application 'com.apple.mobilesafari'
+    t =     5.54s Find the Application 'com.apple.mobilesafari'
+    t =     8.51s Find the Application 'com.apple.mobilesafari'
+    t =    10.30s Find the Application 'com.apple.mobilesafari'
+NOTE [  11 s] OK S1 accueil, haut : barre de l'app de 480 à 569, barre de Safari à partir de 585
+    t =    10.42s Swipe up Application 'com.apple.mobilesafari'
+    t =    10.42s     Find the Application 'com.apple.mobilesafari'
+    t =    10.46s     Check for interrupting elements affecting "Safari" Application
+    t =    10.52s     Synthesize event
+    t =    11.86s Find the Application 'com.apple.mobilesafari'
+    t =    11.98s Swipe up Application 'com.apple.mobilesafari'
+    t =    11.98s     Find the Application 'com.apple.mobilesafari'
+    t =    12.02s     Check for interrupting elements affecting "Safari" Application
+    t =    12.06s     Synthesize event
+    t =    13.37s Find the Application 'com.apple.mobilesafari'
+    t =    13.51s Swipe up Application 'com.apple.mobilesafari'
+    t =    13.51s     Find the Application 'com.apple.mobilesafari'
+    t =    13.54s     Check for interrupting elements affecting "Safari" Application
+    t =    13.59s     Synthesize event
+    t =    14.90s Find the Application 'com.apple.mobilesafari'
+    t =    15.07s Find the Application 'com.apple.mobilesafari'
+NOTE [  15 s] OK S1 accueil, bas : barre de l'app de 480 à 569, barre de Safari à partir de 585
+NOTE [  15 s] OK R5 accueil : dernier élément « السجل » finit à 409, barre de l'app à 480
+    t =    15.17s Find the Application 'com.apple.mobilesafari'
+    t =    15.26s Opening default application for URL https://www.fooddashy.com/ar?tab=analyse
+    t =    17.36s Find the Application 'com.apple.mobilesafari'
