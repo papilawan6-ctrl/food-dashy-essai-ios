@@ -4,11 +4,13 @@
 b.n{display:block;font:600 11px/1 system-ui;color:#c2410c;margin:12px 0 3px} h2{font:600 26px/1.22 system-ui;letter-spacing:-.01em;margin:0} p{font-size:16px;line-height:1.3;color:#57534e}
 .chip{display:inline-grid;place-items:center;vertical-align:-.28em;width:1.42em;height:1.42em;border-radius:.4em;background:#fff;border:1px solid #ddd;margin-inline:.08em}
 .a h2,.b h2,.e h2{text-wrap:balance}.d h2{text-wrap:pretty}
-.a .nb,.c .nb,.d .nb{display:inline-block}.b .nb,.e .nb{white-space:nowrap}.e h2{text-wrap:balance}
+.f h2:not(:has(.nb,.chip)){text-wrap:balance}
+.a .nb,.c .nb,.d .nb,.f .nb{display:inline-block}.b .nb,.e .nb{white-space:nowrap}.e h2{text-wrap:balance}
 </style>
 <script>
 const V={a:"A actuel : balance + bloc",b:"B balance + insécable",c:"C sans balance + bloc",d:"D pretty + bloc"};
 const T=["Tap <span class=nb>“Share”</span> <span class=chip>↑</span>","Touchez <span class=nb>« Ajouter »</span>","Touchez <span class=nb>« Ajouter sur l’écran d’accueil »</span>"];
+document.write(`<div class=f><b class=n>F retenu : équilibré seulement sans bloc</b>`+["Tap <span class=nb>“Share” <span class=chip>↑</span></span>","Touchez <span class=nb>« Ajouter »</span>","Toca «Añadir a pantalla de inicio»","Touchez « Ajouter sur l’écran d’accueil »","Faites glisser vers le haut"].map(t=>`<h2>${t}</h2>`).join("")+`<h2 dir=rtl>اضغط على «إضافة إلى الصفحة الرئيسية»</h2></div>`);
 for(const k in V){document.write(`<div class=${k}><b class=n>${V[k]}</b>`+T.map(t=>`<h2>${t}</h2>`).join("")+`</div>`)}
 document.write(`<div class=a><b class=n>P1 point dehors, bloc</b><p>Keep going until you see <span class=nb>“Add to Home Screen”</span>.</p></div><div class=a><b class=n>P2 point dedans, bloc</b><p>Keep going until you see <span class=nb>“Add to Home Screen”.</span></p></div><div class=b><b class=n>P3 point dedans, insécable</b><p>Keep going until you see <span class=nb>“Add to Home Screen”.</span></p></div>`);
 </script><button id=fin>LABO PRET</button></html>

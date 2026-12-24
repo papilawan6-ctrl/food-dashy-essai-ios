@@ -43,8 +43,9 @@ final class EssaiUITests: XCTestCase {
     ]
     // Mots de l'iPhone : toutes les langues à la fois, l'iPhone n'en montre qu'une.
     let partager = ["Share", "Partager", "Compartir", "مشاركة"]
-    let voirPlus = ["View More", "En voir plus", "Voir plus", "Afficher plus", "Ver más", "عرض المزيد"]
-    let surEcran = ["Add to Home Screen", "Sur l’écran d’accueil", "Ajouter à l’écran d’accueil", "Añadir a pantalla de inicio", "Agregar a Inicio", "Agregar a pantalla de inicio", "إضافة إلى الشاشة الرئيسية"]
+    let voirPlus = ["View More", "En voir plus", "En afficher plus", "Voir plus", "Afficher plus", "Ver más", "عرض المزيد"]
+    let surEcran = ["Add to Home Screen", "Sur l’écran d’accueil", "Ajouter sur l’écran d’accueil", "Ajouter à l’écran d’accueil", "Añadir a pantalla de inicio", "Agregar a Inicio", "Agregar a pantalla de inicio", "إضافة إلى الصفحة الرئيسية", "إضافة إلى الشاشة الرئيسية"]
+    let appWeb = ["Open as Web App", "Ouvrir comme app web", "Ouvrir comme app Web", "Abrir como app web", "فتح كتطبيق ويب"]
     let ajouter = ["Add", "Ajouter", "Añadir", "Agregar", "إضافة"]
     let accueilSafari = ["Continue", "Continuer", "Continuar", "متابعة"]
 
@@ -184,6 +185,14 @@ final class EssaiUITests: XCTestCase {
         return Vu(label: e.label, id: e.id, type: e.type, cadre: place, page: e.page)
     }
 
+    // Le guide doit citer le mot que l'iPhone affiche, au caractère près (lot « MOTS DE L'IPHONE ») : tout le texte du guide est gardé, puis
+    // chaque mot touché y est cherché entre guillemets.
+    var texteDuGuide = "", dernier = ""
+    func mot(_ nom: String) {
+        let cite = ["« \(dernier) »", "«\(dernier)»", "“\(dernier)”"].contains { texteDuGuide.contains($0) }
+        note("\(cite ? "OK" : "NON") MOT \(nom) : l'iPhone affiche « \(dernier) », \(cite ? "le guide aussi" : "le guide ne le cite pas")")
+    }
+
     // Cherche, attend que l'élément ne bouge plus, l'amène à l'écran s'il est plus bas, puis touche son milieu.
     @discardableResult
     func touche(_ nom: String, _ libelles: [String], _ zone: Zone, attente: TimeInterval = 60, voisin: Bool = true) -> Bool {
@@ -209,7 +218,7 @@ final class EssaiUITests: XCTestCase {
             if let encore = relis(v, zone, app) { v = encore }
         }
         note("\(nom) : « \(v.label) » dans \(app == bureau ? "le système" : "Safari") id=\(v.id) type=\(v.type.rawValue) \(cadre(v.cadre))" + (glissades > 0 ? " ; visible après \(glissades) glissade(s)" : " ; visible sans glisser"))
-        appuie(CGPoint(x: v.cadre.midX, y: v.cadre.midY), dans: app)
+        appuie(CGPoint(x: v.cadre.midX, y: v.cadre.midY), dans: app); dernier = v.label
         return true
     }
 
@@ -304,12 +313,14 @@ final class EssaiUITests: XCTestCase {
         // S4 : les étapes du guide, dans l'ordre. iOS 18 : la feuille s'ouvre tout de suite, sans « En voir plus ».
         if version >= 26 {
             guard touche("partager", partager, .telephone) else { return }
+            mot("partager")
             // La feuille glisse vers le haut : son contenu est annoncé à sa place de départ avant d'arriver. Un appui trop tôt tombe à côté
             // (passage 14) : attendre, puis recommencer tant que la liste complète ne s'est pas ouverte.
             _ = cherche(voirPlus, .telephone, attente: 40); attends(6); garde("feuille", arbre: [safari])
             var ouverte = false
             for essai in 1...4 where !ouverte {
                 guard touche("en-voir-plus", voirPlus, .telephone) else { return }
+                mot("en-voir-plus")
                 ouverte = cherche(surEcran, .telephone, attente: 14) != nil
                 if !ouverte { note("la liste ne s'est pas ouverte, essai \(essai)"); garde("liste-fermee-\(essai)", arbre: [safari]) }
             }
@@ -324,10 +335,15 @@ final class EssaiUITests: XCTestCase {
             garde("liste-glissee", arbre: [safari])
         }
         guard touche("sur-ecran", surEcran, .telephone) else { return }
+        mot("sur-ecran")
         // Sur un Mac lent, la fenêtre d'Apple s'affiche vide, puis se remplit et prend le clavier. L'app s'en sert pour compter une installation
         // probable (pwa_install_add_shown) : laisser le temps, sinon on ne sait pas si le signe manque ou si le robot a été trop rapide (passage 21).
         attends(3); garde("fenetre-ajouter-vide"); attends(22); garde("fenetre-ajouter", arbre: [safari])
+        let fenetre = vueDecrite(safari)
+        if let titre = trouve(surEcran, .telephone, parmi: fenetre) { note("titre de la fenêtre : « \(titre.label) » \(cadre(titre.cadre))") }
+        if version >= 26, let reglage = trouve(appWeb, .telephone, parmi: fenetre) { dernier = reglage.label; mot("app-web") }
         guard touche("ajouter", ajouter, .telephone, voisin: false) else { return }
+        mot("ajouter")
 
         // S5 : l'app installée.
         attends(8); garde("apres-ajouter")
@@ -466,7 +482,9 @@ final class EssaiUITests: XCTestCase {
     // Ce que le guide écrit à chaque étape, dans l'ordre de la page : l'architecte le compare aux textes et à l'ordre prévus pour cette langue.
     func etape(_ i: Int) {
         var vus: [String] = []
-        for v in vue(safari).sorted(by: { ($0.cadre.minY, $0.cadre.minX) < ($1.cadre.minY, $1.cadre.minX) }) where v.page && !v.label.isEmpty && v.cadre.width > 1 && v.cadre.midY > 0 && v.cadre.midY < ecran.height && !vus.contains(v.label) { vus.append(v.label) }
+        let tout = vue(safari)
+        texteDuGuide += tout.filter { $0.page }.map { $0.label }.joined(separator: " | ") + "\n"
+        for v in tout.sorted(by: { ($0.cadre.minY, $0.cadre.minX) < ($1.cadre.minY, $1.cadre.minX) }) where v.page && !v.label.isEmpty && v.cadre.width > 1 && v.cadre.midY > 0 && v.cadre.midY < ecran.height && !vus.contains(v.label) { vus.append(v.label) }
         note("ÉTAPE \(i) DU GUIDE : " + vus.map { String($0.prefix(90)) }.joined(separator: " | ").prefix(1400))
     }
 
