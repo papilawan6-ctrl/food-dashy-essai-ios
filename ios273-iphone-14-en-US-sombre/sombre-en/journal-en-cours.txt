@@ -5,3 +5,39 @@ Writing result bundle at path:
 	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios273-iphone-14-en-US-sombre/sombre-en/resultat.xcresult
 
 2026-12-24 05:21:37.757128+0000 EssaiUITests-Runner[38202:102297] [Default] Running tests...
+objc[38202]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.fqbrd8/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Accessib
+objc[38202]: Class AXSpringBoardUtilities is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.fqbrd8/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBun
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 05:21:41.203.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 05:21:41.204.
+Test Suite 'EssaiUITests' started at 2026-12-24 05:21:41.204.
+Test Case '-[EssaiUITests.EssaiUITests testSombre]' started.
+    t =     0.00s Start Test at 2026-12-24 05:21:41.207
+    t =     0.66s Set Up
+    t =     0.66s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] SOMBRE : iOS 27.3 ; app en ; début 2026-12-24T05:21:41Z
+    t =     0.82s Open com.apple.mobilesafari
+    t =     0.82s     Launch com.apple.mobilesafari
+    t =     2.16s         Setting up automation session
+    t =     6.88s Find the Application 'com.apple.mobilesafari'
+    t =     7.19s Opening default application for URL https://www.fooddashy.com/en
+    t =     9.32s Find the Application 'com.apple.mobilesafari'
+    t =    11.53s Find the Application 'com.apple.mobilesafari'
+    t =    13.78s Find the Application 'com.apple.mobilesafari'
+    t =    20.12s Requesting snapshot of accessibility hierarchy for app with pid 38695
+    t =    20.67s Requesting snapshot of accessibility hierarchy for app with pid 38695
+    t =    20.76s Find the Application 'com.apple.mobilesafari'
+NOTE [  21 s] Safari : « Safari » type=2 x=0.0 y=0.0 l=390.0 h=844.0 milieu=195.0
+NOTE [  21 s] Safari : « Tabs » type=9 x=308.0 y=762.0 l=48.0 h=48.0 milieu=332.0
+NOTE [  21 s] Safari : « refresh » type=9 x=269.3 y=775.3 l=17.7 h=21.7 milieu=278.2
+NOTE [  21 s] Safari : « Address » type=49 x=140.0 y=776.0 l=116.3 h=20.3 milieu=198.2
+NOTE [  21 s] Safari : « Page Menu » type=9 x=90.0 y=762.0 l=48.0 h=48.0 milieu=114.0
+NOTE [  21 s] Safari : « Back » type=9 x=34.0 y=762.0 l=48.0 h=48.0 milieu=58.0
+NOTE [  21 s] Safari : « Horizontal scroll bar, 1 page » type=1 x=47.3 y=811.0 l=295.3 h=30.0 milieu=195.0
+NOTE [  21 s] Safari : « Horizontal scroll bar, 1 page » type=1 x=47.3 y=811.0 l=295.3 h=30.0 milieu=195.0
+    t =    20.85s Find the Application 'com.apple.mobilesafari'
+    t =    20.94s Find the Application 'com.apple.mobilesafari'
+NOTE [  21 s] S7 : Safari ne propose pas son mode sombre adaptatif
+    t =    21.03s Find the Application 'com.apple.mobilesafari'
+    t =    22.13s Find the Application 'com.apple.mobilesafari'
