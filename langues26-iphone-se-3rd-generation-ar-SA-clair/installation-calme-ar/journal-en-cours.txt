@@ -1,34 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=6105E1B7-263A-488C-B502-5C320ED0FDD8" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/langues26-iphone-se-3rd-generation-ar-SA-clair/installation-calme-ar/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:6105E1B7-263A-488C-B502-5C320ED0FDD8, OS:26.5, name:essai-langues26-iphone-se-3rd-generation-ar-SA-clair }
-{ platform:iOS Simulator, arch:x86_64, id:6105E1B7-263A-488C-B502-5C320ED0FDD8, OS:26.5, name:essai-langues26-iphone-se-3rd-generation-ar-SA-clair }
-2026-12-24 23:18:51.869312+0000 EssaiUITests-Runner[31655:338057] [Default] Running tests...
-objc[31655]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10b604310) 
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at ١٤٤٨-٠٧-١٥ ٢٣:١٩:٠٠.٢٤٤.
-Test Suite 'EssaiUITests.xctest' started at ١٤٤٨-٠٧-١٥ ٢٣:١٩:٠٠.٢٤٥.
-Test Suite 'EssaiUITests' started at ١٤٤٨-٠٧-١٥ ٢٣:١٩:٠٠.٢٤٥.
-Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
-    t =     0.00s Start Test at ١٤٤٨-٠٧-١٥ ٢٣:١٩:٠٠.٢٤٧
-    t =     1.59s Set Up
-    t =     1.59s Find the Application 'com.apple.springboard'
-NOTE [   2 s] attente des animations retirée : oui
-NOTE [   2 s] iOS 26.5 ; écran 375 x 667 ; app ar ; début 2026-12-24T23:18:59Z
-    t =     1.98s Open com.apple.mobilesafari
-    t =     1.98s     Launch com.apple.mobilesafari
-    t =     3.50s         Setting up automation session
-    t =     8.42s Find the Application 'com.apple.mobilesafari'
-    t =     9.80s Opening default application for URL https://www.fooddashy.com/ar
-    t =    12.20s Find the Application 'com.apple.mobilesafari'
-    t =    14.49s Find the Application 'com.apple.mobilesafari'
-    t =    16.76s Find the Application 'com.apple.mobilesafari'
-    t =    18.89s Find the Application 'com.apple.mobilesafari'
-    t =    21.91s Find the Application 'com.apple.mobilesafari'
-    t =    25.12s Find the Application 'com.apple.mobilesafari'
-    t =    27.25s Find the Application 'com.apple.mobilesafari'
-    t =    29.35s Find the Application 'com.apple.mobilesafari'
+    t =    43.44s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 176.0)
+    t =    43.44s     Find the Application 'com.apple.mobilesafari'
+    t =    43.49s     Check for interrupting elements affecting "سفاري" Application
+    t =    43.56s     Synthesize event
+    t =    43.56s         Find the Application 'com.apple.mobilesafari'
+    t =    43.61s         Find the Application 'com.apple.mobilesafari'
+    t =    43.66s         Find the Application 'com.apple.mobilesafari'
+    t =    44.14s Find the Application 'com.apple.mobilesafari'
+    t =    44.94s Requesting snapshot of accessibility hierarchy for app with pid 32543
+    t =    45.73s Requesting snapshot of accessibility hierarchy for app with pid 32543
+    t =    45.83s Find the Application 'com.apple.mobilesafari'
+NOTE [  46 s] ÉTAPE 1 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | اضغط على (•••). في أسفل الشاشة، بجانب العنوان. | في أسفل الشاشة، بجانب العنوان. | . | اضغط على (•••) | تمّ | الخطوة 5 من 5 | الخطوة 4 من 5 | الخطوة 3 من 5 | الخطوة 2 من 5 | الخطوة
+    t =    45.98s Find the Application 'com.apple.mobilesafari'
+    t =    46.08s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 527.0)
+    t =    46.08s     Find the Application 'com.apple.mobilesafari'
+    t =    46.12s     Check for interrupting elements affecting "سفاري" Application
+    t =    46.17s     Synthesize event
+    t =    46.17s         Find the Application 'com.apple.mobilesafari'
+    t =    46.21s         Find the Application 'com.apple.mobilesafari'
+    t =    46.26s         Find the Application 'com.apple.mobilesafari'
+    t =    48.37s Find the Application 'com.apple.mobilesafari'
+NOTE [  49 s] ÉTAPE 2 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | اضغط على (•••). في أسفل الشاشة، بجانب العنوان. | في أسفل الشاشة، بجانب العنوان. | . | اضغط على (•••) | تمّ | الخطوة 5 من 5 | الخطوة 4 من 5 | الخطوة 3 من 5 | الخطوة 2 من 5 | الخطوة
+    t =    48.49s Find the Application 'com.apple.mobilesafari'
+    t =    48.58s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 527.0)
+    t =    48.58s     Find the Application 'com.apple.mobilesafari'
+    t =    48.61s     Check for interrupting elements affecting "سفاري" Application
+    t =    48.65s     Synthesize event
+    t =    48.65s         Find the Application 'com.apple.mobilesafari'
+    t =    48.68s         Find the Application 'com.apple.mobilesafari'
+    t =    48.72s         Find the Application 'com.apple.mobilesafari'
+    t =    50.84s Find the Application 'com.apple.mobilesafari'
+NOTE [  51 s] ÉTAPE 3 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | اضغط على (•••). في أسفل الشاشة، بجانب العنوان. | في أسفل الشاشة، بجانب العنوان. | . | اضغط على (•••) | تمّ | الخطوة 5 من 5 | الخطوة 4 من 5 | الخطوة 3 من 5 | الخطوة 2 من 5 | الخطوة
+    t =    51.00s Find the Application 'com.apple.mobilesafari'
+    t =    51.11s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 527.0)
+    t =    51.11s     Find the Application 'com.apple.mobilesafari'
+    t =    51.14s     Check for interrupting elements affecting "سفاري" Application
+    t =    51.18s     Synthesize event
+    t =    51.19s         Find the Application 'com.apple.mobilesafari'
+    t =    51.22s         Find the Application 'com.apple.mobilesafari'
+    t =    51.25s         Find the Application 'com.apple.mobilesafari'
+    t =    53.35s Find the Application 'com.apple.mobilesafari'
+NOTE [  54 s] ÉTAPE 4 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | اضغط على (•••). في أسفل الشاشة، بجانب العنوان. | في أسفل الشاشة، بجانب العنوان. | . | اضغط على (•••) | تمّ | الخطوة 5 من 5 | الخطوة 4 من 5 | الخطوة 3 من 5 | الخطوة 2 من 5 | الخطوة
+    t =    53.46s Find the Application 'com.apple.mobilesafari'
+    t =    53.56s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 527.0)
+    t =    53.56s     Find the Application 'com.apple.mobilesafari'
+    t =    53.59s     Check for interrupting elements affecting "سفاري" Application
+    t =    53.63s     Synthesize event
+    t =    53.63s         Find the Application 'com.apple.mobilesafari'
+    t =    53.66s         Find the Application 'com.apple.mobilesafari'
+    t =    53.69s         Find the Application 'com.apple.mobilesafari'
+    t =    55.82s Find the Application 'com.apple.mobilesafari'
+NOTE [  56 s] ÉTAPE 5 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | اضغط على (•••). في أسفل الشاشة، بجانب العنوان. | في أسفل الشاشة، بجانب العنوان. | . | اضغط على (•••) | تمّ | الخطوة 5 من 5 | الخطوة 4 من 5 | الخطوة 3 من 5 | الخطوة 2 من 5 | الخطوة
+    t =    55.96s Find the Application 'com.apple.mobilesafari'
+    t =    56.11s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 527.0)
+    t =    56.11s     Find the Application 'com.apple.mobilesafari'
+    t =    56.15s     Check for interrupting elements affecting "سفاري" Application
+    t =    56.20s     Synthesize event
+    t =    56.21s         Find the Application 'com.apple.mobilesafari'
+    t =    56.24s         Find the Application 'com.apple.mobilesafari'
+    t =    56.28s         Find the Application 'com.apple.mobilesafari'
