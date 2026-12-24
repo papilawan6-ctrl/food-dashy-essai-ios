@@ -2,7 +2,7 @@ name: essai
 on:
   workflow_dispatch:
     inputs:
-      ios: { description: "tous (ios27 et ios26), ou une liste : ios27,ios26,ios273,champs26,champs27", default: "tous" }
+      ios: { description: "tous (ios27 et ios26), ou une liste : ios26,ios26se,ios27,ios27se,ios273,langues26,langues27,champs26,champs27", default: "tous" }
       tentative: { description: "numéro de la tentative", default: "1" }
   push:
     branches: [main]
@@ -19,7 +19,7 @@ jobs:
           VOULU: ${{ inputs.ios || 'tous' }}
         run: |
           # ios273 : iOS 27.3 n'est pas installé sur ces Mac, il est téléchargé avec Xcode 27.3 ; demandé à part.
-          tout='[{"nom":"ios27","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-27.txt"},{"nom":"ios26","image":"macos-26","ios":26,"xcode":"","essais":"configurations-26.txt"},{"nom":"ios273","image":"xcode-27","ios":27,"xcode":"27.3","essais":"configurations-273.txt"},{"nom":"ios26se","image":"macos-26","ios":26,"xcode":"","essais":"configurations-petit.txt"},{"nom":"ios27se","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-petit.txt"},{"nom":"champs26","image":"macos-26","ios":26,"xcode":"","essais":"configurations-champs.txt"},{"nom":"champs27","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-champs.txt"}]'
+          tout='[{"nom":"ios27","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-27.txt"},{"nom":"ios26","image":"macos-26","ios":26,"xcode":"","essais":"configurations-26.txt"},{"nom":"ios273","image":"xcode-27","ios":27,"xcode":"27.3","essais":"configurations-273.txt"},{"nom":"ios26se","image":"macos-26","ios":26,"xcode":"","essais":"configurations-petit.txt"},{"nom":"ios27se","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-petit.txt"},{"nom":"langues26","image":"macos-26","ios":26,"xcode":"","essais":"configurations-langues.txt"},{"nom":"langues27","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-langues.txt"},{"nom":"champs26","image":"macos-26","ios":26,"xcode":"","essais":"configurations-champs.txt"},{"nom":"champs27","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-champs.txt"}]'
           echo "matrice=$(jq -c --arg v "$VOULU" '[.[] | select(.nom as $n | (if $v == "tous" then "ios27,ios26" else $v end) | split(",") | index($n) != null)]' <<< "$tout")" >> "$GITHUB_OUTPUT"
   essai:
     needs: plan
