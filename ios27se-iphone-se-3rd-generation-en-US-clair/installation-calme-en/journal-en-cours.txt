@@ -1,18 +1,3 @@
-    t =    52.69s     Find the Application 'com.apple.mobilesafari'
-    t =    52.73s     Check for interrupting elements affecting "Safari" Application
-    t =    52.78s     Synthesize event
-    t =    52.79s         Find the Application 'com.apple.mobilesafari'
-    t =    52.84s         Find the Application 'com.apple.mobilesafari'
-    t =    52.88s         Find the Application 'com.apple.mobilesafari'
-    t =    55.84s Requesting snapshot of accessibility hierarchy for app with pid 40202
-    t =    57.57s Requesting snapshot of accessibility hierarchy for app with pid 40202
-    t =    57.68s Find the Application 'com.apple.mobilesafari'
-    t =    58.61s Find the Application 'com.apple.mobilesafari'
-    t =    58.70s Requesting snapshot of accessibility hierarchy for app with pid 40202
-    t =    59.69s Requesting snapshot of accessibility hierarchy for app with pid 40202
-NOTE [  60 s] partager : « Share » dans Safari id=ShareButton type=9 x=90.0 y=123.0 l=250.0 h=42.0 milieu=215.0 ; visible sans glisser
-    t =    59.77s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (215.0, 144.0)
-    t =    59.78s     Find the Application 'com.apple.mobilesafari'
     t =    59.82s     Check for interrupting elements affecting "Safari" Application
     t =    59.88s     Synthesize event
     t =    59.89s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +43,18 @@ NOTE [  90 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCel
     t =    89.73s         Find the Application 'com.apple.mobilesafari'
     t =    89.80s         Find the Application 'com.apple.mobilesafari'
     t =    89.88s         Find the Application 'com.apple.mobilesafari'
+    t =   115.94s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =   117.76s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =   117.98s Find the Application 'com.apple.mobilesafari'
+    t =   119.18s Find the Application 'com.apple.mobilesafari'
+    t =   119.35s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =   120.93s Requesting snapshot of accessibility hierarchy for app with pid 40202
+    t =   122.09s Find the Application 'com.apple.mobilesafari'
+NOTE [ 123 s] ajouter : « Add » dans Safari id=AddToHomeScreenAddButton type=9 x=299.0 y=40.0 l=56.0 h=36.0 milieu=327.0 ; visible sans glisser
+    t =   122.28s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (327.0, 58.0)
+    t =   122.28s     Find the Application 'com.apple.mobilesafari'
+    t =   122.41s     Check for interrupting elements affecting "Safari" Application
+    t =   122.58s     Synthesize event
+    t =   122.60s         Find the Application 'com.apple.mobilesafari'
+    t =   122.73s         Find the Application 'com.apple.mobilesafari'
+    t =   122.87s         Find the Application 'com.apple.mobilesafari'
