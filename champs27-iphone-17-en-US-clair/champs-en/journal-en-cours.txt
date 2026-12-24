@@ -1,33 +1,3 @@
-    t =    52.59s Find the Application 'com.apple.mobilesafari'
-    t =    52.72s Opening default application for URL https://www.fooddashy.com/en
-    t =    54.84s Find the Application 'com.apple.mobilesafari'
-    t =    56.98s Find the Application 'com.apple.mobilesafari'
-    t =    57.13s Find the Application 'com.apple.mobilesafari'
-    t =    57.26s Find the Application 'com.apple.mobilesafari'
-NOTE [  58 s] ville : « Enter your city or country » type=49 x=16.0 y=628.0 l=370.0 h=51.0 milieu=201.0
-    t =    57.58s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (201.0, 653.5)
-    t =    57.58s     Find the Application 'com.apple.mobilesafari'
-    t =    57.62s     Check for interrupting elements affecting "Safari" Application
-    t =    57.67s     Synthesize event
-    t =    57.68s         Find the Application 'com.apple.mobilesafari'
-    t =    57.72s         Find the Application 'com.apple.mobilesafari'
-    t =    57.76s         Find the Application 'com.apple.mobilesafari'
-    t =    61.36s Requesting snapshot of accessibility hierarchy for app with pid 41116
-    t =    62.11s Requesting snapshot of accessibility hierarchy for app with pid 41116
-    t =    62.23s Find the Application 'com.apple.mobilesafari'
-NOTE [  63 s] S8 ville : une liste ouverte cache la page au robot, juger sur l'image
-    t =    62.40s Find the Application 'com.apple.mobilesafari'
-    t =    62.59s Find the Application 'com.apple.mobilesafari'
-    t =    62.76s Find the Application 'com.apple.mobilesafari'
-NOTE [  63 s] OK S8 ville : clavier ouvert à 590, barre de l'app effacée
-    t =    62.93s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (201.0, 174.8)
-    t =    62.93s     Find the Application 'com.apple.mobilesafari'
-    t =    62.99s     Check for interrupting elements affecting "Safari" Application
-    t =    63.07s     Synthesize event
-    t =    63.08s         Find the Application 'com.apple.mobilesafari'
-    t =    63.13s         Find the Application 'com.apple.mobilesafari'
-    t =    63.20s         Find the Application 'com.apple.mobilesafari'
-    t =    67.79s Find the Application 'com.apple.mobilesafari'
     t =    67.92s Find the Application 'com.apple.mobilesafari'
 NOTE [  68 s] OK S8 ville : clavier fermé, barre de l'app revenue
     t =    68.03s Setting device orientation to Landscape Left
@@ -58,3 +28,33 @@ NOTE [  88 s] bulle de Safari fermée : « Close » x=438.3 y=66.0 l=32.0 h=32.0
     t =    89.75s         Find the Application 'com.apple.mobilesafari'
     t =    89.79s         Find the Application 'com.apple.mobilesafari'
     t =    89.85s         Find the Application 'com.apple.mobilesafari'
+    t =    94.04s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =    94.80s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =    94.87s Find the Application 'com.apple.mobilesafari'
+    t =    94.90s Find the Application 'com.apple.mobilesafari'
+NOTE [  95 s] S9 connexion, gauche : fenêtre de 874, contenu de 62 à 871, soit 62 à gauche et 3 à droite
+    t =    95.01s Find the Application 'com.apple.mobilesafari'
+    t =    95.15s Opening default application for URL https://www.fooddashy.com/en/guide
+    t =    97.23s Find the Application 'com.apple.mobilesafari'
+    t =    97.26s Ignoring failure to get hierarchy for remote element in process 44367 (Error getting main window kAXErrorServerNotFound)
+    t =    99.43s Find the Application 'com.apple.mobilesafari'
+    t =   102.42s Find the Application 'com.apple.mobilesafari'
+NOTE [ 103 s] bulle de Safari fermée : « Close » x=438.3 y=66.0 l=32.0 h=32.0 milieu=454.3
+    t =   102.84s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =   104.04s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =   104.17s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (454.3, 82.0)
+    t =   104.17s     Find the Application 'com.apple.mobilesafari'
+    t =   104.23s     Check for interrupting elements affecting "Safari" Application
+    t =   104.30s     Synthesize event
+    t =   104.30s         Find the Application 'com.apple.mobilesafari'
+    t =   104.36s         Find the Application 'com.apple.mobilesafari'
+    t =   104.41s         Find the Application 'com.apple.mobilesafari'
+    t =   108.55s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =   109.25s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =   109.38s Find the Application 'com.apple.mobilesafari'
+    t =   109.41s Find the Application 'com.apple.mobilesafari'
+NOTE [ 110 s] S9 guide, gauche : fenêtre de 874, contenu de 62 à 871, soit 62 à gauche et 3 à droite
+    t =   109.54s Setting device orientation to Landscape Right
+    t =   109.55s     Device orientation changed to Landscape Right
+    t =   109.67s     Interface orientation changed to Landscape Left
+    t =   114.70s Find the Application 'com.apple.mobilesafari'
