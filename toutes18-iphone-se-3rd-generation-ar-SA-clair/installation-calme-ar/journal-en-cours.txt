@@ -1,9 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=A18A938D-2AF9-473C-8D78-06F4A85AA249" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes18-iphone-se-3rd-generation-ar-SA-clair/installation-calme-ar/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:A18A938D-2AF9-473C-8D78-06F4A85AA249, OS:18.6, name:essai-toutes18-iphone-se-3rd-generation-ar-SA-clair }
-{ platform:iOS Simulator, arch:x86_64, id:A18A938D-2AF9-473C-8D78-06F4A85AA249, OS:18.6, name:essai-toutes18-iphone-se-3rd-generation-ar-SA-clair }
+    t =    17.65s Requesting snapshot of accessibility hierarchy for app with pid 41161
+    t =    18.44s Requesting snapshot of accessibility hierarchy for app with pid 41161
+    t =    18.58s Find the Application 'com.apple.mobilesafari'
+NOTE [  19 s] barre de Safari : « علامات التبويب » id=TabOverviewButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
+NOTE [  19 s] barre de Safari : « إظهار الوقفات » id=SidebarButton x=78.5 y=623.0 l=61.0 h=44.0 milieu=109.0
+NOTE [  19 s] barre de Safari : « مشاركة » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
+NOTE [  19 s] barre de Safari : « تحويل » id=ForwardButton x=236.5 y=623.0 l=60.0 h=44.0 milieu=266.5
+NOTE [  19 s] barre de Safari : « رجوع » id=BackButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
+NOTE [  19 s] barre de Safari : « تحديث » id=ReloadButton x=35.0 y=587.5 l=18.0 h=20.0 milieu=44.0
+NOTE [  19 s] barre de Safari : « العنوان » id=TabBarItemTitle x=129.5 y=586.5 l=116.5 h=22.5 milieu=187.8
+NOTE [  19 s] barre de Safari : « قائمة الصفحة » id=PageFormatMenuButton x=302.5 y=575.0 l=50.5 h=45.0 milieu=327.8
+NOTE [  19 s] barre de l'app : « تأكيد » id= x=16.0 y=616.0 l=343.0 h=48.0 milieu=187.5
+NOTE [  20 s] barre de l'app : « أدخل مدينتك أو بلدك » id= x=16.0 y=554.0 l=343.0 h=50.0 milieu=187.5
+NOTE [  20 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  20 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  20 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    19.88s Find the Application 'com.apple.mobilesafari'
+    t =    20.83s Find the Application 'com.apple.mobilesafari'
+NOTE [  21 s] installer : « تثبيت » dans Safari id= type=9 x=33.0 y=158.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
+    t =    21.09s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 176.0)
+    t =    21.09s     Find the Application 'com.apple.mobilesafari'
+    t =    21.14s     Check for interrupting elements affecting "سفاري" Application
+    t =    21.20s     Synthesize event
+    t =    21.20s         Find the Application 'com.apple.mobilesafari'
+    t =    21.25s         Find the Application 'com.apple.mobilesafari'
+    t =    21.31s         Find the Application 'com.apple.mobilesafari'
+    t =    21.80s Find the Application 'com.apple.mobilesafari'
+    t =    22.51s Requesting snapshot of accessibility hierarchy for app with pid 41161
+    t =    23.46s Requesting snapshot of accessibility hierarchy for app with pid 41161
+    t =    23.57s Find the Application 'com.apple.mobilesafari'
+NOTE [  24 s] ÉTAPE 1 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | اضغط على «مشاركة». المربّع الذي يعلوه سهم، في أسفل سفاري. | المربّع الذي يعلوه سهم، في أسفل سفاري. | . | اضغط على «مشاركة» | تمّ | الخطوة 4 من 4 | الخطوة 3 من 4 | الخطوة 2 من 4 | 
+    t =    23.74s Find the Application 'com.apple.mobilesafari'
+    t =    23.87s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 525.0)
+    t =    23.87s     Find the Application 'com.apple.mobilesafari'
+    t =    23.92s     Check for interrupting elements affecting "سفاري" Application
+    t =    23.96s     Synthesize event
+    t =    23.97s         Find the Application 'com.apple.mobilesafari'
+    t =    24.01s         Find the Application 'com.apple.mobilesafari'
+    t =    24.07s         Find the Application 'com.apple.mobilesafari'
+    t =    26.26s Find the Application 'com.apple.mobilesafari'
+NOTE [  27 s] ÉTAPE 2 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | اضغط على «مشاركة». المربّع الذي يعلوه سهم، في أسفل سفاري. | المربّع الذي يعلوه سهم، في أسفل سفاري. | . | اضغط على «مشاركة» | تمّ | الخطوة 4 من 4 | الخطوة 3 من 4 | الخطوة 2 من 4 | 
+    t =    27.11s Find the Application 'com.apple.mobilesafari'
+    t =    27.57s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 525.0)
+    t =    27.57s     Find the Application 'com.apple.mobilesafari'
+    t =    27.73s     Check for interrupting elements affecting "سفاري" Application
+    t =    27.92s     Synthesize event
+    t =    27.93s         Find the Application 'com.apple.mobilesafari'
+    t =    27.98s         Find the Application 'com.apple.mobilesafari'
+    t =    28.03s         Find the Application 'com.apple.mobilesafari'
+    t =    30.20s Find the Application 'com.apple.mobilesafari'
+NOTE [  30 s] ÉTAPE 3 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | اضغط على «مشاركة». المربّع الذي يعلوه سهم، في أسفل سفاري. | المربّع الذي يعلوه سهم، في أسفل سفاري. | . | اضغط على «مشاركة» | تمّ | الخطوة 4 من 4 | الخطوة 3 من 4 | الخطوة 2 من 4 | 
+    t =    30.37s Find the Application 'com.apple.mobilesafari'
+    t =    30.49s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 525.0)
+    t =    30.49s     Find the Application 'com.apple.mobilesafari'
+    t =    30.53s     Check for interrupting elements affecting "سفاري" Application
+    t =    30.58s     Synthesize event
+    t =    30.58s         Find the Application 'com.apple.mobilesafari'
+    t =    30.62s         Find the Application 'com.apple.mobilesafari'
+    t =    30.65s         Find the Application 'com.apple.mobilesafari'
+    t =    32.75s Find the Application 'com.apple.mobilesafari'
