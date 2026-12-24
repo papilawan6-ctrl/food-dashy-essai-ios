@@ -1,0 +1,80 @@
+    t =   155.56s Swipe up Application 'com.apple.mobilesafari'
+    t =   155.56s     Find the Application 'com.apple.mobilesafari'
+    t =   155.60s     Check for interrupting elements affecting "Safari" Application
+    t =   155.66s     Synthesize event
+    t =   156.98s Find the Application 'com.apple.mobilesafari'
+    t =   157.15s Swipe up Application 'com.apple.mobilesafari'
+    t =   157.15s     Find the Application 'com.apple.mobilesafari'
+    t =   157.20s     Check for interrupting elements affecting "Safari" Application
+    t =   157.25s     Synthesize event
+    t =   158.56s Find the Application 'com.apple.mobilesafari'
+    t =   158.81s Find the Application 'com.apple.mobilesafari'
+NOTE [ 159 s] OK S1 jus, bas : barre de l'app de 480 à 569, barre de Safari à partir de 585
+NOTE [ 159 s] OK R5 jus : dernier élément « تيراميسو » finit à 380, barre de l'app à 480
+    t =   158.98s Find the Application 'com.apple.mobilesafari'
+    t =   159.16s Opening default application for URL https://www.fooddashy.com/ar/planning
+    t =   161.32s Find the Application 'com.apple.mobilesafari'
+    t =   163.65s Find the Application 'com.apple.mobilesafari'
+    t =   165.42s Find the Application 'com.apple.mobilesafari'
+NOTE [ 166 s] OK S1 planning, haut : barre de l'app de 480 à 569, barre de Safari à partir de 585
+    t =   165.53s Swipe up Application 'com.apple.mobilesafari'
+    t =   165.53s     Find the Application 'com.apple.mobilesafari'
+    t =   165.58s     Check for interrupting elements affecting "Safari" Application
+    t =   165.63s     Synthesize event
+    t =   166.96s Find the Application 'com.apple.mobilesafari'
+    t =   167.11s Swipe up Application 'com.apple.mobilesafari'
+    t =   167.11s     Find the Application 'com.apple.mobilesafari'
+    t =   167.16s     Check for interrupting elements affecting "Safari" Application
+    t =   167.20s     Synthesize event
+    t =   168.51s Find the Application 'com.apple.mobilesafari'
+    t =   168.62s Swipe up Application 'com.apple.mobilesafari'
+    t =   168.62s     Find the Application 'com.apple.mobilesafari'
+    t =   168.66s     Check for interrupting elements affecting "Safari" Application
+    t =   168.70s     Synthesize event
+    t =   170.00s Find the Application 'com.apple.mobilesafari'
+    t =   170.21s Find the Application 'com.apple.mobilesafari'
+NOTE [ 171 s] OK S1 planning, bas : barre de l'app de 480 à 569, barre de Safari à partir de 585
+NOTE [ 171 s] OK R5 planning : dernier élément « إنشاء حساب مجاني » finit à 346, barre de l'app à 480
+    t =   170.31s Find the Application 'com.apple.mobilesafari'
+    t =   170.42s Opening default application for URL https://www.fooddashy.com/ar/politique-de-confidentialite
+    t =   172.56s Find the Application 'com.apple.mobilesafari'
+    t =   174.96s Find the Application 'com.apple.mobilesafari'
+    t =   176.64s Find the Application 'com.apple.mobilesafari'
+NOTE [ 177 s] OK S1 confidentialite, haut : barre de l'app de 480 à 569, barre de Safari à partir de 585
+    t =   176.74s Swipe up Application 'com.apple.mobilesafari'
+    t =   176.74s     Find the Application 'com.apple.mobilesafari'
+    t =   176.78s     Check for interrupting elements affecting "Safari" Application
+    t =   176.82s     Synthesize event
+    t =   178.14s Find the Application 'com.apple.mobilesafari'
+    t =   178.24s Swipe up Application 'com.apple.mobilesafari'
+    t =   178.24s     Find the Application 'com.apple.mobilesafari'
+    t =   178.28s     Check for interrupting elements affecting "Safari" Application
+    t =   178.32s     Synthesize event
+    t =   179.63s Find the Application 'com.apple.mobilesafari'
+    t =   179.75s Swipe up Application 'com.apple.mobilesafari'
+    t =   179.75s     Find the Application 'com.apple.mobilesafari'
+    t =   179.79s     Check for interrupting elements affecting "Safari" Application
+    t =   179.83s     Synthesize event
+    t =   181.14s Find the Application 'com.apple.mobilesafari'
+    t =   181.32s Find the Application 'com.apple.mobilesafari'
+NOTE [ 182 s] OK S1 confidentialite, bas : barre de l'app de 480 à 569, barre de Safari à partir de 585
+NOTE [ 182 s] OK R5 confidentialite : dernier élément « 10. التعديلات » finit à 420, barre de l'app à 480
+NOTE [ 182 s] fin 2026-12-24T23:07:34Z
+    t =   181.46s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testPages]' passed (181.753 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 23:07:35.008.
+	 Executed 1 test, with 0 failures (0 unexpected) in 181.753 (181.756) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 23:07:35.009.
+	 Executed 1 test, with 0 failures (0 unexpected) in 181.753 (181.757) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 23:07:35.009.
+	 Executed 1 test, with 0 failures (0 unexpected) in 181.753 (181.758) seconds
+2026-12-24 23:07:37.137 xcodebuild[56829:152453] [MT] IDETestOperationsObserverDebug: 193.542 elapsed -- Testing started completed.
+2026-12-24 23:07:37.138 xcodebuild[56829:152453] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 23:07:37.138 xcodebuild[56829:152453] [MT] IDETestOperationsObserverDebug: 193.542 sec, +193.542 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios26se-iphone-se-3rd-generation-en-US-clair/pages-ar/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
