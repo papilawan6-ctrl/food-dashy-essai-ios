@@ -1,0 +1,80 @@
+
+2026-12-24 18:40:46.284176+0000 EssaiUITests-Runner[38822:103050] [Default] Running tests...
+objc[38822]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.duqLWi/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x103324310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.duqLWi/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x103258398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[38822]: Class AXSpringBoardUtilities is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.duqLWi/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/SpringBoardUIServices.axbundle/SpringBoardUIServices (0x22dea1ea0) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.64.0.duqLWi/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/SpringBoardFoundation.axbundle/SpringBoardFoundation (0x103358438). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 18:40:51.914.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 18:40:51.915.
+Test Suite 'EssaiUITests' started at 2026-12-24 18:40:51.915.
+Test Case '-[EssaiUITests.EssaiUITests testSombre]' started.
+    t =     0.01s Start Test at 2026-12-24 18:40:51.924
+    t =     0.89s Set Up
+    t =     0.89s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] SOMBRE : iOS 27.3 ; app en ; début 2026-12-24T18:40:51Z
+    t =     1.22s Open com.apple.mobilesafari
+    t =     1.22s     Launch com.apple.mobilesafari
+    t =     2.85s         Setting up automation session
+    t =     8.34s Find the Application 'com.apple.mobilesafari'
+    t =     9.81s Opening default application for URL https://www.fooddashy.com/en
+    t =    12.17s Find the Application 'com.apple.mobilesafari'
+    t =    14.31s Find the Application 'com.apple.mobilesafari'
+    t =    16.79s Find the Application 'com.apple.mobilesafari'
+    t =    19.38s Find the Application 'com.apple.mobilesafari'
+    t =    25.86s Requesting snapshot of accessibility hierarchy for app with pid 38983
+    t =    26.93s Requesting snapshot of accessibility hierarchy for app with pid 38983
+    t =    27.01s Find the Application 'com.apple.mobilesafari'
+NOTE [  27 s] Safari : « Safari » type=2 x=0.0 y=0.0 l=390.0 h=844.0 milieu=195.0
+NOTE [  27 s] Safari : « Tabs » type=9 x=308.0 y=762.0 l=48.0 h=48.0 milieu=332.0
+NOTE [  27 s] Safari : « refresh » type=9 x=269.3 y=775.3 l=17.7 h=21.7 milieu=278.2
+NOTE [  27 s] Safari : « Address » type=49 x=140.0 y=776.0 l=116.3 h=20.3 milieu=198.2
+NOTE [  27 s] Safari : « Page Menu » type=9 x=90.0 y=762.0 l=48.0 h=48.0 milieu=114.0
+NOTE [  27 s] Safari : « Back » type=9 x=34.0 y=762.0 l=48.0 h=48.0 milieu=58.0
+NOTE [  27 s] Safari : « Horizontal scroll bar, 1 page » type=1 x=47.3 y=811.0 l=295.3 h=30.0 milieu=195.0
+NOTE [  27 s] Safari : « Horizontal scroll bar, 1 page » type=1 x=47.3 y=811.0 l=295.3 h=30.0 milieu=195.0
+    t =    27.19s Requesting snapshot of accessibility hierarchy for app with pid 38983
+    t =    28.00s Requesting snapshot of accessibility hierarchy for app with pid 38983
+NOTE [  28 s] S7 : Safari ne propose pas son mode sombre adaptatif
+    t =    28.11s Find the Application 'com.apple.mobilesafari'
+    t =    29.03s Find the Application 'com.apple.mobilesafari'
+NOTE [  29 s] installer : « Install » dans Safari id= type=9 x=33.0 y=185.0 l=324.0 h=36.0 milieu=195.0 ; visible sans glisser
+    t =    29.15s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (195.0, 203.0)
+    t =    29.15s     Find the Application 'com.apple.mobilesafari'
+    t =    29.19s     Check for interrupting elements affecting "Safari" Application
+    t =    29.23s     Synthesize event
+    t =    29.24s         Find the Application 'com.apple.mobilesafari'
+    t =    29.28s         Find the Application 'com.apple.mobilesafari'
+    t =    29.33s         Find the Application 'com.apple.mobilesafari'
+    t =    36.15s Requesting snapshot of accessibility hierarchy for app with pid 38983
+    t =    36.64s Requesting snapshot of accessibility hierarchy for app with pid 38983
+    t =    36.72s Find the Application 'com.apple.mobilesafari'
+    t =    37.61s Find the Application 'com.apple.mobilesafari'
+NOTE [  38 s] je-le-fais : « I'm ready » dans Safari id= type=9 x=128.0 y=678.0 l=246.0 h=52.0 milieu=251.0 ; visible sans glisser
+    t =    37.72s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (251.0, 704.0)
+    t =    37.72s     Find the Application 'com.apple.mobilesafari'
+    t =    37.76s     Check for interrupting elements affecting "Safari" Application
+    t =    37.80s     Synthesize event
+    t =    37.81s         Find the Application 'com.apple.mobilesafari'
+    t =    37.84s         Find the Application 'com.apple.mobilesafari'
+    t =    37.88s         Find the Application 'com.apple.mobilesafari'
+    t =    43.54s Requesting snapshot of accessibility hierarchy for app with pid 38983
+    t =    44.43s Requesting snapshot of accessibility hierarchy for app with pid 38983
+NOTE [  45 s] fin 2026-12-24T18:41:36Z
+    t =    44.52s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testSombre]' passed (45.278 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 18:41:37.202.
+	 Executed 1 test, with 0 failures (0 unexpected) in 45.278 (45.286) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 18:41:37.203.
+	 Executed 1 test, with 0 failures (0 unexpected) in 45.278 (45.287) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 18:41:37.203.
+	 Executed 1 test, with 0 failures (0 unexpected) in 45.278 (45.289) seconds
+2026-12-24 18:41:39.423 xcodebuild[37442:100031] [MT] IDETestOperationsObserverDebug: 71.359 elapsed -- Testing started completed.
+2026-12-24 18:41:39.423 xcodebuild[37442:100031] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 18:41:39.423 xcodebuild[37442:100031] [MT] IDETestOperationsObserverDebug: 71.359 sec, +71.359 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios273-iphone-14-en-US-sombre/sombre-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
