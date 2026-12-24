@@ -1,0 +1,116 @@
+Attributes: Application, 0x104841630, pid: 41161, label: 'سفاري'
+Element subtree:
+ →Application, 0x104841630, pid: 41161, label: 'سفاري'
+    Window (Main), 0x104851250, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x10484a660, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x104853a70, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x104850e30, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=64F75455-18B4-4AB7-AE40-E2CBE7650705&UsingLoweredBar=true&IsSecure=true'
+            Other, 0x104851670, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x104853b90, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x104853cb0, {{0.0, 0.0}, {375.0, 20.0}}
+                  Other, 0x104853dd0, {{0.0, 0.0}, {375.0, 20.0}}
+                    Other, 0x104853ef0, {{0.0, 0.0}, {375.0, 20.0}}
+                Other, 0x104854010, {{0.0, 0.0}, {375.0, 20.0}}
+                ScrollView, 0x104854130, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x104854250, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=BC7B3FB3-42E5-47EF-BAA2-A8DBAB0A9AE8&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=41203'
+                    WebView, 0x104854370, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'WebView'
+                      WebView, 0x104854490, {{0.0, 0.0}, {375.0, 667.0}}
+                        WebView, 0x1048545b0, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x1048546d0, {{0.0, 0.0}, {375.0, 667.0}}
+                            Other, 0x1048547f0, {{0.0, 0.0}, {375.0, 667.0}}
+                              Other, 0x104854910, {{0.0, 20.0}, {375.0, 667.0}}
+                                Other, 0x104854a30, {{0.0, 20.0}, {375.0, 917.0}}, label: 'Food Dashy — ماذا سآكل؟', Focused
+                                  Other, 0x104854b50, {{0.0, 20.0}, {375.0, 65.0}}, label: 'شعار', Focused
+                                    Link, 0x104854c70, {{256.0, 36.0}, {104.0, 32.0}}, label: 'Food Dashy', Focused
+                                      Image, 0x104854d90, {{256.0, 36.0}, {104.0, 32.0}}, label: 'Food Dashy', Focused
+                                    Other, 0x104854eb0, {{172.0, 28.0}, {57.0, 48.0}}, label: 'اختيار اللغة', value: AR, Focused
+                                    Switch, 0x104854fd0, {{117.0, 38.0}, {49.0, 28.0}}, label: 'التبديل إلى الوضع الداكن', value: 0, Focused
+                                    Link, 0x1048550f0, {{28.0, 43.0}, {70.0, 18.0}}, label: 'إنشاء حساب', Focused
+                                      StaticText, 0x104855210, {{28.0, 43.0}, {70.0, 18.0}}, label: 'إنشاء حساب', value: إنشاء حساب, Focused
+                                  Other, 0x104855330, {{73.0, 112.0}, {217.0, 20.0}}, Focused
+                                    StaticText, 0x104855450, {{184.0, 113.0}, {106.0, 18.0}}, label: 'ثبّت Food Dashy', value: ثبّت Food Dashy, Focused
+                                  Other, 0x104855570, {{73.0, 132.0}, {217.0, 16.0}}, Focused
+                                    StaticText, 0x104855690, {{151.0, 132.0}, {139.0, 15.0}}, label: 'وصول سريع من شاشتك الرئيسية', value: وصول سريع من شاشتك..., Focused
+                                  Button, 0x1048557b0, {{33.0, 116.0}, {28.0, 28.0}}, label: 'إغلاق', Focused
+                                  Button, 0x1048558d0, {{33.0, 158.0}, {309.0, 36.0}}, label: 'تثبيت', Focused
+                                  Other, 0x1048559f0, {{0.0, 207.0}, {375.0, 614.0}}, label: 'رئيسي', Focused
+                                    Other, 0x104855b10, {{16.0, 230.0}, {343.0, 41.0}}, label: 'ماذا سآكل؟', value: 1, Focused
+                                      StaticText, 0x104855c30, {{116.0, 230.0}, {143.0, 41.0}}, label: 'ماذا سآكل؟', value: ماذا سآكل؟, Focused
+                                    Other, 0x104855d50, {{16.0, 279.0}, {343.0, 24.0}}, Focused
+                                      StaticText, 0x104855e70, {{42.0, 281.0}, {291.0, 19.0}}, label: 'مساعدك في الطبخ والتغذية لتأكل جيدًا كل يوم، دون تعقيد.', value: مساعدك في الطبخ وا..., Focused
+                                    Button, 0x104855f90, {{190.0, 315.0}, {110.0, 38.0}}, label: 'التخطيط', Focused
+                                    Button, 0x1048560b0, {{75.0, 315.0}, {108.0, 38.0}}, label: 'السعرات', Focused
+                                    Other, 0x1048561d0, {{16.0, 365.0}, {343.0, 35.0}}, label: 'اقتراحات الوجبات', value: 2, Focused
+                                      StaticText, 0x1048562f0, {{87.0, 365.0}, {173.0, 35.0}}, label: 'اقتراحات الوجبات', value: اقتراحات الوجبات, Focused
+                                    Other, 0x104856410, {{16.0, 401.0}, {343.0, 16.0}}, Focused
+                                      StaticText, 0x104856530, {{87.0, 401.0}, {201.0, 15.0}}, label: 'اختر حسب رغبتك أو بلد معين أو بشكل عشوائي.', value: اختر حسب رغبتك أو ..., Focused
+                                    Other, 0x104856650, {{172.0, 425.0}, {30.0, 20.0}}, label: 'التوجه', Focused
+                                      StaticText, 0x104856770, {{172.0, 426.0}, {31.0, 18.0}}, label: 'التوجه', value: التوجه, Focused
+                                    Other, 0x104856890, {{133.0, 453.0}, {109.0, 29.0}}, label: 'التوجه', value: لا شيء, Focused
+                                    Button, 0x1048569b0, {{239.0, 498.0}, {78.0, 38.0}}, label: 'حسب البلد', Focused
+                                    Button, 0x104856ad0, {{155.0, 498.0}, {77.0, 38.0}}, label: 'طبق محدد', Focused
+                                    Button, 0x104856bf0, {{58.0, 498.0}, {91.0, 38.0}}, label: 'فاجئني', Focused
+                                    TextField, 0x104856d10, {{16.0, 554.0}, {343.0, 50.0}}, label: 'أدخل مدينتك أو بلدك', placeholderValue: 'أدخل مدينتك أو بلدك', value: أدخل مدينتك أو بلدك, Focused
+                                    Button, 0x104856e30, {{16.0, 616.0}, {343.0, 48.0}}, label: 'تأكيد', Focused
+                                    Link, 0x104856f50, {{16.0, 685.0}, {343.0, 44.0}}, label: 'عصائر وحلويات عصائر طازجة وحلويات شهية', Focused
+                                    Link, 0x104857070, {{234.0, 759.0}, {76.0, 18.0}}, label: 'قائمة التسوق', Focused
+                                      StaticText, 0x104857190, {{234.0, 759.0}, {76.0, 18.0}}, label: 'قائمة التسوق', value: قائمة التسوق, Focused
+                                    Link, 0x1048572b0, {{137.0, 759.0}, {42.0, 18.0}}, label: 'المفضلة', Focused
+                                      StaticText, 0x1048573d0, {{137.0, 759.0}, {42.0, 18.0}}, label: 'المفضلة', value: المفضلة, Focused
+                                    Link, 0x1048574f0, {{43.0, 759.0}, {39.0, 18.0}}, label: 'السجل', Focused
+                                      StaticText, 0x104857610, {{43.0, 759.0}, {39.0, 18.0}}, label: 'السجل', value: السجل, Focused
+                                  Other, 0x104857730, {{375.0, 19.0}, {1.0, 1.0}}, label: 'تنبيه', Focused
+                                  Other, 0x104857850, {{0.0, 477.0}, {375.0, 90.0}}, label: 'التنقل, التنقل', Focused
+                                    Button, 0x104857970, {{300.0, 478.0}, {75.0, 89.0}}, label: 'الوجبات', Focused
+                                    Button, 0x104857a90, {{225.0, 478.0}, {75.0, 89.0}}, label: 'التحليل', Focused
+                                    Button, 0x10484f990, {{150.0, 478.0}, {75.0, 89.0}}, label: 'عندي', Focused
+                                    Button, 0x10484fab0, {{75.0, 478.0}, {75.0, 89.0}}, label: 'نباتي', Focused
+                                    Button, 0x10484fbd0, {{0.0, 478.0}, {75.0, 89.0}}, label: 'حسابي', Focused
+                        Other, 0x104857bb0, {{-24.0, 20.0}, {30.0, 547.0}}, label: 'شريط تمرير رأسي, صفحتان', value: ‏٠٪؜
+                          Other, 0x104857cd0, {{3.0, 23.0}, {3.0, 541.0}}
+                        Other, 0x104857df0, {{0.0, 534.0}, {375.0, 30.0}}, label: 'شريط تمرير أفقي, صفحة واحدة', value: ‏١٠٠٪؜
+                          Other, 0x104857f10, {{3.0, 561.0}, {369.0, 3.0}}
+                        Other, 0x104858030, {{-24.0, 20.0}, {30.0, 547.0}}, label: 'شريط تمرير رأسي, صفحتان', value: ‏٠٪؜
+                          Other, 0x104858150, {{3.0, 23.0}, {3.0, 541.0}}
+                        Other, 0x104858270, {{0.0, 534.0}, {375.0, 30.0}}, label: 'شريط تمرير أفقي, صفحة واحدة', value: ‏١٠٠٪؜
+                          Other, 0x104858390, {{3.0, 561.0}, {369.0, 3.0}}
+                  Other, 0x1048584b0, {{0.0, 634.0}, {375.0, 30.0}}, label: 'شريط تمرير أفقي, صفحة واحدة', value: ‏١٠٠٪؜
+                    Other, 0x1048585d0, {{-39.0, 661.0}, {36.0, 3.0}}
+            Other, 0x1048586f0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'CapsuleViewController'
+              Other, 0x104858810, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x104858930, {{0.0, 0.0}, {375.0, 667.0}}
+                  Image, 0x104858a50, {{-16.0, 536.0}, {407.0, 123.0}}, identifier: 'capsule_with_toolbar_shadow'
+                  Other, 0x104858b70, {{0.0, 567.0}, {375.0, 100.0}}
+                    Other, 0x104858c90, {{0.0, 567.0}, {375.0, 100.0}}
+                    Other, 0x104858db0, {{0.0, 567.0}, {375.0, 100.0}}
+                      Other, 0x104858ed0, {{0.0, 567.0}, {375.0, 0.5}}
+                  Other, 0x104858ff0, {{22.0, 575.0}, {331.0, 45.0}}
+                    Other, 0x104859110, {{22.0, 575.0}, {331.0, 45.0}}
+                      Other, 0x104859230, {{22.0, 575.0}, {331.0, 45.0}}
+                      Other, 0x104859350, {{22.0, 575.0}, {331.0, 45.0}}
+                      Other, 0x104859470, {{22.0, 575.0}, {331.0, 45.0}}
+                    Other, 0x104859590, {{22.0, 575.0}, {331.0, 45.0}}
+                      Other, 0x1048596b0, {{22.0, 575.0}, {331.0, 45.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x1048597d0, {{302.5, 575.0}, {50.5, 45.0}}, identifier: 'PageFormatMenuButton', label: 'قائمة الصفحة'
+                          StaticText, 0x1048598f0, {{302.5, 575.0}, {0.0, 0.0}}
+                        TextField, 0x104859a10, {{129.5, 586.5}, {116.5, 22.5}}, identifier: 'TabBarItemTitle', label: 'العنوان', value: ‎fooddashy.com
+                        Button, 0x104859b30, {{35.0, 587.5}, {18.0, 20.0}}, identifier: 'ReloadButton', label: 'تحديث'
+                  Toolbar, 0x104859c50, {{0.0, 623.0}, {375.0, 44.0}}, identifier: 'BottomBrowserToolbar', label: 'شريط الأدوات'
+                    Other, 0x104859d70, {{0.0, 623.0}, {375.0, 44.0}}
+                      Other, 0x104859e90, {{0.0, 623.0}, {375.0, 44.0}}
+                        Button, 0x104859fb0, {{315.0, 623.0}, {60.0, 44.0}}, identifier: 'BackButton', label: 'رجوع', Disabled
+                        Button, 0x10485a0d0, {{236.5, 623.0}, {60.0, 44.0}}, identifier: 'ForwardButton', label: 'تحويل', Disabled
+                        Button, 0x10485a1f0, {{157.5, 623.0}, {60.0, 44.0}}, identifier: 'ShareButton', label: 'مشاركة'
+                        Button, 0x10485a310, {{78.5, 623.0}, {61.0, 44.0}}, identifier: 'SidebarButton', label: 'إظهار الوقفات'
+                        Button, 0x10485a430, {{0.0, 623.0}, {60.0, 44.0}}, identifier: 'TabOverviewButton', label: 'علامات التبويب'
+                Other, 0x10485a550, {{0.0, 575.0}, {375.0, 92.0}}
+    Window, 0x10485a670, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x10485a790, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x10485a8b0, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x104841630, pid: 41161, label: 'سفاري'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x10486edd0, pid: 41161, label: 'سفاري'
+  }
