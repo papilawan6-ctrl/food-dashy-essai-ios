@@ -144,6 +144,25 @@ final class EssaiUITests: XCTestCase {
         app.coordinate(withNormalizedOffset: CGVector(dx: 0, dy: 0)).withOffset(CGVector(dx: point.x, dy: point.y)).tap()
     }
 
+    // La feuille de partage est dessinée par un autre programme : la lecture rapide donne la place de ses boutons DANS la feuille, pas à l'écran
+    // (passage 18 : « View More » annoncé 282 points trop haut). La description complète d'Apple donne la vraie place : même mot, même taille.
+    static let ligneDArbre = try! NSRegularExpression(pattern: #"\{\{(-?[0-9.]+), (-?[0-9.]+)\}, \{([0-9.]+), ([0-9.]+)\}\}.*label: '(.+?)'(,|$)"#)
+    func placeReelle(_ v: Vu, dans app: XCUIApplication) -> CGRect? {
+        for ligne in app.debugDescription.split(separator: "\n") where ligne.contains("label: '") {
+            let l = String(ligne)
+            guard let m = Self.ligneDArbre.firstMatch(in: l, range: NSRange(l.startIndex..., in: l)) else { continue }
+            func groupe(_ i: Int) -> String { Range(m.range(at: i), in: l).map { String(l[$0]) } ?? "" }
+            guard propre(groupe(5)) == v.label, let x = Double(groupe(1)), let y = Double(groupe(2)), let w = Double(groupe(3)), let h = Double(groupe(4)) else { continue }
+            if abs(w - v.cadre.width) < 1 && abs(h - v.cadre.height) < 1 { return CGRect(x: x, y: y, width: w, height: h) }
+        }
+        return nil
+    }
+    func relis(_ v: Vu, _ zone: Zone, _ app: XCUIApplication) -> Vu? {
+        guard let e = trouve([v.label], zone, parmi: vue(app)) else { return nil }
+        guard zone == .telephone, let place = placeReelle(e, dans: app) else { return e }
+        return Vu(label: e.label, id: e.id, type: e.type, cadre: place, page: e.page)
+    }
+
     // Cherche, attend que l'élément ne bouge plus, l'amène à l'écran s'il est plus bas, puis touche son milieu.
     @discardableResult
     func touche(_ nom: String, _ libelles: [String], _ zone: Zone, attente: TimeInterval = 60, voisin: Bool = true) -> Bool {
@@ -156,7 +175,7 @@ final class EssaiUITests: XCTestCase {
         var v = premier
         for _ in 0..<6 {
             attends(0.8)
-            guard let encore = trouve([v.label], zone, parmi: vue(app)) else { break }
+            guard let encore = relis(v, zone, app) else { break }
             let immobile = abs(encore.cadre.midY - v.cadre.midY) < 1 && abs(encore.cadre.midX - v.cadre.midX) < 1
             v = encore
             if immobile { break }
@@ -166,7 +185,7 @@ final class EssaiUITests: XCTestCase {
             glissades += 1
             let bas = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.85)), haut = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6))
             bas.press(forDuration: 0.05, thenDragTo: haut); attends(1.5)
-            if let encore = trouve([v.label], zone, parmi: vue(app)) { v = encore }
+            if let encore = relis(v, zone, app) { v = encore }
         }
         note("\(nom) : « \(v.label) » dans \(app == bureau ? "le système" : "Safari") id=\(v.id) type=\(v.type.rawValue) \(cadre(v.cadre))" + (glissades > 0 ? " ; visible après \(glissades) glissade(s)" : " ; visible sans glisser"))
         appuie(CGPoint(x: v.cadre.midX, y: v.cadre.midY), dans: app)
