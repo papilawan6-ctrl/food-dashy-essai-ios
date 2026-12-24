@@ -54,7 +54,7 @@ final class EssaiUITests: XCTestCase {
     struct Vu { let label, id: String; let type: XCUIElement.ElementType; let cadre: CGRect; let page: Bool }
 
     func vue(_ app: XCUIApplication) -> [Vu] {
-        guard app.state == .runningForeground || app.state == .runningBackground else { return [] }
+        guard app.state != .notRunning else { return [] } // sur un Mac lent, l'état annoncé retarde : « inconnu » alors que Safari est à l'écran
         for essai in 1...3 {
             do {
                 var liste: [Vu] = []
@@ -162,7 +162,7 @@ final class EssaiUITests: XCTestCase {
             bas.press(forDuration: 0.05, thenDragTo: haut); attends(1.5)
             if let encore = trouve([v.label], zone, parmi: vue(app)) { v = encore }
         }
-        note("\(nom) : « \(v.label) » id=\(v.id) type=\(v.type.rawValue) \(cadre(v.cadre))" + (glissades > 0 ? " ; visible après \(glissades) glissade(s)" : " ; visible sans glisser"))
+        note("\(nom) : « \(v.label) » dans \(app == bureau ? "le système" : "Safari") id=\(v.id) type=\(v.type.rawValue) \(cadre(v.cadre))" + (glissades > 0 ? " ; visible après \(glissades) glissade(s)" : " ; visible sans glisser"))
         appuie(CGPoint(x: v.cadre.midX, y: v.cadre.midY), dans: app)
         return true
     }
@@ -254,9 +254,9 @@ final class EssaiUITests: XCTestCase {
         // S4 : les étapes du guide, dans l'ordre. iOS 18 : la feuille s'ouvre tout de suite, sans « En voir plus ».
         if version >= 26 {
             guard touche("partager", partager, .telephone) else { return }
-            attends(3); garde("feuille", arbre: [safari])
+            attends(3); garde("feuille", arbre: [safari, bureau])
             guard touche("en-voir-plus", voirPlus, .telephone) else { return }
-            attends(2.5); garde("liste", arbre: [safari])
+            attends(2.5); garde("liste", arbre: [safari, bureau])
         }
         guard touche("sur-ecran", surEcran, .telephone) else { return }
         attends(3); garde("fenetre-ajouter", arbre: [safari])

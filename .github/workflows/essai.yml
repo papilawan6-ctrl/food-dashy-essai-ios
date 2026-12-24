@@ -66,7 +66,7 @@ jobs:
           (while true; do sleep 60; bash publier.sh ${{ matrix.nom }}; done) & envoi=$!
           grep -v '^#' ${{ matrix.essais }} | while read -r modele tel theme essais; do
             [ -n "$modele" ] || continue
-            nom="${{ matrix.nom }}-$(echo "${modele%%|*}" | tr 'A-Z_' 'a-z-')-$tel-$theme"
+            nom="${{ matrix.nom }}-$(echo "${modele%%|*}" | tr 'A-Z_' 'a-z-' | tr -cd 'a-z0-9-')-$tel-$theme"
             bash essai.sh ${{ matrix.ios }} "${modele//_/ }" "$tel" "$theme" "$nom" "$essais" < /dev/null
           done
           kill $envoi || true

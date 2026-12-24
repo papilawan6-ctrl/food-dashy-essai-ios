@@ -6,6 +6,7 @@ set -u
 VERSION=$1 MODELES=$2 TEL=$3 THEME=$4 NOM=$5 ESSAIS=$6
 D=sortie/$NOM; mkdir -p "$D"
 charge() { sysctl -n vm.loadavg | tr -d '{}' | awk '{print $1}'; }
+memoire() { echo "$(sysctl -n vm.swapusage | sed 's/total = //; s/used = /échange /; s/free = .*//') libre $(memory_pressure -Q 2>/dev/null | tail -1 | grep -o '[0-9]*%')"; }
 dit() { echo "$(date -u +%H:%M:%S) $*" | tee -a "$D/machine.txt"; }
 
 # Du plus récent au plus ancien, le premier système de cette version qui accepte ce modèle : certains sont réservés à l'iPhone Duo.
@@ -20,25 +21,33 @@ done
 [ -n "$UDID" ] || { dit "Aucun iOS $VERSION pour $MODELES"; xcrun simctl list runtimes | tee -a "$D/machine.txt"; exit 1; }
 dit "$NOM : $MODELE, $RUNTIME, $UDID, charge $(charge)"
 
+# Battement : la charge et la mémoire toutes les 15 secondes. Si le Mac se fige, on voit ce qui a précédé.
+(while true; do echo "$(date -u +%H:%M:%S) charge $(charge) $(memoire)"; sleep 15; done >> "$D/battement.txt") & BATTEMENT=$!
 # Pendant tout l'essai, les programmes qui ne servent à rien ici sont mis en pause : ils étouffent le Mac.
 bash calme.sh "$D/pauses.txt" & CALME=$!
 
+# Un programme en pause ne répond pas à l'ordre d'arrêt : le simulateur ne s'éteindrait pas. Ceux-là sont arrêtés pour de bon avant.
+eteint() { ps -Ao pid=,state= | awk '$2 ~ /T/ {print $1}' | xargs sudo -n kill -KILL 2>/dev/null; xcrun simctl shutdown "$UDID"; }
 demarre() { xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b > /dev/null; dit "démarré, charge $(charge)"; }
 demarre
 # Langue du téléphone, puis redémarrage pour que tout le système la prenne. L'anglais des États-Unis est déjà là.
 if [ "$TEL" != en-US ]; then
   xcrun simctl spawn "$UDID" defaults write "Apple Global Domain" AppleLanguages -array "$TEL"
   xcrun simctl spawn "$UDID" defaults write "Apple Global Domain" AppleLocale -string "${TEL//-/_}"
-  xcrun simctl shutdown "$UDID"; demarre
+  eteint; demarre
 fi
 if [ "$THEME" = sombre ]; then xcrun simctl ui "$UDID" appearance dark; else xcrun simctl ui "$UDID" appearance light; fi
 
-# Le Mac est surchargé juste après le démarrage : 10 minutes d'attente au plus.
-for i in $(seq 1 20); do
-  C=$(charge); awk "BEGIN{exit !($C < 40)}" && break
-  [ $((i % 4)) = 1 ] && { dit "charge $C"; ps -Ao pcpu,state,comm -r | head -12 | sed 's#/Library/Developer/.*/RuntimeRoot/#SIM /#' >> "$D/machine.txt"; }
-  sleep 30
-done
+# Le Mac est surchargé juste après le premier démarrage : le simulateur prépare tout (widgets, photos, index). 10 minutes d'attente au plus,
+# puis un redémarrage : le deuxième est bien plus léger, et la mémoire est libérée.
+calme() {
+  for i in $(seq 1 $2); do
+    C=$(charge); awk "BEGIN{exit !($C < $1)}" && break
+    [ $((i % 8)) = 1 ] && { dit "charge $C $(memoire)"; ps -Ao pcpu,pmem,state,comm -r | head -12 | sed 's#/.*RuntimeRoot/#SIM /#; s#/private/var/run/[^ ]*SimulatorRuntime[^/]*/#SIM /#' | cut -c1-150 >> "$D/machine.txt"; }
+    sleep 15
+  done
+}
+calme 40 40; eteint; demarre; calme 40 20
 
 # Un essai après l'autre, chacun avec ses images : si l'un se bloque (35 minutes au plus), les images des autres restent.
 for E in ${ESSAIS//,/ }; do
@@ -68,6 +77,6 @@ for E in ${ESSAIS//,/ }; do
   grep -n -i "error\|failed\|crash" "$J" | cut -c1-300 | head -40 > "$S/erreurs.txt"
   tail -n 80 "$J" > "$S/fin-du-journal.txt"
 done
-kill $CALME 2>/dev/null
-xcrun simctl shutdown "$UDID"
+kill $CALME $BATTEMENT 2>/dev/null
+eteint
 exit 0
