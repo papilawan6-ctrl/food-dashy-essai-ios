@@ -1,6 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_27.2.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=C53BDB09-9799-43E8-89AE-74E36414075A" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/es27-iphone-se-3rd-generation-es-ES-clair/installation-calme-es/resultat.xcresult
-
+    t =    10.59s Find the Application 'com.apple.mobilesafari'
+    t =    11.81s Opening default application for URL https://www.fooddashy.com/es
+    t =    14.14s Find the Application 'com.apple.mobilesafari'
+    t =    14.31s Ignoring failure to get hierarchy for remote element in process 36502 (Error getting main window kAXErrorServerNotFound)
+    t =    16.38s Find the Application 'com.apple.mobilesafari'
+    t =    18.50s Find the Application 'com.apple.mobilesafari'
+    t =    20.76s Find the Application 'com.apple.mobilesafari'
+    t =    24.31s Find the Application 'com.apple.mobilesafari'
+    t =    24.61s Requesting snapshot of accessibility hierarchy for app with pid 36386
+    t =    26.32s Requesting snapshot of accessibility hierarchy for app with pid 36386
+    t =    26.70s Find the Application 'com.apple.mobilesafari'
+NOTE [  27 s] barre de Safari : « Pestañas » id=TabOverviewButton x=293.0 y=585.0 l=48.0 h=48.0 milieu=317.0
+NOTE [  27 s] barre de Safari : « actualizar » id=ReloadButton x=254.0 y=598.0 l=18.0 h=22.0 milieu=263.0
+NOTE [  27 s] barre de Safari : « Dirección » id=TabBarItemTitle x=140.0 y=599.0 l=101.0 h=20.5 milieu=190.5
+NOTE [  27 s] barre de Safari : « Menú de página » id=MoreMenuButton x=90.0 y=585.0 l=48.0 h=48.0 milieu=114.0
+NOTE [  27 s] barre de Safari : « Retroceder » id=BackButton x=34.0 y=585.0 l=48.0 h=48.0 milieu=58.0
+NOTE [  27 s] barre de l'app : « Introduce tu ciudad o país » id= x=16.0 y=584.0 l=343.0 h=51.0 milieu=187.5
+NOTE [  27 s] barre de l'app : « Sorpréndeme » id= x=228.0 y=528.0 l=120.0 h=39.0 milieu=288.0
+NOTE [  27 s] barre de l'app : « Un plato específico » id= x=94.0 y=528.0 l=127.0 h=39.0 milieu=157.5
+NOTE [  27 s] barre de l'app : « Por país » id= x=27.0 y=528.0 l=60.0 h=39.0 milieu=57.0
+NOTE [  27 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  28 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  28 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    27.38s Find the Application 'com.apple.mobilesafari'
+    t =    28.36s Find the Application 'com.apple.mobilesafari'
+NOTE [  29 s] installer : « Instalar » dans Safari id= type=9 x=33.0 y=158.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
+    t =    28.53s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 176.0)
+    t =    28.53s     Find the Application 'com.apple.mobilesafari'
+    t =    28.61s     Check for interrupting elements affecting "Safari" Application
+    t =    28.84s     Synthesize event
+    t =    28.84s         Find the Application 'com.apple.mobilesafari'
+    t =    28.87s         Find the Application 'com.apple.mobilesafari'
+    t =    28.94s         Find the Application 'com.apple.mobilesafari'
+    t =    29.62s Find the Application 'com.apple.mobilesafari'
+    t =    30.68s Requesting snapshot of accessibility hierarchy for app with pid 36386
+    t =    32.56s Requesting snapshot of accessibility hierarchy for app with pid 36386
+    t =    32.74s Find the Application 'com.apple.mobilesafari'
+    t =    32.98s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 527.0)
+    t =    32.98s     Find the Application 'com.apple.mobilesafari'
+    t =    33.03s     Check for interrupting elements affecting "Safari" Application
+    t =    33.07s     Synthesize event
+    t =    33.08s         Find the Application 'com.apple.mobilesafari'
+    t =    33.12s         Find the Application 'com.apple.mobilesafari'
+    t =    33.16s         Find the Application 'com.apple.mobilesafari'
+    t =    35.34s Find the Application 'com.apple.mobilesafari'
+    t =    35.43s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 527.0)
+    t =    35.43s     Find the Application 'com.apple.mobilesafari'
+    t =    35.47s     Check for interrupting elements affecting "Safari" Application
+    t =    35.51s     Synthesize event
+    t =    35.52s         Find the Application 'com.apple.mobilesafari'
+    t =    35.55s         Find the Application 'com.apple.mobilesafari'
+    t =    35.60s         Find the Application 'com.apple.mobilesafari'
+    t =    37.75s Find the Application 'com.apple.mobilesafari'
+    t =    37.85s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 527.0)
+    t =    37.85s     Find the Application 'com.apple.mobilesafari'
+    t =    37.92s     Check for interrupting elements affecting "Safari" Application
+    t =    37.97s     Synthesize event
+    t =    37.98s         Find the Application 'com.apple.mobilesafari'
+    t =    38.01s         Find the Application 'com.apple.mobilesafari'
+    t =    38.18s         Find the Application 'com.apple.mobilesafari'
