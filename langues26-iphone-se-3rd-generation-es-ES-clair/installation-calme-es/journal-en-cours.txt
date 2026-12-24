@@ -1,11 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=52FD95AA-E629-48F8-89A0-4EBD03F4D642" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/langues26-iphone-se-3rd-generation-es-ES-clair/installation-calme-es/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:52FD95AA-E629-48F8-89A0-4EBD03F4D642, OS:26.5, name:essai-langues26-iphone-se-3rd-generation-es-ES-clair }
-{ platform:iOS Simulator, arch:x86_64, id:52FD95AA-E629-48F8-89A0-4EBD03F4D642, OS:26.5, name:essai-langues26-iphone-se-3rd-generation-es-ES-clair }
-2026-12-24 23:00:08.896016+0000 EssaiUITests-Runner[87699:230675] [Default] Running tests...
-objc[87699]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x105bc0310) 
+NOTE [   2 s] iOS 26.5 ; écran 375 x 667 ; app es ; début 2026-12-24T23:00:15Z
+    t =     1.43s Open com.apple.mobilesafari
+    t =     1.43s     Launch com.apple.mobilesafari
+    t =     2.85s         Setting up automation session
+    t =     7.61s Find the Application 'com.apple.mobilesafari'
+    t =     9.17s Opening default application for URL https://www.fooddashy.com/es
+    t =    11.81s Find the Application 'com.apple.mobilesafari'
+    t =    14.12s Find the Application 'com.apple.mobilesafari'
+    t =    16.46s Find the Application 'com.apple.mobilesafari'
+    t =    18.75s Find the Application 'com.apple.mobilesafari'
+    t =    22.45s Find the Application 'com.apple.mobilesafari'
+    t =    24.75s Find the Application 'com.apple.mobilesafari'
+NOTE [  25 s] bulle de Safari fermée : « Cerrar » x=324.5 y=338.0 l=26.0 h=26.0 milieu=337.5
+    t =    25.23s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    26.36s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    26.57s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (337.5, 351.0)
+    t =    26.57s     Find the Application 'com.apple.mobilesafari'
+    t =    26.66s     Check for interrupting elements affecting "Safari" Application
+    t =    26.77s     Synthesize event
+    t =    26.78s         Find the Application 'com.apple.mobilesafari'
+    t =    26.84s         Find the Application 'com.apple.mobilesafari'
+    t =    26.92s         Find the Application 'com.apple.mobilesafari'
+    t =    29.15s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    30.50s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    30.74s Find the Application 'com.apple.mobilesafari'
+NOTE [  31 s] barre de Safari : « Más » id=MoreMenuButton x=293.0 y=585.0 l=48.0 h=48.0 milieu=317.0
+NOTE [  31 s] barre de Safari : « actualizar » id=ReloadButton x=254.0 y=598.5 l=18.0 h=21.5 milieu=263.0
+NOTE [  31 s] barre de Safari : « Dirección » id=TabBarItemTitle x=136.0 y=599.0 l=105.0 h=20.5 milieu=188.5
+NOTE [  31 s] barre de Safari : « Menú de página » id=PageFormatMenuButton x=94.0 y=589.0 l=40.0 h=40.0 milieu=114.0
+NOTE [  31 s] barre de Safari : « Retroceder » id=BackButton x=34.0 y=585.0 l=48.0 h=48.0 milieu=58.0
+NOTE [  31 s] barre de l'app : « Introduce tu ciudad o país » id= x=16.0 y=596.0 l=343.0 h=50.0 milieu=187.5
+NOTE [  31 s] barre de l'app : « Sorpréndeme » id= x=228.0 y=540.0 l=120.0 h=38.0 milieu=288.0
+NOTE [  31 s] barre de l'app : « Un plato específico » id= x=94.0 y=540.0 l=127.0 h=38.0 milieu=157.5
+NOTE [  31 s] barre de l'app : « Por país » id= x=27.0 y=540.0 l=60.0 h=38.0 milieu=57.0
+NOTE [  31 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  31 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  31 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    31.03s Find the Application 'com.apple.mobilesafari'
+    t =    32.08s Find the Application 'com.apple.mobilesafari'
+NOTE [  32 s] installer : « Instalar » dans Safari id= type=9 x=33.0 y=168.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
+    t =    32.32s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 186.0)
+    t =    32.33s     Find the Application 'com.apple.mobilesafari'
+    t =    32.40s     Check for interrupting elements affecting "Safari" Application
+    t =    32.46s     Synthesize event
+    t =    32.47s         Find the Application 'com.apple.mobilesafari'
+    t =    32.53s         Find the Application 'com.apple.mobilesafari'
+    t =    32.60s         Find the Application 'com.apple.mobilesafari'
+    t =    32.95s Find the Application 'com.apple.mobilesafari'
+    t =    34.03s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    34.79s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =    34.91s Find the Application 'com.apple.mobilesafari'
+NOTE [  35 s] ÉTAPE 1 DU GUIDE : Food Dashy — ¿Qué voy a comer? | Instalar Food Dashy, cuadro de diálogo de web | Toca (•••). Abajo a la derecha, junto a la dirección. | Barra de desplazamiento vertical, 2 páginas | Toca (•••) | . | Abajo a la derecha, junto a la dirección. | Paso 1 de 5 | Paso 2 de
+    t =    35.06s Find the Application 'com.apple.mobilesafari'
+    t =    35.17s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 527.0)
+    t =    35.17s     Find the Application 'com.apple.mobilesafari'
+    t =    35.21s     Check for interrupting elements affecting "Safari" Application
+    t =    35.28s     Synthesize event
+    t =    35.28s         Find the Application 'com.apple.mobilesafari'
+    t =    35.32s         Find the Application 'com.apple.mobilesafari'
+    t =    35.38s         Find the Application 'com.apple.mobilesafari'
