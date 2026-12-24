@@ -21,8 +21,9 @@ done
 [ -n "$UDID" ] || { dit "Aucun iOS $VERSION pour $MODELES"; xcrun simctl list runtimes | tee -a "$D/machine.txt"; exit 1; }
 dit "$NOM : $MODELE, $RUNTIME, $UDID, charge $(charge)"
 
-# Battement : la charge et la mémoire toutes les 15 secondes. Si le Mac se fige, on voit ce qui a précédé.
-(while true; do echo "$(date -u +%H:%M:%S) charge $(charge) $(memoire)"; sleep 15; done >> "$D/battement.txt") & BATTEMENT=$!
+# Battement : la charge, la mémoire et les trois programmes qui prennent le plus de mémoire, toutes les 10 secondes. Si le Mac se fige, on voit ce qui a précédé.
+gros() { ps -Ao rss=,comm= -m | head -3 | awk '{n=split($0,t,"/"); printf "%s %d Mo ; ", t[n], $1/1024}'; }
+(while true; do echo "$(date -u +%H:%M:%S) charge $(charge) $(memoire) | $(gros)"; sleep 10; done >> "$D/battement.txt") & BATTEMENT=$!
 # Pendant tout l'essai, les programmes qui ne servent à rien ici sont mis en pause : ils étouffent le Mac.
 bash calme.sh "$D/pauses.txt" & CALME=$!
 

@@ -94,11 +94,13 @@ final class EssaiUITests: XCTestCase {
 
     func cherche(_ libelles: [String], _ zone: Zone, attente: TimeInterval) -> (Vu, XCUIApplication)? {
         let fin = Date().addingTimeInterval(attente)
+        var tour = 0
         repeat {
             if let v = trouve(libelles, zone, parmi: vue(safari)) { return (v, safari) }
-            // La feuille et la fenêtre d'Apple peuvent appartenir au système plutôt qu'à Safari.
-            if zone == .telephone, let v = trouve(libelles, zone, parmi: vue(bureau)) { return (v, bureau) }
-            attends(0.7)
+            // La feuille et la fenêtre d'Apple appartiennent parfois au système (iOS 27). Lire le système coûte très cher en iOS 27 (les Mac de
+            // GitHub se figent, passages 9 et 10) : une fois sur quatre seulement.
+            if zone == .telephone && tour % 4 == 1, let v = trouve(libelles, zone, parmi: vue(bureau)) { return (v, bureau) }
+            tour += 1; attends(1)
         } while Date() < fin
         return nil
     }
@@ -126,8 +128,12 @@ final class EssaiUITests: XCTestCase {
         if !depose("\(complet).png", capture.pngRepresentation) {
             let image = XCTAttachment(screenshot: capture); image.name = complet; image.lifetime = .keepAlways; add(image)
         }
-        for app in apps where app.state != .notRunning {
-            let titre = "\(complet)-arbre\(app == bureau ? "-systeme" : "")", arbre = app.debugDescription
+        if apps.contains(bureau) {
+            let lignes = vue(bureau).filter { !$0.label.isEmpty || !$0.id.isEmpty }.map { "type=\($0.type.rawValue) « \($0.label) » id=\($0.id) \(cadre($0.cadre))" }
+            depose("\(complet)-systeme.txt", Data(lignes.joined(separator: "\n").utf8))
+        }
+        for app in apps where app != bureau && app.state != .notRunning {
+            let titre = "\(complet)-arbre", arbre = app.debugDescription
             if !depose("\(titre).txt", Data(arbre.utf8)) {
                 let texte = XCTAttachment(string: arbre); texte.name = titre; texte.lifetime = .keepAlways; add(texte)
             }
@@ -146,7 +152,7 @@ final class EssaiUITests: XCTestCase {
         if voisin, resultat == nil, let v = trouve(libelles, zone, parmi: vue(safari), debutSeulement: true) {
             note("LIBELLÉ DIFFÉRENT \(nom) : « \(v.label) »"); resultat = (v, safari)
         }
-        guard let (premier, app) = resultat else { note("ABSENT \(nom) : \(libelles[0])"); garde("absent-\(nom)", arbre: [safari, bureau]); return false }
+        guard let (premier, app) = resultat else { note("ABSENT \(nom) : \(libelles[0])"); garde("absent-\(nom)", arbre: [safari]); return false }
         var v = premier
         for _ in 0..<6 {
             attends(0.8)
@@ -215,7 +221,7 @@ final class EssaiUITests: XCTestCase {
         note("iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height)) ; app \(langue) ; début \(ISO8601DateFormatter().string(from: debut))")
         defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
 
-        guard ouvre("/\(langue)", jusqua: [m.installer]) else { note("ABSENT bandeau « \(m.installer) »"); garde("absent-bandeau", arbre: [safari, bureau]); return }
+        guard ouvre("/\(langue)", jusqua: [m.installer]) else { note("ABSENT bandeau « \(m.installer) »"); garde("absent-bandeau", arbre: [safari]); return }
         garde("accueil", arbre: [safari])
         barres()
 
@@ -259,7 +265,7 @@ final class EssaiUITests: XCTestCase {
             guard touche("partager", partager, .telephone) else { return }
             attends(3); garde("feuille", arbre: [safari, bureau])
             guard touche("en-voir-plus", voirPlus, .telephone) else { return }
-            attends(2.5); garde("liste", arbre: [safari, bureau])
+            attends(2.5); garde("liste", arbre: [safari])
         }
         guard touche("sur-ecran", surEcran, .telephone) else { return }
         attends(3); garde("fenetre-ajouter", arbre: [safari])
@@ -267,10 +273,10 @@ final class EssaiUITests: XCTestCase {
 
         // S5 : l'app installée.
         let icone = bureau.icons["Food Dashy"].firstMatch
-        guard icone.waitForExistence(timeout: 60) else { note("NON S5 : icône « Food Dashy » absente"); garde("absent-icone", arbre: [bureau]); return }
-        attends(3); garde("bureau", arbre: [bureau])
+        guard icone.waitForExistence(timeout: 60) else { note("NON S5 : icône « Food Dashy » absente"); garde("absent-icone"); return }
+        attends(3); garde("bureau")
         note("OK S5 : icône « \(icone.label) »"); icone.tap()
-        attends(20); garde("app-installee", arbre: [bureau])
+        attends(20); garde("app-installee")
     }
 
     // ── S6 : les pages principales, en haut puis tout en bas ──
@@ -308,7 +314,7 @@ final class EssaiUITests: XCTestCase {
         note("attente des animations retirée : \(Self.sansAttente ? "oui" : "non")")
         note("SOMBRE : iOS \(UIDevice.current.systemVersion) ; app \(langue) ; début \(ISO8601DateFormatter().string(from: debut))")
         defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
-        guard ouvre("/\(langue)", jusqua: [m.installer]) else { note("ABSENT bandeau"); garde("absent-bandeau", arbre: [safari, bureau]); return }
+        guard ouvre("/\(langue)", jusqua: [m.installer]) else { note("ABSENT bandeau"); garde("absent-bandeau", arbre: [safari]); return }
         attends(6); garde("accueil-avant", arbre: [safari])
         for v in vue(safari) where !v.page && !v.label.isEmpty && v.cadre.width > 1 { note("Safari : « \(v.label.prefix(80)) » type=\(v.type.rawValue) \(cadre(v.cadre))") }
         let essayer = ["Try", "Try It", "Try Now", "Essayer", "Probar", "تجربة"]

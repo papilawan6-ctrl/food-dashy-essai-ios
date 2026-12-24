@@ -1,5 +1,5 @@
 #!/bin/bash
-# publier.sh <nom> : met à jour la branche des résultats de ce passage. Appelé toutes les minutes pendant les essais, puis une dernière fois :
+# publier.sh <nom> : met à jour la branche des résultats de ce passage. Appelé toutes les 20 secondes pendant les essais, puis une dernière fois :
 # si le Mac lâche, tout ce qui a déjà été vu est publié. Le dossier du robot n'est pas touché.
 set -u
 NOM=$1 BRANCHE="resultats-$GITHUB_RUN_NUMBER-$1" A="$RUNNER_TEMP/branche-$1"

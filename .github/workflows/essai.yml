@@ -63,7 +63,7 @@ jobs:
       - name: Essais
         timeout-minutes: 140
         run: |
-          (while true; do sleep 60; bash publier.sh ${{ matrix.nom }}; done) & envoi=$!
+          (while true; do sleep 20; bash publier.sh ${{ matrix.nom }}; done) & envoi=$!
           grep -v '^#' ${{ matrix.essais }} | while read -r modele tel theme essais; do
             [ -n "$modele" ] || continue
             nom="${{ matrix.nom }}-$(echo "${modele%%|*}" | tr 'A-Z_' 'a-z-' | tr -cd 'a-z0-9-')-$tel-$theme"
