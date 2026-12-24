@@ -7,3 +7,26 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:AF846A13-B47D-4651-BC88-72265CE8B069, OS:26.5, name:essai-regions26-iphone-se-3rd-generation-es-419-clair }
 { platform:iOS Simulator, arch:x86_64, id:AF846A13-B47D-4651-BC88-72265CE8B069, OS:26.5, name:essai-regions26-iphone-se-3rd-generation-es-419-clair }
+2026-12-24 20:15:24.174148+0000 EssaiUITests-Runner[99830:255059] [Default] Running tests...
+objc[99830]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x109068310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 20:15:32.778.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 20:15:32.779.
+Test Suite 'EssaiUITests' started at 2026-12-24 20:15:32.779.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-24 20:15:32.784
+    t =     1.38s Set Up
+    t =     1.38s Find the Application 'com.apple.springboard'
+NOTE [   2 s] attente des animations retirée : oui
+NOTE [   2 s] iOS 26.5 ; écran 375 x 667 ; app es ; début 2026-12-24T20:15:32Z
+    t =     1.77s Open com.apple.mobilesafari
+    t =     1.78s     Launch com.apple.mobilesafari
+    t =     3.25s         Setting up automation session
+    t =     8.12s Find the Application 'com.apple.mobilesafari'
+    t =     9.72s Opening default application for URL https://www.fooddashy.com/es
+    t =    12.61s Find the Application 'com.apple.mobilesafari'
+    t =    14.75s Find the Application 'com.apple.mobilesafari'
+    t =    17.05s Find the Application 'com.apple.mobilesafari'
+    t =    20.67s Find the Application 'com.apple.mobilesafari'
+    t =    23.84s Find the Application 'com.apple.mobilesafari'
+    t =    25.95s Find the Application 'com.apple.mobilesafari'
