@@ -1,24 +1,3 @@
-    t =    32.16s         Find the Application 'com.apple.mobilesafari'
-    t =    34.25s Find the Application 'com.apple.mobilesafari'
-NOTE [  35 s] ÉTAPE 6 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | شعار | تمّ | الخطوة 4 من 4 | الخطوة 3 من 4 | الخطوة 2 من 4 | الخطوة 1 من 4 | المربّع الذي يعلوه سهم، في أسفل سفاري. | . | اضغط على «مشاركة» | اختيار اللغة | التبديل إلى الوضع الدا
-    t =    34.45s Find the Application 'com.apple.mobilesafari'
-    t =    35.40s Find the Application 'com.apple.mobilesafari'
-NOTE [  36 s] je-le-fais : « سأفعلها الآن » dans Safari id= type=9 x=16.0 y=499.0 l=231.0 h=52.0 milieu=131.5 ; visible sans glisser
-    t =    35.55s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (131.5, 525.0)
-    t =    35.55s     Find the Application 'com.apple.mobilesafari'
-    t =    35.61s     Check for interrupting elements affecting "سفاري" Application
-    t =    35.65s     Synthesize event
-    t =    35.66s         Find the Application 'com.apple.mobilesafari'
-    t =    35.70s         Find the Application 'com.apple.mobilesafari'
-    t =    35.75s         Find the Application 'com.apple.mobilesafari'
-    t =    36.08s Find the Application 'com.apple.mobilesafari'
-    t =    38.79s Requesting snapshot of accessibility hierarchy for app with pid 22347
-    t =    39.17s Requesting snapshot of accessibility hierarchy for app with pid 22347
-    t =    39.23s Find the Application 'com.apple.mobilesafari'
-NOTE [  39 s] bouton du bas : « علامات التبويب » id=TabOverviewButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
-NOTE [  39 s] bouton du bas : « تحديث » id=ReloadButton x=35.0 y=587.5 l=18.0 h=20.0 milieu=44.0
-NOTE [  39 s] bouton du bas : « إظهار الوقفات » id=SidebarButton x=78.5 y=623.0 l=61.0 h=44.0 milieu=109.0
-NOTE [  39 s] bouton du bas : « مشاركة » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
 NOTE [  39 s] bouton du bas : « تحويل » id=ForwardButton x=236.5 y=623.0 l=60.0 h=44.0 milieu=266.5
 NOTE [  39 s] bouton du bas : « إعدادات الصفحة » id=PageFormatMenuButton x=302.5 y=574.5 l=50.5 h=45.5 milieu=327.8
 NOTE [  39 s] bouton du bas : « رجوع » id=BackButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
@@ -58,3 +37,24 @@ NOTE [  49 s] sur-ecran : « إضافة إلى الصفحة الرئيسية » 
     t =    49.46s         Find the Application 'com.apple.mobilesafari'
     t =    49.53s         Find the Application 'com.apple.mobilesafari'
 NOTE [  50 s] OK MOT sur-ecran : l'iPhone affiche « إضافة إلى الصفحة الرئيسية », le guide aussi
+    t =    75.24s Requesting snapshot of accessibility hierarchy for app with pid 22347
+    t =    76.51s Requesting snapshot of accessibility hierarchy for app with pid 22347
+    t =    76.67s Requesting snapshot of accessibility hierarchy for app with pid 22347
+    t =    77.33s Requesting snapshot of accessibility hierarchy for app with pid 22347
+NOTE [  78 s] titre de la fenêtre : « إضافة إلى الصفحة الرئيسية » x=16.0 y=577.0 l=343.0 h=54.5 milieu=187.5
+    t =    78.54s Find the Application 'com.apple.mobilesafari'
+    t =    79.48s Find the Application 'com.apple.mobilesafari'
+    t =    79.59s Requesting snapshot of accessibility hierarchy for app with pid 22347
+    t =    80.20s Requesting snapshot of accessibility hierarchy for app with pid 22347
+NOTE [  80 s] ajouter : « إضافة » dans Safari id= type=9 x=8.0 y=46.0 l=50.0 h=44.0 milieu=33.0 ; visible sans glisser
+    t =    80.33s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (33.0, 68.0)
+    t =    80.33s     Find the Application 'com.apple.mobilesafari'
+    t =    80.40s     Check for interrupting elements affecting "سفاري" Application
+    t =    80.48s     Synthesize event
+    t =    80.49s         Find the Application 'com.apple.mobilesafari'
+    t =    80.56s         Find the Application 'com.apple.mobilesafari'
+    t =    80.63s         Find the Application 'com.apple.mobilesafari'
+NOTE [  81 s] OK MOT ajouter : l'iPhone affiche « إضافة », le guide aussi
+    t =    89.62s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =    90.67s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =    90.67s         Checking existence of `"Food Dashy" Icon`
