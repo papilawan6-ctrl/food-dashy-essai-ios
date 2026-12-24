@@ -1,0 +1,80 @@
+    t =   104.17s     Find the Application 'com.apple.mobilesafari'
+    t =   104.23s     Check for interrupting elements affecting "Safari" Application
+    t =   104.30s     Synthesize event
+    t =   104.30s         Find the Application 'com.apple.mobilesafari'
+    t =   104.36s         Find the Application 'com.apple.mobilesafari'
+    t =   104.41s         Find the Application 'com.apple.mobilesafari'
+    t =   108.55s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =   109.25s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =   109.38s Find the Application 'com.apple.mobilesafari'
+    t =   109.41s Find the Application 'com.apple.mobilesafari'
+NOTE [ 110 s] S9 guide, gauche : fenêtre de 874, contenu de 62 à 871, soit 62 à gauche et 3 à droite
+    t =   109.54s Setting device orientation to Landscape Right
+    t =   109.55s     Device orientation changed to Landscape Right
+    t =   109.67s     Interface orientation changed to Landscape Left
+    t =   114.70s Find the Application 'com.apple.mobilesafari'
+    t =   114.83s Opening default application for URL https://www.fooddashy.com/en
+    t =   116.90s Find the Application 'com.apple.mobilesafari'
+    t =   119.00s Find the Application 'com.apple.mobilesafari'
+    t =   121.14s Find the Application 'com.apple.mobilesafari'
+    t =   123.24s Find the Application 'com.apple.mobilesafari'
+    t =   125.34s Find the Application 'com.apple.mobilesafari'
+    t =   127.64s Find the Application 'com.apple.mobilesafari'
+    t =   127.67s Find the Application 'com.apple.mobilesafari'
+NOTE [ 128 s] S9 accueil, droite : fenêtre de 874, contenu de 62 à 820, soit 62 à gauche et 54 à droite
+    t =   127.78s Find the Application 'com.apple.mobilesafari'
+    t =   127.86s Opening default application for URL https://www.fooddashy.com/en/connexion
+    t =   129.94s Find the Application 'com.apple.mobilesafari'
+    t =   132.20s Find the Application 'com.apple.mobilesafari'
+NOTE [ 133 s] bulle de Safari fermée : « Close » x=438.3 y=66.0 l=32.0 h=32.0 milieu=454.3
+    t =   132.55s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =   133.34s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =   133.47s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (454.3, 82.0)
+    t =   133.47s     Find the Application 'com.apple.mobilesafari'
+    t =   133.52s     Check for interrupting elements affecting "Safari" Application
+    t =   133.59s     Synthesize event
+    t =   133.60s         Find the Application 'com.apple.mobilesafari'
+    t =   133.63s         Find the Application 'com.apple.mobilesafari'
+    t =   133.68s         Find the Application 'com.apple.mobilesafari'
+    t =   137.77s Find the Application 'com.apple.mobilesafari'
+    t =   137.80s Find the Application 'com.apple.mobilesafari'
+NOTE [ 138 s] S9 connexion, droite : fenêtre de 874, contenu de 62 à 820, soit 62 à gauche et 54 à droite
+    t =   137.90s Find the Application 'com.apple.mobilesafari'
+    t =   138.00s Opening default application for URL https://www.fooddashy.com/en/guide
+    t =   140.06s Find the Application 'com.apple.mobilesafari'
+    t =   142.35s Find the Application 'com.apple.mobilesafari'
+NOTE [ 143 s] bulle de Safari fermée : « Close » x=438.3 y=66.0 l=32.0 h=32.0 milieu=454.3
+    t =   142.67s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =   143.47s Requesting snapshot of accessibility hierarchy for app with pid 41116
+    t =   143.58s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (454.3, 82.0)
+    t =   143.58s     Find the Application 'com.apple.mobilesafari'
+    t =   143.63s     Check for interrupting elements affecting "Safari" Application
+    t =   143.67s     Synthesize event
+    t =   143.67s         Find the Application 'com.apple.mobilesafari'
+    t =   143.71s         Find the Application 'com.apple.mobilesafari'
+    t =   143.75s         Find the Application 'com.apple.mobilesafari'
+    t =   147.79s Find the Application 'com.apple.mobilesafari'
+    t =   147.83s Find the Application 'com.apple.mobilesafari'
+NOTE [ 148 s] S9 guide, droite : fenêtre de 874, contenu de 62 à 820, soit 62 à gauche et 54 à droite
+    t =   147.93s Setting device orientation to Portrait
+    t =   147.93s     Device orientation changed to Portrait
+    t =   148.06s     Interface orientation changed to Portrait
+NOTE [ 148 s] fin 2026-12-24T19:12:03Z
+    t =   148.08s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testChamps]' passed (148.851 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 19:12:04.324.
+	 Executed 1 test, with 0 failures (0 unexpected) in 148.851 (148.862) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 19:12:04.329.
+	 Executed 1 test, with 0 failures (0 unexpected) in 148.851 (148.868) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 19:12:04.330.
+	 Executed 1 test, with 0 failures (0 unexpected) in 148.851 (148.869) seconds
+2026-12-24 19:12:05.009 xcodebuild[39267:105917] [MT] IDETestOperationsObserverDebug: 179.657 elapsed -- Testing started completed.
+2026-12-24 19:12:05.009 xcodebuild[39267:105917] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 19:12:05.010 xcodebuild[39267:105917] [MT] IDETestOperationsObserverDebug: 179.657 sec, +179.657 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/champs27-iphone-17-en-US-clair/champs-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
