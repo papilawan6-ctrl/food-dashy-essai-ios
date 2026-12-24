@@ -7,3 +7,27 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:116E3BEB-705C-4016-9B48-36E90979037E, OS:26.5, name:essai-regions26-iphone-se-3rd-generation-es-419-clair }
 { platform:iOS Simulator, arch:x86_64, id:116E3BEB-705C-4016-9B48-36E90979037E, OS:26.5, name:essai-regions26-iphone-se-3rd-generation-es-419-clair }
+2026-12-24 23:54:58.691209+0000 EssaiUITests-Runner[75248:202706] [Default] Running tests...
+2026-12-24 23:54:58.787249+0000 EssaiUITests-Runner[75248:203226] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-24 23:54:58.830647+0000 EssaiUITests-Runner[75248:203225] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+objc[75248]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108d00310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 23:55:06.340.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 23:55:06.340.
+Test Suite 'EssaiUITests' started at 2026-12-24 23:55:06.341.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.01s Start Test at 2026-12-24 23:55:06.350
+    t =     1.17s Set Up
+    t =     1.17s Find the Application 'com.apple.springboard'
+NOTE [   2 s] attente des animations retirée : oui
+NOTE [   2 s] iOS 26.5 ; écran 375 x 667 ; app es ; début 2026-12-24T23:55:06Z
+    t =     1.45s Open com.apple.mobilesafari
+    t =     1.45s     Launch com.apple.mobilesafari
+    t =     2.76s         Setting up automation session
+    t =     7.43s Find the Application 'com.apple.mobilesafari'
+    t =     8.94s Opening default application for URL https://www.fooddashy.com/es
+    t =    11.54s Find the Application 'com.apple.mobilesafari'
+    t =    13.84s Find the Application 'com.apple.mobilesafari'
+    t =    18.16s Find the Application 'com.apple.mobilesafari'
+    t =    20.87s Find the Application 'com.apple.mobilesafari'
+    t =    22.95s Find the Application 'com.apple.mobilesafari'
