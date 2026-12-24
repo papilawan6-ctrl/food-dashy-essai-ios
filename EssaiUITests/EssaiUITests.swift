@@ -39,12 +39,12 @@ final class EssaiUITests: XCTestCase {
         "fr": Mots(installer: "Installer", pret: "Je le fais", suivante: "Étape suivante", carte: "Continuez en bas", onglets: ["Repas", "Analyse", "Chez moi", "Végétarien", "Profil"]),
         "en": Mots(installer: "Install", pret: "I'm ready", suivante: "Next step", carte: "Continue below", onglets: ["Meals", "Analyze", "At home", "Vegetarian", "Profile"]),
         "es": Mots(installer: "Instalar", pret: "Lo hago yo", suivante: "Paso siguiente", carte: "Continúa abajo", onglets: ["Comidas", "Analizar", "En casa", "Vegetariano", "Perfil"]),
-        "ar": Mots(installer: "تثبيت", pret: "سأفعلها الآن", suivante: "الخطوة التالية", carte: "تابع في الأسفل", onglets: ["الوجبات", "التحليل", "عندي", "نباتي", "الملف الشخصي"]),
+        "ar": Mots(installer: "تثبيت", pret: "سأفعلها الآن", suivante: "الخطوة التالية", carte: "تابع في الأسفل", onglets: ["الوجبات", "التحليل", "عندي", "نباتي", "حسابي"]),
     ]
     // Mots de l'iPhone : toutes les langues à la fois, l'iPhone n'en montre qu'une.
     let partager = ["Share", "Partager", "Compartir", "مشاركة"]
-    let voirPlus = ["View More", "En voir plus", "Ver más", "عرض المزيد"]
-    let surEcran = ["Add to Home Screen", "Sur l’écran d’accueil", "Añadir a pantalla de inicio", "Agregar a Inicio", "إضافة إلى الشاشة الرئيسية"]
+    let voirPlus = ["View More", "En voir plus", "Voir plus", "Afficher plus", "Ver más", "عرض المزيد"]
+    let surEcran = ["Add to Home Screen", "Sur l’écran d’accueil", "Ajouter à l’écran d’accueil", "Añadir a pantalla de inicio", "Agregar a Inicio", "Agregar a pantalla de inicio", "إضافة إلى الشاشة الرئيسية"]
     let ajouter = ["Add", "Ajouter", "Añadir", "Agregar", "إضافة"]
     let accueilSafari = ["Continue", "Continuer", "Continuar", "متابعة"]
 
@@ -275,10 +275,10 @@ final class EssaiUITests: XCTestCase {
             guard ouvre("/\(langue)", jusqua: [m.installer]) else { return }
         }
         guard guide else { note("ABSENT guide"); return }
-        garde("guide-1", arbre: [safari])
+        garde("guide-1", arbre: [safari]); etape(1)
         for i in 2...6 {
             guard let (suite, _) = cherche([m.suivante], .page, attente: 10) else { note("bouton « \(m.suivante) » perdu à l'étape \(i)"); break }
-            appuie(CGPoint(x: suite.cadre.midX, y: suite.cadre.midY), dans: safari); attends(1.7); garde("guide-\(i)")
+            appuie(CGPoint(x: suite.cadre.midX, y: suite.cadre.midY), dans: safari); attends(1.7); garde("guide-\(i)"); etape(i)
         }
 
         // Carte.
@@ -314,6 +314,14 @@ final class EssaiUITests: XCTestCase {
                 if !ouverte { note("la liste ne s'est pas ouverte, essai \(essai)"); garde("liste-fermee-\(essai)", arbre: [safari]) }
             }
             attends(2.5); garde("liste", arbre: [safari])
+        } else if cherche(surEcran, .telephone, attente: 12) == nil {
+            // iOS 16 à 18 : la feuille est ouverte, mais la ligne est plus bas. Le guide dit alors de faire glisser la liste vers le haut.
+            note("la ligne n'est pas encore lue : la liste est glissée vers le haut, comme le dit le guide")
+            for _ in 0..<3 where cherche(surEcran, .telephone, attente: 3) == nil {
+                let bas = safari.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.85)), haut = safari.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.45))
+                bas.press(forDuration: 0.05, thenDragTo: haut); attends(2)
+            }
+            garde("liste-glissee", arbre: [safari])
         }
         guard touche("sur-ecran", surEcran, .telephone) else { return }
         // Sur un Mac lent, la fenêtre d'Apple s'affiche vide, puis se remplit et prend le clavier. L'app s'en sert pour compter une installation
@@ -373,7 +381,10 @@ final class EssaiUITests: XCTestCase {
         // Le bandeau est rangé par Apple dans la même boîte que la page : il se reconnaît à son identifiant, pas à sa place.
         if let bouton = vueDecrite(safari).first(where: { $0.id == "TryAutoDarkModeBannerButton" }) {
             note("S7 : Safari PROPOSE son mode sombre adaptatif, bouton « \(bouton.label) » \(cadre(bouton.cadre))")
-            appuie(CGPoint(x: bouton.cadre.midX, y: bouton.cadre.midY), dans: safari); attends(8); garde("accueil-apres", arbre: [safari])
+            appuie(CGPoint(x: bouton.cadre.midX, y: bouton.cadre.midY), dans: safari); attends(4); garde("fenetre-du-mode-sombre", arbre: [safari])
+            // Safari demande ensuite confirmation dans une fenêtre, avec un deuxième « Try » (passage 29).
+            if let (essai, app) = cherche(["Try", "Essayer", "Probar", "تجربة"], .telephone, attente: 10) { appuie(CGPoint(x: essai.cadre.midX, y: essai.cadre.midY), dans: app) } else { note("deuxième « Try » absent") }
+            attends(8); garde("accueil-apres", arbre: [safari])
         } else { note("S7 : Safari ne propose pas son mode sombre adaptatif") }
         guard touche("installer", [m.installer], .page) else { return }
         attends(6); garde("guide", arbre: [safari])
@@ -385,7 +396,7 @@ final class EssaiUITests: XCTestCase {
     // change avec l'agrandissement. S9 : téléphone couché, que cache l'encoche ? Rien n'est tapé, rien n'est envoyé.
     func testChamps() {
         let m = mots[langue]!, objectif = ["Goal", "Orientation", "Orientación", "التوجه"]
-        let choix = ["Choose language", "Choisir la langue", "Elegir idioma", "اختر اللغة"], ville = ["Enter your city or country"]
+        let choix = ["Choose language", "Choisir la langue", "Elegir idioma", "اختيار اللغة"], ville = ["Enter your city or country"]
         ecran = bureau.frame
         note("attente des animations retirée : \(Self.sansAttente ? "oui" : "non")")
         note("CHAMPS : iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height)) ; app \(langue) ; début \(ISO8601DateFormatter().string(from: debut))")
@@ -404,8 +415,12 @@ final class EssaiUITests: XCTestCase {
                 let rapport = apres / avant
                 note(String(format: "%@ S8 %@ : page agrandie de %.0f %% (onglet de %.1f à %.1f points)", abs(rapport - 1) < 0.02 ? "OK" : "NON", nom, (rapport - 1) * 100, avant, apres))
             } else { note("S8 \(nom) : une liste ouverte cache la page au robot, juger sur l'image") }
+            // Clavier ouvert, Safari pose la barre de l'app juste au-dessus, sur ce qu'on écrit : depuis le lot AFFICHAGE, elle s'efface, puis revient.
+            let clavier = vue(safari).filter { $0.type == .keyboard && $0.cadre.height > 100 && $0.cadre.minY < ecran.height }.map { $0.cadre.minY }.min()
+            if let clavier { note(String(format: "%@ S8 \(nom) : clavier ouvert à %.0f, barre de l'app %@", largeur() == nil ? "OK" : "NON", clavier, largeur() == nil ? "effacée" : "encore là")) }
             // Un appui en haut de la page ferme la liste ou le clavier ; la page est de toute façon rouverte ensuite.
             appuie(CGPoint(x: ecran.width / 2, y: ecran.height * 0.2), dans: safari); attends(2); garde("\(nom)-ferme")
+            if clavier != nil { attends(2); note("\(largeur() != nil ? "OK" : "NON") S8 \(nom) : clavier fermé, barre de l'app \(largeur() != nil ? "revenue" : "absente")") }
         }
         for (sens, orientation) in [("gauche", UIDeviceOrientation.landscapeLeft), ("droite", .landscapeRight)] {
             XCUIDevice.shared.orientation = orientation; attends(5)
@@ -435,6 +450,13 @@ final class EssaiUITests: XCTestCase {
         if let dernier = contenu.max(by: { $0.cadre.maxY < $1.cadre.maxY }) {
             note(String(format: "%@ R5 %@ : dernier élément « %@ » finit à %.0f, barre de l'app à %.0f", dernier.cadre.maxY <= haut + 1 ? "OK" : "NON", nom, String(dernier.label.prefix(40)), dernier.cadre.maxY, haut))
         }
+    }
+
+    // Ce que le guide écrit à chaque étape, dans l'ordre de la page : l'architecte le compare aux textes et à l'ordre prévus pour cette langue.
+    func etape(_ i: Int) {
+        var vus: [String] = []
+        for v in vue(safari).sorted(by: { ($0.cadre.minY, $0.cadre.minX) < ($1.cadre.minY, $1.cadre.minX) }) where v.page && !v.label.isEmpty && v.cadre.width > 1 && v.cadre.midY > 0 && v.cadre.midY < ecran.height && !vus.contains(v.label) { vus.append(v.label) }
+        note("ÉTAPE \(i) DU GUIDE : " + vus.map { String($0.prefix(90)) }.joined(separator: " | ").prefix(1400))
     }
 
     // S1 : les deux barres du bas. Celle de l'app est dans la page, celle de Safari est au téléphone.
