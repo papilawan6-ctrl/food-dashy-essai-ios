@@ -1,29 +1,3 @@
-    t =    28.75s Find the Application 'com.apple.mobilesafari'
-NOTE [  29 s] ÉTAPE 6 DU GUIDE : Food Dashy — ¿Qué voy a comer? | Instalar Food Dashy, cuadro de diálogo web | tira | Paso 1 de 4 | Paso 2 de 4 | Paso 3 de 4 | Paso 4 de 4 | Listo | Barra de desplazamiento vertical, 2 páginas | Toca «Compartir» | . | El cuadrado con una flecha, abajo en Safari. | El
-    t =    28.91s Find the Application 'com.apple.mobilesafari'
-    t =    29.86s Find the Application 'com.apple.mobilesafari'
-NOTE [  30 s] je-le-fais : « Lo hago yo » dans Safari id= type=9 x=128.0 y=499.0 l=231.0 h=52.0 milieu=243.5 ; visible sans glisser
-    t =    30.01s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (243.5, 525.0)
-    t =    30.01s     Find the Application 'com.apple.mobilesafari'
-    t =    30.05s     Check for interrupting elements affecting "Safari" Application
-    t =    30.11s     Synthesize event
-    t =    30.11s         Find the Application 'com.apple.mobilesafari'
-    t =    30.15s         Find the Application 'com.apple.mobilesafari'
-    t =    30.20s         Find the Application 'com.apple.mobilesafari'
-    t =    30.53s Find the Application 'com.apple.mobilesafari'
-    t =    33.29s Requesting snapshot of accessibility hierarchy for app with pid 92191
-    t =    33.52s Requesting snapshot of accessibility hierarchy for app with pid 92191
-    t =    33.56s Find the Application 'com.apple.mobilesafari'
-NOTE [  34 s] bouton du bas : « Atrás » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
-NOTE [  34 s] bouton du bas : « Configuración de página » id=PageFormatMenuButton x=22.0 y=574.5 l=50.5 h=45.5 milieu=47.2
-NOTE [  34 s] bouton du bas : « Adelante » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
-NOTE [  34 s] bouton du bas : « Compartir » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
-NOTE [  34 s] bouton du bas : « Mostrar marcadores » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
-NOTE [  34 s] bouton du bas : « actualizar » id=ReloadButton x=322.0 y=587.5 l=18.0 h=20.0 milieu=331.0
-NOTE [  34 s] bouton du bas : « Pestañas » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
-NOTE [  34 s] OK S3 : flèche à x=187.5, bouton « Compartir » à x=187.5, écart 0.0 points (6 au plus)
-    t =    33.61s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
-    t =    33.61s     Find the Application 'com.apple.mobilesafari'
     t =    33.63s     Check for interrupting elements affecting "Safari" Application
     t =    33.65s     Synthesize event
     t =    33.65s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +32,29 @@ NOTE [  43 s] sur-ecran : « Agregar a Inicio » dans Safari id= type=75 x=16.0 
     t =    42.77s         Find the Application 'com.apple.mobilesafari'
 NOTE [  43 s] OK MOT sur-ecran : l'iPhone affiche « Agregar a Inicio », le guide aussi
     t =    68.31s Requesting snapshot of accessibility hierarchy for app with pid 92191
+    t =    69.80s Requesting snapshot of accessibility hierarchy for app with pid 92191
+    t =    70.05s Requesting snapshot of accessibility hierarchy for app with pid 92191
+    t =    71.10s Requesting snapshot of accessibility hierarchy for app with pid 92191
+NOTE [  71 s] titre de la fenêtre : « Agregar a Inicio » x=16.0 y=545.5 l=343.0 h=50.5 milieu=187.5
+    t =    71.31s Find the Application 'com.apple.mobilesafari'
+    t =    72.29s Find the Application 'com.apple.mobilesafari'
+    t =    72.45s Requesting snapshot of accessibility hierarchy for app with pid 92191
+    t =    73.46s Requesting snapshot of accessibility hierarchy for app with pid 92191
+NOTE [  74 s] ajouter : « Agregar » dans Safari id= type=9 x=295.0 y=46.0 l=72.0 h=44.0 milieu=331.0 ; visible sans glisser
+    t =    73.67s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (331.0, 68.0)
+    t =    73.67s     Find the Application 'com.apple.mobilesafari'
+    t =    73.80s     Check for interrupting elements affecting "Safari" Application
+    t =    73.93s     Synthesize event
+    t =    73.95s         Find the Application 'com.apple.mobilesafari'
+    t =    74.06s         Find the Application 'com.apple.mobilesafari'
+    t =    74.17s         Find the Application 'com.apple.mobilesafari'
+NOTE [  75 s] OK MOT ajouter : l'iPhone affiche « Agregar », le guide aussi
+    t =    83.16s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =    84.20s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =    84.20s         Checking existence of `"Food Dashy" Icon`
+    t =    87.40s Find the "Food Dashy" Icon
+NOTE [  88 s] OK S5 : icône « Food Dashy »
+    t =    87.45s Tap "Food Dashy" Icon
+    t =    87.45s     Find the "Food Dashy" Icon
+    t =    87.50s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =    87.53s     Synthesize event
