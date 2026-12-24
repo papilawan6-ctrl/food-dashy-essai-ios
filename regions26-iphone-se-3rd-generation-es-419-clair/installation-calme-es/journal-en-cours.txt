@@ -1,13 +1,3 @@
-    t =    73.31s Requesting snapshot of accessibility hierarchy for app with pid 75948
-    t =    74.59s Requesting snapshot of accessibility hierarchy for app with pid 75948
-    t =    74.96s Find the Application 'com.apple.springboard'
-    t =    76.18s Find the Application 'com.apple.mobilesafari'
-    t =    82.49s Requesting snapshot of accessibility hierarchy for app with pid 75948
-    t =    83.44s Requesting snapshot of accessibility hierarchy for app with pid 75948
-    t =    83.57s Find the Application 'com.apple.mobilesafari'
-    t =    84.51s Find the Application 'com.apple.mobilesafari'
-    t =    84.65s Requesting snapshot of accessibility hierarchy for app with pid 75948
-    t =    85.66s Requesting snapshot of accessibility hierarchy for app with pid 75948
     t =    86.64s Find the Application 'com.apple.mobilesafari'
     t =    86.75s Requesting snapshot of accessibility hierarchy for app with pid 75948
     t =    87.60s Requesting snapshot of accessibility hierarchy for app with pid 75948
@@ -58,3 +48,13 @@ NOTE [ 133 s] ajouter : « Agregar » dans Safari id= type=9 x=267.0 y=60.0 l=88
     t =   133.49s         Find the Application 'com.apple.mobilesafari'
     t =   133.65s         Find the Application 'com.apple.mobilesafari'
     t =   133.82s         Find the Application 'com.apple.mobilesafari'
+NOTE [ 134 s] OK MOT ajouter : l'iPhone affiche « Agregar », le guide aussi
+    t =   142.47s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =   143.49s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =   143.49s         Checking existence of `"Food Dashy" Icon`
+    t =   146.82s Find the "Food Dashy" Icon
+NOTE [ 147 s] OK S5 : icône « Food Dashy »
+    t =   146.90s Tap "Food Dashy" Icon
+    t =   146.90s     Find the "Food Dashy" Icon
+    t =   146.96s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =   147.03s     Synthesize event
