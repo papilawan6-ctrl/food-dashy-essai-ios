@@ -19,7 +19,7 @@ jobs:
           VOULU: ${{ inputs.ios || 'tous' }}
         run: |
           # ios273 : iOS 27.3 n'est pas installé sur ces Mac, il est téléchargé avec Xcode 27.3 ; demandé à part.
-          tout='[{"nom":"ios27","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-27.txt"},{"nom":"ios26","image":"macos-26","ios":26,"xcode":"","essais":"configurations-26.txt"},{"nom":"ios273","image":"xcode-27","ios":27,"xcode":"27.3","essais":"configurations-273.txt"},{"nom":"champs26","image":"macos-26","ios":26,"xcode":"","essais":"configurations-champs.txt"},{"nom":"champs27","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-champs.txt"}]'
+          tout='[{"nom":"ios27","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-27.txt"},{"nom":"ios26","image":"macos-26","ios":26,"xcode":"","essais":"configurations-26.txt"},{"nom":"ios273","image":"xcode-27","ios":27,"xcode":"27.3","essais":"configurations-273.txt"},{"nom":"ios26se","image":"macos-26","ios":26,"xcode":"","essais":"configurations-petit.txt"},{"nom":"ios27se","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-petit.txt"},{"nom":"champs26","image":"macos-26","ios":26,"xcode":"","essais":"configurations-champs.txt"},{"nom":"champs27","image":"xcode-27","ios":27,"xcode":"","essais":"configurations-champs.txt"}]'
           echo "matrice=$(jq -c --arg v "$VOULU" '[.[] | select(.nom as $n | (if $v == "tous" then "ios27,ios26" else $v end) | split(",") | index($n) != null)]' <<< "$tout")" >> "$GITHUB_OUTPUT"
   essai:
     needs: plan
@@ -63,13 +63,16 @@ jobs:
       - name: Essais
         timeout-minutes: 140
         run: |
-          (while true; do sleep 20; bash publier.sh ${{ matrix.nom }}; done) & envoi=$!
+          # Chaque commande a son propre groupe de programmes : sinon, un programme arrêté dans le groupe commun peut faire tuer l'agent de
+          # GitHub, et le Mac est « perdu » (actions/runner, ticket 4775).
+          seul() { python3 -c 'import os,sys; os.setsid(); os.execvp(sys.argv[1], sys.argv[1:])' "$@"; }
+          (while true; do sleep 20; seul bash publier.sh ${{ matrix.nom }}; done) & envoi=$!
           grep -v '^#' ${{ matrix.essais }} | while read -r modele tel theme essais; do
             [ -n "$modele" ] || continue
             nom="${{ matrix.nom }}-$(echo "${modele%%|*}" | tr 'A-Z_' 'a-z-' | tr -cd 'a-z0-9-')-$tel-$theme"
-            bash essai.sh ${{ matrix.ios }} "${modele//_/ }" "$tel" "$theme" "$nom" "$essais" < /dev/null
+            seul bash essai.sh ${{ matrix.ios }} "${modele//_/ }" "$tel" "$theme" "$nom" "$essais" < /dev/null
           done
-          kill $envoi || true
+          kill $envoi || true; sleep 15
       - name: Publier les images
         if: always()
         run: bash publier.sh ${{ matrix.nom }}

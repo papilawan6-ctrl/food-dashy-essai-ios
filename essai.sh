@@ -24,8 +24,9 @@ dit "$NOM : $MODELE, $RUNTIME, $UDID, charge $(charge)"
 # Battement : la charge, la mémoire et les trois programmes qui prennent le plus de mémoire, toutes les 10 secondes. Si le Mac se fige, on voit ce qui a précédé.
 gros() { ps -Ao rss=,comm= -m | head -3 | awk '{n=split($0,t,"/"); printf "%s %d Mo ; ", t[n], $1/1024}'; }
 (while true; do echo "$(date -u +%H:%M:%S) charge $(charge) $(memoire) | $(gros)"; sleep 10; done >> "$D/battement.txt") & BATTEMENT=$!
-# Pendant tout l'essai, les programmes qui ne servent à rien ici sont mis en pause : ils étouffent le Mac.
-bash calme.sh "$D/pauses.txt" & CALME=$!
+# iOS 27 : le simulateur ne se calme jamais seul sur ces Mac ; les programmes qui ne servent à rien ici sont mis en pause pendant tout l'essai.
+# iOS 26 se calme seul en 10 minutes : aucune pause.
+CALME=; [ "$VERSION" -ge 27 ] && { bash calme.sh "$D/pauses.txt" & CALME=$!; }
 
 # Un programme en pause ne répond pas à l'ordre d'arrêt : le simulateur ne s'éteindrait pas. Ceux-là sont arrêtés pour de bon avant.
 eteint() { ps -Ao pid=,state= | awk '$2 ~ /T/ {print $1}' | xargs sudo -n kill -KILL 2>/dev/null; xcrun simctl shutdown "$UDID"; }
@@ -48,29 +49,32 @@ calme() {
     sleep 15
   done
 }
-calme 40 40; eteint; demarre; calme 40 20
+# « Calme » : animations et transparence réduites dans les réglages d'accessibilité. Moins de travail pour le Mac, mêmes places à l'écran.
+# Le système ne lit ces réglages qu'au démarrage : le simulateur est redémarré quand ils changent.
+regle() { for r in ReduceMotionEnabled EnhancedBackgroundContrastEnabled; do xcrun simctl spawn "$UDID" defaults write com.apple.Accessibility $r -int $1; done; ACTUEL=$1; }
+calme 40 40; case $ESSAIS in installation-calme*) regle 1;; *) regle 0;; esac; eteint; demarre; calme 40 20
 
 # Un essai après l'autre, chacun avec ses images : si l'un se bloque (35 minutes au plus), les images des autres restent.
 for E in ${ESSAIS//,/ }; do
   ESSAI=${E%%:*} APP=${E##*:} CALMES=0
   case $ESSAI in
     installation) TEST=testInstallation;;
-    installation-calme) TEST=testInstallation CALMES=1;; # « Réduire les animations » : images fixes, bien moins de travail pour le Mac
+    installation-calme) TEST=testInstallation CALMES=1;; # animations et transparence réduites
     pages) TEST=testPages;;
     sombre) TEST=testSombre;;
     champs) TEST=testChamps;;
     *) dit "essai inconnu : $ESSAI"; continue;;
   esac
   S=$D/$ESSAI-$APP; B=bruts/$NOM/$ESSAI-$APP; J=$B/journal.txt; mkdir -p "$S" "$B/direct"
-  xcrun simctl spawn "$UDID" defaults write com.apple.Accessibility ReduceMotionEnabled -int $CALMES
+  [ "$CALMES" = "$ACTUEL" ] || { regle $CALMES; eteint; demarre; calme 40 20; }
   dit "$E : départ, charge $(charge)"
   TEST_RUNNER_LANGUE_APP=$APP TEST_RUNNER_LANGUE_TELEPHONE=$TEL TEST_RUNNER_DOSSIER="$PWD/$B/direct" xcodebuild test-without-building \
     -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=$UDID" -destination-timeout 900 \
     -parallel-testing-enabled NO -only-testing:"EssaiUITests/EssaiUITests/$TEST" -resultBundlePath "$B/resultat.xcresult" > "$J" 2>&1 &
-  P=$!
+  P=$!; bash guet.sh "$B/direct" "$S" & GUET=$!
   for i in $(seq 1 420); do kill -0 $P 2>/dev/null || break; sleep 5; done
   kill -0 $P 2>/dev/null && { echo "ARRÊT : 35 minutes dépassées" >> "$J"; kill -INT $P; }
-  wait $P; dit "$E : code du test $?, charge $(charge)"
+  wait $P; dit "$E : code du test $?, charge $(charge)"; kill $GUET 2>/dev/null
   if [ ! -f "$B/direct/releve.txt" ]; then
     xcrun xcresulttool export attachments --path "$B/resultat.xcresult" --output-path "$B/pieces" >> "$J" 2>&1
     python3 ranger.py "$B/pieces" "$S"
@@ -79,6 +83,6 @@ for E in ${ESSAIS//,/ }; do
   grep -n -i "error\|failed\|crash" "$J" | cut -c1-300 | head -40 > "$S/erreurs.txt"
   tail -n 80 "$J" > "$S/fin-du-journal.txt"
 done
-kill $CALME $BATTEMENT 2>/dev/null
+kill $BATTEMENT ${CALME:-} 2>/dev/null
 eteint
 exit 0

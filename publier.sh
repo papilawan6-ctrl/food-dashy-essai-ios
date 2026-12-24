@@ -12,6 +12,8 @@ NOM=$1 BRANCHE="resultats-$GITHUB_RUN_NUMBER-$1" A="$RUNNER_TEMP/branche-$1"
     *) cp "$f" "$d/";;
   esac
 done
+# Journal de l'outil d'Apple, en cours d'essai : il dit sur quel geste le robot est arrêté si le Mac est perdu.
+[ -d bruts ] && find bruts -name journal.txt | while read -r j; do d="sortie/$(dirname "${j#bruts/}")"; mkdir -p "$d"; tail -n 60 "$j" | cut -c1-300 > "$d/journal-en-cours.txt"; done
 if [ ! -d "$A" ]; then
   git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
   git worktree add -q --orphan -b "$BRANCHE" "$A" || exit 1
