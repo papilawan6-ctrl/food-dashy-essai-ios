@@ -1,11 +1,3 @@
-    t =    69.03s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (216.0, 335.0)
-    t =    69.03s     Find the Application 'com.apple.mobilesafari'
-    t =    69.06s     Check for interrupting elements affecting "Safari" Application
-    t =    69.10s     Synthesize event
-    t =    69.10s         Find the Application 'com.apple.mobilesafari'
-    t =    69.13s         Find the Application 'com.apple.mobilesafari'
-    t =    69.16s         Find the Application 'com.apple.mobilesafari'
-    t =    69.47s Find the Application 'com.apple.mobilesafari'
     t =    72.06s Find the Application 'com.apple.mobilesafari'
     t =    78.80s Requesting snapshot of accessibility hierarchy for app with pid 45732
     t =    79.78s Requesting snapshot of accessibility hierarchy for app with pid 45732
@@ -58,3 +50,11 @@ NOTE [ 128 s] ajouter : « Add » dans Safari id= type=9 x=299.0 y=60.0 l=56.0 h
     t =   128.35s         Find the Application 'com.apple.mobilesafari'
     t =   128.55s         Find the Application 'com.apple.mobilesafari'
     t =   137.21s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =   138.25s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =   138.25s         Checking existence of `"Food Dashy" Icon`
+    t =   142.01s Find the "Food Dashy" Icon
+NOTE [ 142 s] OK S5 : icône « Food Dashy »
+    t =   142.08s Tap "Food Dashy" Icon
+    t =   142.08s     Find the "Food Dashy" Icon
+    t =   142.12s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =   142.27s     Synthesize event
