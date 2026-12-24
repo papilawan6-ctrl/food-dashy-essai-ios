@@ -1,22 +1,3 @@
-    t =    41.21s     Check for interrupting elements affecting "Safari" Application
-    t =    41.25s     Synthesize event
-    t =    41.25s         Find the Application 'com.apple.mobilesafari'
-    t =    41.28s         Find the Application 'com.apple.mobilesafari'
-    t =    41.31s         Find the Application 'com.apple.mobilesafari'
-    t =    41.69s Find the Application 'com.apple.mobilesafari'
-    t =    44.54s Requesting snapshot of accessibility hierarchy for app with pid 28898
-    t =    44.92s Requesting snapshot of accessibility hierarchy for app with pid 28898
-    t =    44.99s Find the Application 'com.apple.mobilesafari'
-NOTE [  45 s] bouton du bas : « Back » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
-NOTE [  45 s] bouton du bas : « Page Menu » id=PageFormatMenuButton x=22.0 y=575.0 l=50.5 h=45.0 milieu=47.2
-NOTE [  45 s] bouton du bas : « Forward » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
-NOTE [  45 s] bouton du bas : « Share » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
-NOTE [  45 s] bouton du bas : « Show Bookmarks » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
-NOTE [  45 s] bouton du bas : « refresh » id=ReloadButton x=322.0 y=587.5 l=18.0 h=20.0 milieu=331.0
-NOTE [  45 s] bouton du bas : « Tabs » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
-NOTE [  45 s] OK S3 : flèche à x=187.5, bouton « Share » à x=187.5, écart 0.0 points (6 au plus)
-    t =    45.10s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
-    t =    45.10s     Find the Application 'com.apple.mobilesafari'
     t =    45.13s     Check for interrupting elements affecting "Safari" Application
     t =    45.17s     Synthesize event
     t =    45.18s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +39,22 @@ NOTE [  86 s] titre de la fenêtre : « Add to Home Screen » x=16.0 y=545.5 l=3
     t =    86.14s Find the Application 'com.apple.mobilesafari'
     t =    87.14s Find the Application 'com.apple.mobilesafari'
     t =    87.30s Requesting snapshot of accessibility hierarchy for app with pid 28898
+    t =    88.21s Requesting snapshot of accessibility hierarchy for app with pid 28898
+NOTE [  89 s] ajouter : « Add » dans Safari id= type=9 x=327.0 y=46.0 l=40.0 h=44.0 milieu=347.0 ; visible sans glisser
+    t =    88.44s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (347.0, 68.0)
+    t =    88.44s     Find the Application 'com.apple.mobilesafari'
+    t =    88.56s     Check for interrupting elements affecting "Safari" Application
+    t =    88.65s     Synthesize event
+    t =    88.67s         Find the Application 'com.apple.mobilesafari'
+    t =    88.78s         Find the Application 'com.apple.mobilesafari'
+    t =    88.92s         Find the Application 'com.apple.mobilesafari'
+NOTE [  90 s] OK MOT ajouter : l'iPhone affiche « Add », le guide aussi
+    t =    97.80s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =    98.83s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =    98.83s         Checking existence of `"Food Dashy" Icon`
+    t =   102.06s Find the "Food Dashy" Icon
+NOTE [ 102 s] OK S5 : icône « Food Dashy »
+    t =   102.18s Tap "Food Dashy" Icon
+    t =   102.18s     Find the "Food Dashy" Icon
+    t =   102.28s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =   102.35s     Synthesize event
