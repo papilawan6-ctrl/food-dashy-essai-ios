@@ -1,22 +1,3 @@
-    t =    60.03s     Find the Application 'com.apple.mobilesafari'
-    t =    60.07s     Check for interrupting elements affecting "Safari" Application
-    t =    60.11s     Synthesize event
-    t =    60.11s         Find the Application 'com.apple.mobilesafari'
-    t =    60.16s         Find the Application 'com.apple.mobilesafari'
-    t =    60.20s         Find the Application 'com.apple.mobilesafari'
-NOTE [  61 s] OK MOT partager : l'iPhone affiche « Compartir », le guide aussi
-    t =    60.54s Find the Application 'com.apple.mobilesafari'
-    t =    63.15s Find the Application 'com.apple.mobilesafari'
-    t =    63.29s Requesting snapshot of accessibility hierarchy for app with pid 88484
-    t =    64.38s Requesting snapshot of accessibility hierarchy for app with pid 88484
-    t =    64.81s Find the Application 'com.apple.springboard'
-    t =    66.03s Find the Application 'com.apple.mobilesafari'
-    t =    72.36s Requesting snapshot of accessibility hierarchy for app with pid 88484
-    t =    73.16s Requesting snapshot of accessibility hierarchy for app with pid 88484
-    t =    73.30s Find the Application 'com.apple.mobilesafari'
-    t =    74.25s Find the Application 'com.apple.mobilesafari'
-    t =    74.40s Requesting snapshot of accessibility hierarchy for app with pid 88484
-    t =    75.24s Requesting snapshot of accessibility hierarchy for app with pid 88484
     t =    76.23s Find the Application 'com.apple.mobilesafari'
     t =    76.36s Requesting snapshot of accessibility hierarchy for app with pid 88484
     t =    77.07s Requesting snapshot of accessibility hierarchy for app with pid 88484
@@ -58,3 +39,22 @@ NOTE [ 118 s] OK MOT app-web : l'iPhone affiche « Abrir como app web », le gui
     t =   118.90s Find the Application 'com.apple.mobilesafari'
     t =   119.11s Requesting snapshot of accessibility hierarchy for app with pid 88484
     t =   120.44s Requesting snapshot of accessibility hierarchy for app with pid 88484
+    t =   121.49s Find the Application 'com.apple.mobilesafari'
+NOTE [ 122 s] ajouter : « Añadir » dans Safari id= type=9 x=278.5 y=60.0 l=76.5 h=36.0 milieu=316.8 ; visible sans glisser
+    t =   121.67s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (316.8, 78.0)
+    t =   121.67s     Find the Application 'com.apple.mobilesafari'
+    t =   121.82s     Check for interrupting elements affecting "Safari" Application
+    t =   122.01s     Synthesize event
+    t =   122.03s         Find the Application 'com.apple.mobilesafari'
+    t =   122.20s         Find the Application 'com.apple.mobilesafari'
+    t =   122.37s         Find the Application 'com.apple.mobilesafari'
+NOTE [ 123 s] OK MOT ajouter : l'iPhone affiche « Añadir », le guide aussi
+    t =   130.99s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =   132.04s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =   132.04s         Checking existence of `"Food Dashy" Icon`
+    t =   135.25s Find the "Food Dashy" Icon
+NOTE [ 135 s] OK S5 : icône « Food Dashy »
+    t =   135.31s Tap "Food Dashy" Icon
+    t =   135.31s     Find the "Food Dashy" Icon
+    t =   135.37s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =   135.43s     Synthesize event
