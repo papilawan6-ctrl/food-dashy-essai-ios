@@ -1,23 +1,3 @@
-    t =    63.81s         Find the Application 'com.apple.mobilesafari'
-    t =    63.84s         Find the Application 'com.apple.mobilesafari'
-    t =    66.78s Requesting snapshot of accessibility hierarchy for app with pid 32543
-    t =    67.40s Requesting snapshot of accessibility hierarchy for app with pid 32543
-    t =    67.50s Find the Application 'com.apple.mobilesafari'
-    t =    68.39s Find the Application 'com.apple.mobilesafari'
-    t =    68.49s Requesting snapshot of accessibility hierarchy for app with pid 32543
-    t =    69.42s Requesting snapshot of accessibility hierarchy for app with pid 32543
-NOTE [  70 s] partager : « مشاركة » dans Safari id=ShareButton type=9 x=34.0 y=242.0 l=250.0 h=42.0 milieu=159.0 ; visible sans glisser
-    t =    69.54s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (159.0, 263.0)
-    t =    69.54s     Find the Application 'com.apple.mobilesafari'
-    t =    69.59s     Check for interrupting elements affecting "سفاري" Application
-    t =    69.66s     Synthesize event
-    t =    69.67s         Find the Application 'com.apple.mobilesafari'
-    t =    69.72s         Find the Application 'com.apple.mobilesafari'
-    t =    69.76s         Find the Application 'com.apple.mobilesafari'
-NOTE [  70 s] OK MOT partager : l'iPhone affiche « مشاركة », le guide aussi
-    t =    70.13s Find the Application 'com.apple.mobilesafari'
-    t =    73.02s Find the Application 'com.apple.mobilesafari'
-    t =    73.21s Requesting snapshot of accessibility hierarchy for app with pid 32543
     t =    74.67s Requesting snapshot of accessibility hierarchy for app with pid 32543
     t =    75.13s Find the Application 'com.apple.springboard'
     t =    76.30s Find the Application 'com.apple.mobilesafari'
@@ -58,3 +38,23 @@ NOTE [ 101 s] sur-ecran : « إضافة إلى الصفحة الرئيسية » 
     t =   100.75s         Find the Application 'com.apple.mobilesafari'
     t =   100.86s         Find the Application 'com.apple.mobilesafari'
 NOTE [ 102 s] OK MOT sur-ecran : l'iPhone affiche « إضافة إلى الصفحة الرئيسية », le guide aussi
+    t =   126.74s Requesting snapshot of accessibility hierarchy for app with pid 32543
+    t =   128.89s Requesting snapshot of accessibility hierarchy for app with pid 32543
+    t =   129.23s Requesting snapshot of accessibility hierarchy for app with pid 32543
+    t =   130.93s Requesting snapshot of accessibility hierarchy for app with pid 32543
+NOTE [ 132 s] titre de la fenêtre : « إضافة إلى الصفحة الرئيسية » x=16.0 y=610.0 l=343.0 h=54.5 milieu=187.5
+NOTE [ 132 s] OK MOT app-web : l'iPhone affiche « فتح كتطبيق ويب », le guide aussi
+    t =   131.23s Find the Application 'com.apple.mobilesafari'
+    t =   132.42s Find the Application 'com.apple.mobilesafari'
+    t =   132.64s Requesting snapshot of accessibility hierarchy for app with pid 32543
+    t =   133.81s Requesting snapshot of accessibility hierarchy for app with pid 32543
+    t =   134.93s Find the Application 'com.apple.mobilesafari'
+NOTE [ 136 s] ajouter : « إضافة » dans Safari id= type=9 x=20.0 y=60.0 l=66.0 h=36.0 milieu=53.0 ; visible sans glisser
+    t =   135.18s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (53.0, 78.0)
+    t =   135.18s     Find the Application 'com.apple.mobilesafari'
+    t =   135.37s     Check for interrupting elements affecting "سفاري" Application
+    t =   135.63s     Synthesize event
+    t =   135.66s         Find the Application 'com.apple.mobilesafari'
+    t =   135.80s         Find the Application 'com.apple.mobilesafari'
+    t =   135.93s         Find the Application 'com.apple.mobilesafari'
+NOTE [ 137 s] OK MOT ajouter : l'iPhone affiche « إضافة », le guide aussi
