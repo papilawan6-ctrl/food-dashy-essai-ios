@@ -63,6 +63,8 @@ for E in ${ESSAIS//,/ }; do
     pages) TEST=testPages;;
     sombre) TEST=testSombre CALMES=1;; # le guide animé étouffe ces Mac sans carte graphique : il est perdu dès l'ouverture (passages 10, 13, 20, 21, 23)
     champs) TEST=testChamps;;
+    labo) TEST=testLabo CALMES=1; python3 -m http.server 8123 --bind 127.0.0.1 --directory labo > /dev/null 2>&1 &
+          ;;
     *) dit "essai inconnu : $ESSAI"; continue;;
   esac
   S=$D/$ESSAI-$APP; B=bruts/$NOM/$ESSAI-$APP; J=$B/journal.txt; mkdir -p "$S" "$B/direct"

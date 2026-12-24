@@ -391,6 +391,17 @@ final class EssaiUITests: XCTestCase {
         if touche("je-le-fais", [m.pret], .page) { attends(5); garde("carte", arbre: [safari]) }
     }
 
+    // ── Labo : une petite page servie par le Mac lui-même (labo/), pour essayer une écriture dans chaque Safari avant de la coder. ──
+    func testLabo() {
+        ecran = bureau.frame
+        note("LABO : iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height))")
+        defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
+        if safari.state != .runningForeground { safari.activate(); attends(3) }
+        XCUIDevice.shared.system.open(URL(string: "http://localhost:8123/labo.html")!); attends(10)
+        note("page lue : \(cherche(["LABO PRET"], .page, attente: 60) != nil ? "oui" : "non")")
+        fermeLaBulle(); garde("labo-haut", arbre: [safari]); safari.swipeUp(velocity: .fast); attends(2); garde("labo-bas")
+    }
+
     // ── S8 et S9 : les champs de moins de 16 points, et le téléphone couché ──
     // S8 : Safari agrandit-il la page quand on touche une liste ou un champ écrit en petit ? Mesuré sur la barre de l'app, qui est fixe : sa largeur
     // change avec l'agrandissement. S9 : téléphone couché, que cache l'encoche ? Rien n'est tapé, rien n'est envoyé.
