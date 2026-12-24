@@ -7,3 +7,26 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:FDFCB2C3-9EE3-4767-8301-DEA0A1617279, OS:26.5, name:essai-ios26-iphone-17-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:FDFCB2C3-9EE3-4767-8301-DEA0A1617279, OS:26.5, name:essai-ios26-iphone-17-en-US-clair }
+2026-12-24 03:47:41.509914+0000 EssaiUITests-Runner[38945:105868] [Default] Running tests...
+objc[38945]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1062fc310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 03:47:48.044.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 03:47:48.046.
+Test Suite 'EssaiUITests' started at 2026-12-24 03:47:48.047.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-24 03:47:48.052
+    t =     0.99s Set Up
+    t =     0.99s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 26.5 ; écran 402 x 874 ; app en ; début 2026-12-24T03:47:47Z
+    t =     1.26s Open com.apple.mobilesafari
+    t =     1.26s     Launch com.apple.mobilesafari
+    t =     2.46s         Setting up automation session
+    t =     7.56s Find the Application 'com.apple.mobilesafari'
+    t =     8.78s Opening default application for URL https://www.fooddashy.com/en
+    t =    11.27s Find the Application 'com.apple.mobilesafari'
+    t =    13.46s Find the Application 'com.apple.mobilesafari'
+    t =    15.66s Find the Application 'com.apple.mobilesafari'
+    t =    18.91s Find the Application 'com.apple.mobilesafari'
+NOTE [  20 s] bulle de Safari fermée : « Close » x=351.7 y=607.0 l=26.0 h=26.0 milieu=364.7
+    t =    20.59s Requesting snapshot of accessibility hierarchy for app with pid 39844
