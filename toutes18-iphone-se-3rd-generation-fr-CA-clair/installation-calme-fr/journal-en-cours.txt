@@ -1,3 +1,25 @@
 Command line invocation:
     /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=0653C259-0E66-4EA6-9D42-B255E972EA9E" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
 
+Writing result bundle at path:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes18-iphone-se-3rd-generation-fr-CA-clair/installation-calme-fr/resultat.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:0653C259-0E66-4EA6-9D42-B255E972EA9E, OS:18.6, name:essai-toutes18-iphone-se-3rd-generation-fr-CA-clair }
+{ platform:iOS Simulator, arch:x86_64, id:0653C259-0E66-4EA6-9D42-B255E972EA9E, OS:18.6, name:essai-toutes18-iphone-se-3rd-generation-fr-CA-clair }
+2026-12-24 18:11:48.004475+0000 EssaiUITests-Runner[95776:480463] [Default] Running tests...
+2026-12-24 18:11:48.040435+0000 EssaiUITests-Runner[95776:481108] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-24 18:11:48.083733+0000 EssaiUITests-Runner[95776:481108] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 18:11:53.776.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 18:11:53.777.
+Test Suite 'EssaiUITests' started at 2026-12-24 18:11:53.778.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-24 18:11:53.779
+    t =     0.57s Set Up
+    t =     0.58s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 18.6 ; écran 375 x 667 ; app fr ; début 2026-12-24T18:11:53Z
+    t =     0.82s Open com.apple.mobilesafari
+    t =     0.82s     Launch com.apple.mobilesafari
+    t =     3.91s         Setting up automation session
