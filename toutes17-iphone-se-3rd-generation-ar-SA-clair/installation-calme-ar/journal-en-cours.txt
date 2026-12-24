@@ -1,9 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=EF2E59C6-D8E8-46F5-A69F-4ED4A93EA34D" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes17-iphone-se-3rd-generation-ar-SA-clair/installation-calme-ar/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:EF2E59C6-D8E8-46F5-A69F-4ED4A93EA34D, OS:17.5, name:essai-toutes17-iphone-se-3rd-generation-ar-SA-clair }
-{ platform:iOS Simulator, arch:x86_64, id:EF2E59C6-D8E8-46F5-A69F-4ED4A93EA34D, OS:17.5, name:essai-toutes17-iphone-se-3rd-generation-ar-SA-clair }
+2026-12-24 20:33:05.184830+0000 EssaiUITests-Runner[16985:294981] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at ١٤٤٨-٠٧-١٥ ٢٠:٣٣:٠٩.٧٤٣.
+Test Suite 'EssaiUITests.xctest' started at ١٤٤٨-٠٧-١٥ ٢٠:٣٣:٠٩.٧٤٥.
+Test Suite 'EssaiUITests' started at ١٤٤٨-٠٧-١٥ ٢٠:٣٣:٠٩.٧٤٦.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at ١٤٤٨-٠٧-١٥ ٢٠:٣٣:٠٩.٧٤٧
+    t =     0.94s Set Up
+    t =     0.94s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 17.5 ; écran 375 x 667 ; app ar ; début 2026-12-24T20:33:09Z
+    t =     1.20s Open com.apple.mobilesafari
+    t =     1.20s     Launch com.apple.mobilesafari
+    t =     5.44s         Setting up automation session
+    t =     9.65s Find the Application 'com.apple.mobilesafari'
+    t =     9.99s Opening default application for URL https://www.fooddashy.com/ar
+    t =    12.34s Find the Application 'com.apple.mobilesafari'
+    t =    15.61s Find the Application 'com.apple.mobilesafari'
+    t =    15.95s Requesting snapshot of accessibility hierarchy for app with pid 17054
+    t =    16.93s Requesting snapshot of accessibility hierarchy for app with pid 17054
+    t =    17.07s Find the Application 'com.apple.mobilesafari'
+NOTE [  17 s] barre de Safari : « علامات التبويب » id=TabOverviewButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
+NOTE [  17 s] barre de Safari : « إظهار الوقفات » id=SidebarButton x=78.5 y=623.0 l=61.0 h=44.0 milieu=109.0
+NOTE [  17 s] barre de Safari : « مشاركة » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
+NOTE [  17 s] barre de Safari : « تحويل » id=ForwardButton x=236.5 y=623.0 l=60.0 h=44.0 milieu=266.5
+NOTE [  17 s] barre de Safari : « رجوع » id=BackButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
+NOTE [  17 s] barre de Safari : « تحديث » id=ReloadButton x=35.0 y=587.5 l=18.0 h=20.0 milieu=44.0
+NOTE [  17 s] barre de Safari : « العنوان » id=TabBarItemTitle x=120.5 y=586.0 l=134.5 h=22.5 milieu=187.8
+NOTE [  17 s] barre de Safari : « إعدادات الصفحة » id=PageFormatMenuButton x=302.5 y=574.5 l=50.5 h=45.5 milieu=327.8
+NOTE [  17 s] barre de l'app : « تأكيد » id= x=16.0 y=616.0 l=343.0 h=48.0 milieu=187.5
+NOTE [  17 s] barre de l'app : « أدخل مدينتك أو بلدك » id= x=16.0 y=554.0 l=343.0 h=50.0 milieu=187.5
+NOTE [  17 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  17 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  17 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    17.24s Find the Application 'com.apple.mobilesafari'
+    t =    18.20s Find the Application 'com.apple.mobilesafari'
+NOTE [  19 s] installer : « تثبيت » dans Safari id= type=9 x=33.0 y=158.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
+    t =    18.58s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 176.0)
+    t =    18.58s     Find the Application 'com.apple.mobilesafari'
+    t =    18.71s     Check for interrupting elements affecting "سفاري" Application
+    t =    18.77s     Synthesize event
+    t =    18.78s         Find the Application 'com.apple.mobilesafari'
+    t =    18.91s         Find the Application 'com.apple.mobilesafari'
+    t =    19.02s         Find the Application 'com.apple.mobilesafari'
+    t =    19.68s Find the Application 'com.apple.mobilesafari'
+    t =    20.41s Requesting snapshot of accessibility hierarchy for app with pid 17054
+    t =    21.50s Requesting snapshot of accessibility hierarchy for app with pid 17054
+    t =    21.64s Find the Application 'com.apple.mobilesafari'
+NOTE [  22 s] ÉTAPE 1 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | شعار | تمّ | الخطوة 4 من 4 | الخطوة 3 من 4 | الخطوة 2 من 4 | الخطوة 1 من 4 | المربّع الذي يعلوه سهم، في أسفل سفاري. | . | اضغط على «مشاركة» | اختيار اللغة | التبديل إلى الوضع الدا
+    t =    21.90s Find the Application 'com.apple.mobilesafari'
+    t =    22.10s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 525.0)
+    t =    22.10s     Find the Application 'com.apple.mobilesafari'
+    t =    22.15s     Check for interrupting elements affecting "سفاري" Application
+    t =    22.22s     Synthesize event
+    t =    22.23s         Find the Application 'com.apple.mobilesafari'
+    t =    22.28s         Find the Application 'com.apple.mobilesafari'
+    t =    22.36s         Find the Application 'com.apple.mobilesafari'
+    t =    24.49s Find the Application 'com.apple.mobilesafari'
+NOTE [  25 s] ÉTAPE 2 DU GUIDE : شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | شعار | تمّ | الخطوة 4 من 4 | الخطوة 3 من 4 | الخطوة 2 من 4 | الخطوة 1 من 4 | المربّع الذي يعلوه سهم، في أسفل سفاري. | . | اضغط على «مشاركة» | اختيار اللغة | التبديل إلى الوضع الدا
+    t =    24.68s Find the Application 'com.apple.mobilesafari'
