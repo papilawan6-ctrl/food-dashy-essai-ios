@@ -1,22 +1,32 @@
 name: essai
 on:
   workflow_dispatch:
+    inputs:
+      ios: { description: "tous, ios26 ou ios27", default: "tous" }
+      tentative: { description: "numéro de la tentative", default: "1" }
   push:
     branches: [main]
 permissions:
   contents: write
-concurrency:
-  group: essai
-  cancel-in-progress: false
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrice: ${{ steps.m.outputs.matrice }}
+    steps:
+      - id: m
+        env:
+          VOULU: ${{ inputs.ios || 'tous' }}
+        run: |
+          tout='[{"nom":"ios27","image":"xcode-27","ios":27},{"nom":"ios26","image":"macos-26","ios":26}]'
+          echo "matrice=$(jq -c --arg v "$VOULU" '[.[] | select(.nom as $n | $v == "tous" or ($v | split(",") | index($n) != null))]' <<< "$tout")" >> "$GITHUB_OUTPUT"
   essai:
+    needs: plan
     name: ${{ matrix.nom }}
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { nom: ios27, image: xcode-27, ios: 27 }
-          - { nom: ios26, image: macos-26, ios: 26 }
+        include: ${{ fromJSON(needs.plan.outputs.matrice) }}
     runs-on: ${{ matrix.image }}
     timeout-minutes: 170
     steps:
@@ -47,9 +57,25 @@ jobs:
         run: |
           grep -v '^#' configurations.txt | while read -r modele tel theme essais; do
             [ -n "$modele" ] || continue
-            nom="ios${{ matrix.ios }}-$(echo "$modele" | tr 'A-Z_' 'a-z-')-$tel-$theme"
+            nom="${{ matrix.nom }}-$(echo "$modele" | tr 'A-Z_' 'a-z-')-$tel-$theme"
             bash essai.sh ${{ matrix.ios }} "${modele//_/ }" "$tel" "$theme" "$nom" "$essais" < /dev/null
           done
       - name: Publier les images
         if: always()
         run: bash publier.sh ${{ matrix.nom }}
+  # GitHub manque parfois de Mac : après 15 minutes de file, il annule l'essai sans l'avoir commencé. Il est alors redemandé, 20 fois au plus.
+  relance:
+    needs: essai
+    if: always() && needs.essai.result != 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TENTATIVE: ${{ inputs.tentative || '1' }}
+    steps:
+      - run: |
+          jamais=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID/jobs" --jq '[.jobs[] | select((.name | startswith("ios")) and .conclusion == "cancelled" and (.steps | length) == 0) | .name] | join(",")')
+          echo "sans Mac : ${jamais:-aucun} (tentative $TENTATIVE)"
+          if [ -n "$jamais" ] && [ "$TENTATIVE" -lt 20 ]; then gh workflow run essai.yml -f ios="$jamais" -f tentative=$((TENTATIVE + 1)); fi
