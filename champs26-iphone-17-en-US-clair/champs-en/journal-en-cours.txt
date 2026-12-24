@@ -1,34 +1,3 @@
-Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=B50E6DF2-7A8A-471C-B7DC-132B110D868B" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/champs26-iphone-17-en-US-clair/champs-en/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:B50E6DF2-7A8A-471C-B7DC-132B110D868B, OS:26.5, name:essai-champs26-iphone-17-en-US-clair }
-{ platform:iOS Simulator, arch:x86_64, id:B50E6DF2-7A8A-471C-B7DC-132B110D868B, OS:26.5, name:essai-champs26-iphone-17-en-US-clair }
-2026-12-24 04:02:35.808582+0000 EssaiUITests-Runner[41043:111080] [Default] Running tests...
-objc[41043]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107a88310) 
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-24 04:02:41.044.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-24 04:02:41.044.
-Test Suite 'EssaiUITests' started at 2026-12-24 04:02:41.045.
-Test Case '-[EssaiUITests.EssaiUITests testChamps]' started.
-    t =     0.00s Start Test at 2026-12-24 04:02:41.046
-    t =     0.85s Set Up
-    t =     0.86s Find the Application 'com.apple.springboard'
-NOTE [   3 s] attente des animations retirée : oui
-NOTE [   3 s] CHAMPS : iOS 26.5 ; écran 402 x 874 ; app en ; début 2026-12-24T04:02:40Z
-    t =     2.61s Open com.apple.mobilesafari
-    t =     2.61s     Launch com.apple.mobilesafari
-    t =     4.48s         Setting up automation session
-    t =     8.64s Find the Application 'com.apple.mobilesafari'
-    t =     8.78s Opening default application for URL https://www.fooddashy.com/en
-    t =    11.14s Find the Application 'com.apple.mobilesafari'
-    t =    13.29s Find the Application 'com.apple.mobilesafari'
-    t =    15.59s Find the Application 'com.apple.mobilesafari'
-NOTE [  17 s] bulle de Safari fermée : « Close » x=351.7 y=607.0 l=26.0 h=26.0 milieu=364.7
-    t =    16.86s Requesting snapshot of accessibility hierarchy for app with pid 41660
     t =    17.40s Requesting snapshot of accessibility hierarchy for app with pid 41660
     t =    17.49s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (364.7, 620.0)
     t =    17.49s     Find the Application 'com.apple.mobilesafari'
@@ -47,3 +16,45 @@ NOTE [  20 s] orientation : « Goal » type=1 x=135.0 y=518.0 l=132.0 h=36.0 mil
     t =    19.98s         Find the Application 'com.apple.mobilesafari'
     t =    20.01s         Find the Application 'com.apple.mobilesafari'
     t =    20.04s         Find the Application 'com.apple.mobilesafari'
+    t =    23.51s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    24.33s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    24.43s Find the Application 'com.apple.mobilesafari'
+NOTE [  25 s] S8 orientation : une liste ouverte cache la page au robot, juger sur l'image
+    t =    24.48s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (201.0, 174.8)
+    t =    24.48s     Find the Application 'com.apple.mobilesafari'
+    t =    24.51s     Check for interrupting elements affecting "Safari" Application
+    t =    24.58s     Synthesize event
+    t =    24.58s         Find the Application 'com.apple.mobilesafari'
+    t =    24.63s         Find the Application 'com.apple.mobilesafari'
+    t =    24.67s         Find the Application 'com.apple.mobilesafari'
+    t =    27.17s Find the Application 'com.apple.mobilesafari'
+    t =    27.27s Opening default application for URL https://www.fooddashy.com/en
+    t =    29.40s Find the Application 'com.apple.mobilesafari'
+    t =    31.53s Find the Application 'com.apple.mobilesafari'
+    t =    33.64s Find the Application 'com.apple.mobilesafari'
+    t =    35.73s Find the Application 'com.apple.mobilesafari'
+    t =    37.84s Find the Application 'com.apple.mobilesafari'
+    t =    37.93s Find the Application 'com.apple.mobilesafari'
+    t =    38.03s Find the Application 'com.apple.mobilesafari'
+NOTE [  38 s] langue : « Choose language » type=1 x=189.0 y=79.0 l=57.0 h=30.0 milieu=217.5
+    t =    38.24s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (217.5, 94.0)
+    t =    38.24s     Find the Application 'com.apple.mobilesafari'
+    t =    38.27s     Check for interrupting elements affecting "Safari" Application
+    t =    38.30s     Synthesize event
+    t =    38.31s         Find the Application 'com.apple.mobilesafari'
+    t =    38.33s         Find the Application 'com.apple.mobilesafari'
+    t =    38.36s         Find the Application 'com.apple.mobilesafari'
+    t =    41.82s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    42.49s Requesting snapshot of accessibility hierarchy for app with pid 41660
+    t =    42.58s Find the Application 'com.apple.mobilesafari'
+NOTE [  43 s] S8 langue : une liste ouverte cache la page au robot, juger sur l'image
+    t =    42.62s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (201.0, 174.8)
+    t =    42.62s     Find the Application 'com.apple.mobilesafari'
+    t =    42.65s     Check for interrupting elements affecting "Safari" Application
+    t =    42.70s     Synthesize event
+    t =    42.70s         Find the Application 'com.apple.mobilesafari'
+    t =    42.73s         Find the Application 'com.apple.mobilesafari'
+    t =    42.76s         Find the Application 'com.apple.mobilesafari'
+    t =    45.25s Find the Application 'com.apple.mobilesafari'
+    t =    45.34s Opening default application for URL https://www.fooddashy.com/en
+    t =    47.40s Find the Application 'com.apple.mobilesafari'
