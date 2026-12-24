@@ -45,7 +45,7 @@ final class EssaiUITests: XCTestCase {
     let voirPlus = ["View More", "En voir plus", "Ver más", "عرض المزيد"]
     let surEcran = ["Add to Home Screen", "Sur l’écran d’accueil", "Añadir a pantalla de inicio", "Agregar a Inicio", "إضافة إلى الشاشة الرئيسية"]
     let ajouter = ["Add", "Ajouter", "Añadir", "Agregar", "إضافة"]
-    let accueilSafari = ["Continue", "Continuer", "Continuar", "متابعة", "Not Now", "Plus tard", "Pas maintenant", "Ahora no", "ليس الآن"]
+    let accueilSafari = ["Continue", "Continuer", "Continuar", "متابعة"]
 
     // ── Lire l'écran ──
     // Tout l'arbre en une seule lecture. page : l'élément est dans le site ; sinon, il est à Safari ou à l'iPhone. Le guide du site affiche
@@ -173,20 +173,23 @@ final class EssaiUITests: XCTestCase {
     func ouvre(_ chemin: String, jusqua libelles: [String], attente: TimeInterval = 240) -> Bool {
         // Safari lancé par le robot : ouvert par le système seulement, l'outil d'Apple le croit arrêté et refuse de le lire (passage 1).
         if safari.state != .runningForeground { safari.activate(); attends(3) }
-        let avant = empreinte(vue(safari))
-        XCUIDevice.shared.system.open(URL(string: site + chemin)!)
-        let fin = Date().addingTimeInterval(attente)
+        let avant = empreinte(vue(safari)), adresse = URL(string: site + chemin)!, depart = Date()
+        XCUIDevice.shared.system.open(adresse)
+        var demandee = Date(), demandes = 1
         repeat {
             attends(2)
             let liste = vue(safari)
-            // Écrans d'accueil de Safari au premier lancement.
-            if let e = trouve(accueilSafari, .telephone, parmi: liste), e.type == .button {
-                note("écran de Safari fermé : « \(e.label) »"); garde("ecran-de-safari")
-                appuie(CGPoint(x: e.cadre.midX, y: e.cadre.midY), dans: safari)
-                continue
-            }
             if trouve(libelles, .page, parmi: liste) != nil && empreinte(liste) != avant { attends(2); fermeLaBulle(); return true }
-        } while Date() < fin
+            // Rien après 25 secondes : un écran d'accueil de Safari bloque peut-être. Pas avant : la page de démarrage a elle aussi un « Not Now »,
+            // et le toucher ouvrait un menu (passage 10). La page est ensuite redemandée, trois fois au plus.
+            guard Date().timeIntervalSince(demandee) > 25 else { continue }
+            garde("page-absente", arbre: demandes == 1 ? [safari] : [])
+            if let e = trouve(accueilSafari, .telephone, parmi: liste), e.type == .button {
+                note("écran de Safari fermé : « \(e.label) »"); appuie(CGPoint(x: e.cadre.midX, y: e.cadre.midY), dans: safari); attends(2)
+            }
+            if demandes < 3 { XCUIDevice.shared.system.open(adresse); demandes += 1; note("page redemandée (\(demandes))") }
+            demandee = Date()
+        } while Date().timeIntervalSince(depart) < attente
         return false
     }
 
