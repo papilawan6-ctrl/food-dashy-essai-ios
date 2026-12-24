@@ -1,12 +1,3 @@
-    t =    36.13s Find the Application 'com.apple.mobilesafari'
-    t =    38.83s Requesting snapshot of accessibility hierarchy for app with pid 43363
-    t =    39.38s Requesting snapshot of accessibility hierarchy for app with pid 43363
-    t =    39.45s Find the Application 'com.apple.mobilesafari'
-NOTE [  40 s] bouton du bas : « Atrás » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
-NOTE [  40 s] bouton du bas : « Menú de página » id=PageFormatMenuButton x=22.0 y=575.0 l=50.5 h=45.0 milieu=47.2
-NOTE [  40 s] bouton du bas : « Adelante » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
-NOTE [  40 s] bouton du bas : « Compartir » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
-NOTE [  40 s] bouton du bas : « Mostrar marcadores » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
 NOTE [  40 s] bouton du bas : « actualizar » id=ReloadButton x=322.0 y=587.5 l=18.0 h=20.0 milieu=331.0
 NOTE [  40 s] bouton du bas : « Pestañas » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
 NOTE [  40 s] OK S3 : flèche à x=187.5, bouton « Compartir » à x=187.5, écart 0.0 points (6 au plus)
@@ -58,3 +49,12 @@ NOTE [  80 s] ajouter : « Agregar » dans Safari id= type=9 x=295.0 y=46.0 l=72
     t =    80.04s         Find the Application 'com.apple.mobilesafari'
     t =    80.14s         Find the Application 'com.apple.mobilesafari'
     t =    80.24s         Find the Application 'com.apple.mobilesafari'
+    t =    89.15s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =    90.20s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =    90.21s         Checking existence of `"Food Dashy" Icon`
+    t =    93.47s Find the "Food Dashy" Icon
+NOTE [  94 s] OK S5 : icône « Food Dashy »
+    t =    93.57s Tap "Food Dashy" Icon
+    t =    93.57s     Find the "Food Dashy" Icon
+    t =    93.67s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =    93.76s     Synthesize event
