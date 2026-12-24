@@ -23,3 +23,35 @@ NOTE [   1 s] LABO : iOS 18.6 ; écran 375 x 667
     t =     0.89s     Launch com.apple.mobilesafari
     t =     1.46s         Setting up automation session
     t =     2.21s         Wait for com.apple.mobilesafari to idle
+    t =     8.90s Opening default application for URL http://localhost:8123/labo.html
+    t =     9.20s     Wait for com.apple.mobilesafari to idle
+    t =    20.17s Find the Application 'com.apple.mobilesafari'
+NOTE [  21 s] page lue : oui
+    t =    20.59s Find the Application 'com.apple.mobilesafari'
+    t =    21.09s Requesting snapshot of accessibility hierarchy for app with pid 34786
+    t =    21.67s Requesting snapshot of accessibility hierarchy for app with pid 34786
+    t =    21.80s Swipe up Application 'com.apple.mobilesafari'
+    t =    21.80s     Wait for com.apple.mobilesafari to idle
+    t =    21.80s     Find the Application 'com.apple.mobilesafari'
+    t =    21.83s     Check for interrupting elements affecting "Safari" Application
+    t =    21.86s     Synthesize event
+    t =    22.38s     Wait for com.apple.mobilesafari to idle
+NOTE [  25 s] fin 2026-12-24T19:49:33Z
+    t =    25.22s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testLabo]' passed (25.479 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 19:49:34.005.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.479 (25.479) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 19:49:34.006.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.479 (25.480) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 19:49:34.006.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.479 (25.481) seconds
+2026-12-24 19:49:35.197 xcodebuild[33525:90842] [MT] IDETestOperationsObserverDebug: 51.834 elapsed -- Testing started completed.
+2026-12-24 19:49:35.197 xcodebuild[33525:90842] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 19:49:35.197 xcodebuild[33525:90842] [MT] IDETestOperationsObserverDebug: 51.834 sec, +51.834 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/labo18-iphone-se-3rd-generation-en-US-clair/labo-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
