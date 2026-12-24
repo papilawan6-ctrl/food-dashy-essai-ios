@@ -1,0 +1,16 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=827A7BFE-6713-443A-9172-938D28C2A4A0" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
+
+Writing result bundle at path:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes17-iphone-16-en-GB-clair/pages-en/resultat.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:827A7BFE-6713-443A-9172-938D28C2A4A0, OS:17.5, name:essai-toutes17-iphone-16-en-GB-clair }
+{ platform:iOS Simulator, arch:x86_64, id:827A7BFE-6713-443A-9172-938D28C2A4A0, OS:17.5, name:essai-toutes17-iphone-16-en-GB-clair }
+2026-12-24 22:58:50.570110+0000 EssaiUITests-Runner[47803:596403] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 22:58:53.691.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 22:58:53.692.
+Test Suite 'EssaiUITests' started at 2026-12-24 22:58:53.692.
+Test Case '-[EssaiUITests.EssaiUITests testPages]' started.
+    t =     0.00s Start Test at 2026-12-24 22:58:53.694
