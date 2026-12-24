@@ -1,10 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=A06D9B90-459A-4605-B715-8998AA5039C3" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes16-iphone-se-3rd-generation-fr-FR-clair/installation-calme-fr/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:A06D9B90-459A-4605-B715-8998AA5039C3, OS:16.4, name:essai-toutes16-iphone-se-3rd-generation-fr-FR-clair }
-{ platform:iOS Simulator, arch:x86_64, id:A06D9B90-459A-4605-B715-8998AA5039C3, OS:16.4, name:essai-toutes16-iphone-se-3rd-generation-fr-FR-clair }
-2026-12-24 17:22:25.594970+0000 EssaiUITests-Runner[43451:117234] [Default] Running tests...
+NOTE [   1 s] iOS 16.4 ; écran 375 x 667 ; app fr ; début 2026-12-24T17:22:33Z
+    t =     0.52s Open com.apple.mobilesafari
+    t =     0.55s     Launch com.apple.mobilesafari
+    t =     0.86s         Setting up automation session
+    t =     6.75s Find the Application 'com.apple.mobilesafari'
+    t =     6.96s Ignoring failure to get hierarchy for remote element in process 44087 (Error getting main window kAXErrorServerNotFound)
+    t =     7.09s Opening default application for URL https://www.fooddashy.com/fr
+    t =     9.56s Find the Application 'com.apple.mobilesafari'
+    t =    12.73s Find the Application 'com.apple.mobilesafari'
+    t =    15.03s Find the Application 'com.apple.mobilesafari'
+    t =    15.24s Requesting snapshot of accessibility hierarchy for app with pid 43839
+    t =    15.73s Requesting snapshot of accessibility hierarchy for app with pid 43839
+    t =    15.84s Find the Application 'com.apple.mobilesafari'
+NOTE [  16 s] barre de Safari : « Onglets » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
+NOTE [  16 s] barre de Safari : « Afficher les signets » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
+NOTE [  16 s] barre de Safari : « Envoyer » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
+NOTE [  16 s] barre de Safari : « Suivant » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
+NOTE [  16 s] barre de Safari : « Précédent » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
+NOTE [  16 s] barre de Safari : « actualiser » id=ReloadButton x=322.0 y=588.0 l=18.0 h=20.0 milieu=331.0
+NOTE [  16 s] barre de Safari : « Adresse » id=TabBarItemTitle x=120.5 y=588.0 l=134.5 h=20.5 milieu=187.8
+NOTE [  16 s] barre de Safari : « Réglages de la page » id=PageFormatMenuButton x=22.0 y=576.0 l=50.5 h=44.0 milieu=47.2
+NOTE [  16 s] barre de l'app : « Surprends-moi » id= x=213.0 y=598.0 l=137.0 h=38.0 milieu=281.5
+NOTE [  16 s] barre de l'app : « Un plat précis » id= x=104.0 y=598.0 l=103.0 h=38.0 milieu=155.5
+NOTE [  16 s] barre de l'app : « Par pays » id= x=25.0 y=598.0 l=72.0 h=38.0 milieu=61.0
+NOTE [  16 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  16 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  16 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    15.96s Find the Application 'com.apple.mobilesafari'
+    t =    16.87s Find the Application 'com.apple.mobilesafari'
+NOTE [  17 s] installer : « Installer » dans Safari id= type=9 x=33.0 y=170.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
+    t =    16.99s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 188.0)
+    t =    16.99s     Find the Application 'com.apple.mobilesafari'
+    t =    17.03s     Check for interrupting elements affecting "Safari" Application
+    t =    17.08s     Synthesize event
+    t =    17.11s         Find the Application 'com.apple.mobilesafari'
+    t =    17.14s         Find the Application 'com.apple.mobilesafari'
+    t =    17.17s         Find the Application 'com.apple.mobilesafari'
+    t =    17.62s Find the Application 'com.apple.mobilesafari'
+    t =    18.65s Requesting snapshot of accessibility hierarchy for app with pid 43839
+    t =    19.28s Requesting snapshot of accessibility hierarchy for app with pid 43839
+    t =    19.49s Find the Application 'com.apple.mobilesafari'
+NOTE [  20 s] ÉTAPE 1 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, boîte de dialogue web | Étape 1 sur 4 | Étape 2 sur 4 | Étape 3 sur 4 | Étape 4 sur 4 | Terminé | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout en
+    t =    19.69s Find the Application 'com.apple.mobilesafari'
+    t =    19.84s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 526.0)
+    t =    19.84s     Find the Application 'com.apple.mobilesafari'
+    t =    19.89s     Check for interrupting elements affecting "Safari" Application
+    t =    19.95s     Synthesize event
+    t =    20.00s         Find the Application 'com.apple.mobilesafari'
+    t =    20.03s         Find the Application 'com.apple.mobilesafari'
+    t =    20.08s         Find the Application 'com.apple.mobilesafari'
+    t =    22.19s Find the Application 'com.apple.mobilesafari'
+NOTE [  22 s] ÉTAPE 2 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, boîte de dialogue web | bannière | Étape 1 sur 4 | Étape 2 sur 4 | Étape 3 sur 4 | Étape 4 sur 4 | Terminé | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèc
+    t =    22.39s Find the Application 'com.apple.mobilesafari'
+    t =    22.56s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 526.0)
+    t =    22.56s     Find the Application 'com.apple.mobilesafari'
+    t =    22.60s     Check for interrupting elements affecting "Safari" Application
+    t =    22.66s     Synthesize event
+    t =    22.71s         Find the Application 'com.apple.mobilesafari'
+    t =    22.76s         Find the Application 'com.apple.mobilesafari'
+    t =    22.83s         Find the Application 'com.apple.mobilesafari'
