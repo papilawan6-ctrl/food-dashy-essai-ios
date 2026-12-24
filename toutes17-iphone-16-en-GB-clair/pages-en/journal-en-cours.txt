@@ -1,5 +1,3 @@
-Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=827A7BFE-6713-443A-9172-938D28C2A4A0" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
 
 Writing result bundle at path:
 	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes17-iphone-16-en-GB-clair/pages-en/resultat.xcresult
@@ -47,3 +45,16 @@ NOTE [  32 s] page redemandée (2)
     t =    44.00s Find the Application 'com.apple.mobilesafari'
     t =    46.08s Find the Application 'com.apple.mobilesafari'
     t =    48.16s Find the Application 'com.apple.mobilesafari'
+    t =    50.25s Find the Application 'com.apple.mobilesafari'
+    t =    52.34s Find the Application 'com.apple.mobilesafari'
+    t =    54.45s Find the Application 'com.apple.mobilesafari'
+    t =    56.54s Find the Application 'com.apple.mobilesafari'
+    t =    58.61s Find the Application 'com.apple.mobilesafari'
+    t =    58.79s Opening default application for URL https://www.fooddashy.com/en
+NOTE [  59 s] page redemandée (3)
+    t =    60.83s Find the Application 'com.apple.mobilesafari'
+    t =    62.92s Find the Application 'com.apple.mobilesafari'
+    t =    65.01s Find the Application 'com.apple.mobilesafari'
+    t =    67.10s Find the Application 'com.apple.mobilesafari'
+    t =    69.17s Find the Application 'com.apple.mobilesafari'
+    t =    71.26s Find the Application 'com.apple.mobilesafari'
