@@ -7,3 +7,50 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:E51A9604-72AB-44E6-9511-5CEC4DD86ECC, OS:26.5, name:essai-ios26-iphone-17-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:E51A9604-72AB-44E6-9511-5CEC4DD86ECC, OS:26.5, name:essai-ios26-iphone-17-en-US-clair }
+2026-12-24 04:56:12.273686+0000 EssaiUITests-Runner[58886:163700] [Default] Running tests...
+2026-12-24 04:56:12.364937+0000 EssaiUITests-Runner[58886:164102] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-24 04:56:12.438069+0000 EssaiUITests-Runner[58886:164102] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+objc[58886]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a64c310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 04:56:19.266.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 04:56:19.266.
+Test Suite 'EssaiUITests' started at 2026-12-24 04:56:19.266.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-24 04:56:19.268
+    t =     1.30s Set Up
+    t =     1.31s Find the Application 'com.apple.springboard'
+NOTE [   2 s] attente des animations retirée : oui
+NOTE [   2 s] iOS 26.5 ; écran 402 x 874 ; app en ; début 2026-12-24T04:56:19Z
+    t =     1.65s Open com.apple.mobilesafari
+    t =     1.65s     Launch com.apple.mobilesafari
+    t =     2.74s         Setting up automation session
+    t =     7.68s Find the Application 'com.apple.mobilesafari'
+    t =     9.56s Opening default application for URL https://www.fooddashy.com/en
+    t =    13.29s Find the Application 'com.apple.mobilesafari'
+    t =    15.64s Find the Application 'com.apple.mobilesafari'
+    t =    17.84s Find the Application 'com.apple.mobilesafari'
+    t =    20.07s Find the Application 'com.apple.mobilesafari'
+    t =    22.69s Find the Application 'com.apple.mobilesafari'
+    t =    24.89s Find the Application 'com.apple.mobilesafari'
+    t =    25.38s Requesting snapshot of accessibility hierarchy for app with pid 59476
+    t =    26.30s Requesting snapshot of accessibility hierarchy for app with pid 59476
+    t =    26.50s Find the Application 'com.apple.mobilesafari'
+NOTE [  27 s] barre de Safari : « More » id=MoreMenuButton x=320.0 y=792.0 l=48.0 h=48.0 milieu=344.0
+NOTE [  27 s] barre de Safari : « refresh » id=ReloadButton x=281.3 y=805.7 l=17.7 h=21.0 milieu=290.2
+NOTE [  27 s] barre de Safari : « Address » id=TabBarItemTitle x=141.3 y=806.0 l=119.7 h=20.3 milieu=201.2
+NOTE [  27 s] barre de Safari : « Page Menu » id=PageFormatMenuButton x=94.0 y=796.0 l=40.0 h=40.0 milieu=114.0
+NOTE [  27 s] barre de Safari : « Back » id=BackButton x=34.0 y=792.0 l=48.0 h=48.0 milieu=58.0
+NOTE [  27 s] barre de l'app : « Profile » id= x=321.0 y=687.0 l=81.0 h=89.0 milieu=361.5
+NOTE [  27 s] barre de l'app : « Vegetarian » id= x=241.0 y=687.0 l=81.0 h=89.0 milieu=281.5
+NOTE [  27 s] barre de l'app : « At home » id= x=160.0 y=687.0 l=82.0 h=89.0 milieu=201.0
+NOTE [  27 s] barre de l'app : « Analyze » id= x=80.0 y=687.0 l=81.0 h=89.0 milieu=120.5
+NOTE [  27 s] barre de l'app : « Meals » id= x=0.0 y=687.0 l=81.0 h=89.0 milieu=40.5
+NOTE [  27 s] barre de l'app : « History » id= x=310.0 y=831.0 l=50.0 h=18.0 milieu=335.0
+NOTE [  27 s] barre de l'app : « Favorites » id= x=200.0 y=831.0 l=63.0 h=18.0 milieu=231.5
+NOTE [  27 s] barre de l'app : « Shopping list » id= x=64.0 y=831.0 l=89.0 h=18.0 milieu=108.5
+NOTE [  27 s] barre de l'app : « Juice & Desserts Fresh juice and tasty desserts » id= x=16.0 y=757.0 l=370.0 h=44.0 milieu=201.0
+NOTE [  27 s] barre de l'app : « Confirm » id= x=16.0 y=688.0 l=370.0 h=48.0 milieu=201.0
+NOTE [  27 s] page : x=0.0 y=0.0 l=402.0 h=874.0 milieu=201.0
+NOTE [  27 s] page : x=0.0 y=0.0 l=402.0 h=874.0 milieu=201.0
+NOTE [  27 s] page : x=0.0 y=0.0 l=402.0 h=874.0 milieu=201.0
+    t =    26.73s Find the Application 'com.apple.mobilesafari'
