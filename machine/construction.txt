@@ -1,0 +1,42 @@
+2026-12-24 19:52:55.009 appintentsmetadataprocessor[4352:16073] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+2026-12-24 19:53:04.449 appintentsmetadataprocessor[4398:16283] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/Frameworks
+
+CodeSign /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest
+
+CodeSign /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app
+/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app: replacing existing signature
+
+RegisterExecutionPolicyException /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest
+
+Touch /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    /usr/bin/touch -c /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest
+
+** TEST BUILD SUCCEEDED **
+
