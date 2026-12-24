@@ -8,3 +8,27 @@ Writing result bundle at path:
 { platform:iOS Simulator, arch:arm64, id:6105E1B7-263A-488C-B502-5C320ED0FDD8, OS:26.5, name:essai-langues26-iphone-se-3rd-generation-ar-SA-clair }
 { platform:iOS Simulator, arch:x86_64, id:6105E1B7-263A-488C-B502-5C320ED0FDD8, OS:26.5, name:essai-langues26-iphone-se-3rd-generation-ar-SA-clair }
 2026-12-24 23:18:51.869312+0000 EssaiUITests-Runner[31655:338057] [Default] Running tests...
+objc[31655]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10b604310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at ١٤٤٨-٠٧-١٥ ٢٣:١٩:٠٠.٢٤٤.
+Test Suite 'EssaiUITests.xctest' started at ١٤٤٨-٠٧-١٥ ٢٣:١٩:٠٠.٢٤٥.
+Test Suite 'EssaiUITests' started at ١٤٤٨-٠٧-١٥ ٢٣:١٩:٠٠.٢٤٥.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at ١٤٤٨-٠٧-١٥ ٢٣:١٩:٠٠.٢٤٧
+    t =     1.59s Set Up
+    t =     1.59s Find the Application 'com.apple.springboard'
+NOTE [   2 s] attente des animations retirée : oui
+NOTE [   2 s] iOS 26.5 ; écran 375 x 667 ; app ar ; début 2026-12-24T23:18:59Z
+    t =     1.98s Open com.apple.mobilesafari
+    t =     1.98s     Launch com.apple.mobilesafari
+    t =     3.50s         Setting up automation session
+    t =     8.42s Find the Application 'com.apple.mobilesafari'
+    t =     9.80s Opening default application for URL https://www.fooddashy.com/ar
+    t =    12.20s Find the Application 'com.apple.mobilesafari'
+    t =    14.49s Find the Application 'com.apple.mobilesafari'
+    t =    16.76s Find the Application 'com.apple.mobilesafari'
+    t =    18.89s Find the Application 'com.apple.mobilesafari'
+    t =    21.91s Find the Application 'com.apple.mobilesafari'
+    t =    25.12s Find the Application 'com.apple.mobilesafari'
+    t =    27.25s Find the Application 'com.apple.mobilesafari'
+    t =    29.35s Find the Application 'com.apple.mobilesafari'
