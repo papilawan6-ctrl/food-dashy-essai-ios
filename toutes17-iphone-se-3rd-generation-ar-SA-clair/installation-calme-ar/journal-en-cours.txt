@@ -1,28 +1,3 @@
-NOTE [  39 s] bouton du bas : « تحويل » id=ForwardButton x=236.5 y=623.0 l=60.0 h=44.0 milieu=266.5
-NOTE [  39 s] bouton du bas : « إعدادات الصفحة » id=PageFormatMenuButton x=302.5 y=574.5 l=50.5 h=45.5 milieu=327.8
-NOTE [  39 s] bouton du bas : « رجوع » id=BackButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
-NOTE [  39 s] OK S3 : flèche à x=187.5, bouton « مشاركة » à x=187.5, écart 0.0 points (6 au plus)
-    t =    39.32s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
-    t =    39.32s     Find the Application 'com.apple.mobilesafari'
-    t =    39.35s     Check for interrupting elements affecting "سفاري" Application
-    t =    39.38s     Synthesize event
-    t =    39.38s         Find the Application 'com.apple.mobilesafari'
-    t =    39.41s         Find the Application 'com.apple.mobilesafari'
-    t =    39.43s         Find the Application 'com.apple.mobilesafari'
-    t =    42.37s Requesting snapshot of accessibility hierarchy for app with pid 22347
-    t =    43.27s Requesting snapshot of accessibility hierarchy for app with pid 22347
-    t =    43.40s Find the Application 'com.apple.mobilesafari'
-    t =    43.53s Find the Application 'com.apple.mobilesafari'
-    t =    44.48s Find the Application 'com.apple.mobilesafari'
-    t =    44.60s Requesting snapshot of accessibility hierarchy for app with pid 22347
-    t =    45.28s Requesting snapshot of accessibility hierarchy for app with pid 22347
-    t =    45.40s Press Application 'com.apple.mobilesafari'[0.50, 0.85] for 0.1 seconds, then drag to Application 'com.apple.mobilesafari'[0.50, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
-    t =    45.40s     Find the Application 'com.apple.mobilesafari'
-    t =    45.48s     Check for interrupting elements affecting "سفاري" Application
-    t =    45.57s     Synthesize event
-    t =    45.58s         Find the Application 'com.apple.mobilesafari'
-    t =    45.63s         Find the Application 'com.apple.mobilesafari'
-    t =    45.69s         Find the Application 'com.apple.mobilesafari'
     t =    45.78s         Find the Application 'com.apple.mobilesafari'
     t =    45.85s         Find the Application 'com.apple.mobilesafari'
     t =    48.06s Find the Application 'com.apple.mobilesafari'
@@ -58,3 +33,28 @@ NOTE [  81 s] OK MOT ajouter : l'iPhone affiche « إضافة », le guide aussi
     t =    89.62s Waiting 60.0s for "Food Dashy" Icon to exist
     t =    90.67s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
     t =    90.67s         Checking existence of `"Food Dashy" Icon`
+    t =    93.81s Find the "Food Dashy" Icon
+NOTE [  94 s] OK S5 : icône « Food Dashy »
+    t =    93.88s Tap "Food Dashy" Icon
+    t =    93.88s     Find the "Food Dashy" Icon
+    t =    93.94s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =    93.97s     Synthesize event
+NOTE [ 114 s] fin 2026-12-24T22:29:55Z
+    t =   114.34s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' passed (114.621 seconds).
+Test Suite 'EssaiUITests' passed at ١٤٤٨-٠٧-١٥ ٢٢:٢٩:٥٥.٨٩٢.
+	 Executed 1 test, with 0 failures (0 unexpected) in 114.621 (114.621) seconds
+Test Suite 'EssaiUITests.xctest' passed at ١٤٤٨-٠٧-١٥ ٢٢:٢٩:٥٥.٨٩٢.
+	 Executed 1 test, with 0 failures (0 unexpected) in 114.621 (114.623) seconds
+Test Suite 'Selected tests' passed at ١٤٤٨-٠٧-١٥ ٢٢:٢٩:٥٥.٨٩٣.
+	 Executed 1 test, with 0 failures (0 unexpected) in 114.621 (114.624) seconds
+2026-12-24 22:29:56.627 xcodebuild[20612:302155] [MT] IDETestOperationsObserverDebug: 136.707 elapsed -- Testing started completed.
+2026-12-24 22:29:56.627 xcodebuild[20612:302155] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 22:29:56.627 xcodebuild[20612:302155] [MT] IDETestOperationsObserverDebug: 136.708 sec, +136.708 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/toutes17-iphone-se-3rd-generation-ar-SA-clair/installation-calme-ar/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
