@@ -7,3 +7,30 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:ACB9F0E7-047D-471C-953C-6AAB6D4728E0, OS:26.5, name:essai-ios26-iphone-17-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:ACB9F0E7-047D-471C-953C-6AAB6D4728E0, OS:26.5, name:essai-ios26-iphone-17-en-US-clair }
+2026-12-24 05:56:03.892577+0000 EssaiUITests-Runner[48925:133258] [Default] Running tests...
+objc[48925]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1077b8310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 05:56:10.908.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 05:56:10.909.
+Test Suite 'EssaiUITests' started at 2026-12-24 05:56:10.909.
+Test Case '-[EssaiUITests.EssaiUITests testPages]' started.
+    t =     0.00s Start Test at 2026-12-24 05:56:10.910
+    t =     0.94s Set Up
+    t =     0.95s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] PAGES : iOS 26.5 ; écran 402 x 874 ; app en ; début 2026-12-24T05:56:10Z
+    t =     1.17s Open com.apple.mobilesafari
+    t =     1.17s     Launch com.apple.mobilesafari
+    t =     2.27s         Setting up automation session
+    t =     7.35s Find the Application 'com.apple.mobilesafari'
+    t =     7.60s Opening default application for URL https://www.fooddashy.com/en
+    t =    10.37s Find the Application 'com.apple.mobilesafari'
+    t =    12.55s Find the Application 'com.apple.mobilesafari'
+    t =    15.14s Find the Application 'com.apple.mobilesafari'
+    t =    17.31s Find the Application 'com.apple.mobilesafari'
+    t =    19.16s Find the Application 'com.apple.mobilesafari'
+NOTE [  19 s] OK S1 accueil, haut : barre de l'app de 687 à 776, barre de Safari à partir de 792
+    t =    19.27s Swipe up Application 'com.apple.mobilesafari'
+    t =    19.27s     Find the Application 'com.apple.mobilesafari'
+    t =    19.31s     Check for interrupting elements affecting "Safari" Application
+    t =    19.36s     Synthesize event
