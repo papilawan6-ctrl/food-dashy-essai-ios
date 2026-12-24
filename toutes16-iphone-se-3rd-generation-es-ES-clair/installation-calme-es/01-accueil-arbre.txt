@@ -1,0 +1,108 @@
+Attributes: Application, 0x13b5197f0, pid: 68880, label: 'Safari'
+Element subtree:
+ →Application, 0x13b5197f0, pid: 68880, label: 'Safari'
+    Window (Main), 0x13b527ac0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x13b59ee50, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x13b534130, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x13b57c540, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=A3C1CA42-E276-4E8B-BDE1-1CF7CD5F446D&SupportsTabBar=false&UsingLoweredBar=true&UsingUnifiedBar=false'
+            Other, 0x13b535270, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x13b534800, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x13b534490, {{0.0, 0.0}, {375.0, 20.0}}
+                  Other, 0x13b533a60, {{0.0, 0.0}, {375.0, 20.0}}
+                    Other, 0x13b5336c0, {{0.0, 0.0}, {375.0, 20.0}}
+                Other, 0x13b536100, {{0.0, 0.0}, {375.0, 20.0}}
+                ScrollView, 0x13b532c90, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x13b533dd0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=DA4BE76B-6042-47B1-BCAD-15237B550BB3&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=69119'
+                    WebView, 0x13b533340, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'WebView'
+                      WebView, 0x13b532ff0, {{0.0, 0.0}, {375.0, 667.0}}
+                        WebView, 0x13d13fcb0, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x13d13e2e0, {{0.0, 0.0}, {375.0, 667.0}}
+                            Other, 0x13d143ee0, {{0.0, 0.0}, {375.0, 667.0}}
+                              Other, 0x13b7344e0, {{0.0, 20.0}, {375.0, 667.0}}
+                                Other, 0x13b733290, {{0.0, 20.0}, {375.0, 949.0}}, label: 'Food Dashy — ¿Qué voy a comer?', Focused
+                                  Other, 0x13b7316d0, {{0.0, 20.0}, {375.0, 65.0}}, label: 'tira', Focused
+                                    Link, 0x13b7389d0, {{16.0, 36.0}, {103.0, 32.0}}, label: 'Food Dashy', Focused
+                                      Image, 0x13b738af0, {{16.0, 36.0}, {103.0, 32.0}}, label: 'Food Dashy', Focused
+                                    Other, 0x13b738c10, {{139.0, 28.0}, {57.0, 48.0}}, label: 'Elegir idioma', value: Español, Focused
+                                    Switch, 0x13b738d30, {{201.0, 30.0}, {49.0, 44.0}}, label: 'Cambiar a modo oscuro', value: 0, Focused
+                                    Link, 0x13b738e50, {{269.0, 42.0}, {78.0, 19.0}}, label: 'Registrarse', Focused
+                                      StaticText, 0x13b738f70, {{269.0, 42.0}, {78.0, 19.0}}, label: 'Registrarse', value: Registrarse, Focused
+                                  Other, 0x13b739090, {{85.0, 110.0}, {217.0, 20.0}}, Focused
+                                    StaticText, 0x13b7391b0, {{85.0, 111.0}, {128.0, 18.0}}, label: 'Instala Food Dashy', value: Instala Food Dashy, Focused
+                                  Other, 0x13b532260, {{85.0, 130.0}, {217.0, 32.0}}, Focused
+                                    StaticText, 0x13b532900, {{85.0, 130.0}, {201.0, 31.0}}, label: 'Acceso rápido desde tu pantalla de inicio', value: Acceso rápido desd..., Focused
+                                  Button, 0x13b531840, {{306.0, 114.0}, {44.0, 44.0}}, label: 'Cerrar', Focused
+                                  Button, 0x13b531ba0, {{33.0, 170.0}, {309.0, 36.0}}, label: 'Instalar', Focused
+                                  Other, 0x13b531ef0, {{0.0, 219.0}, {375.0, 634.0}}, label: 'principal', Focused
+                                    Other, 0x13b530df0, {{16.0, 242.0}, {343.0, 97.0}}, label: 'tira', Focused
+                                      Other, 0x13b531140, {{16.0, 242.0}, {343.0, 41.0}}, label: '¿Qué voy a comer?', value: 1, Focused
+                                        StaticText, 0x13b5314d0, {{74.0, 242.0}, {227.0, 41.0}}, label: '¿Qué voy a comer?', value: ¿Qué voy a comer?, Focused
+                                      Other, 0x13b52faf0, {{16.0, 291.0}, {343.0, 48.0}}, Focused
+                                        StaticText, 0x13b52cb10, {{41.0, 293.0}, {293.0, 43.0}}, label: 'Tu asistente de cocina y nutrición para comer bien cada día, sin complicaciones.', value: Tu asistente de co..., Focused
+                                    Button, 0x13b52ce60, {{81.0, 351.0}, {90.0, 38.0}}, label: 'Plan', Focused
+                                    Button, 0x13b52d1d0, {{178.0, 351.0}, {116.0, 38.0}}, label: 'Calorías', Focused
+                                    Other, 0x13d140000, {{16.0, 401.0}, {343.0, 52.0}}, label: 'tira', Focused
+                                      Other, 0x13d13ef00, {{16.0, 401.0}, {343.0, 35.0}}, label: 'Sugerencias de comidas', value: 2, Focused
+                                        StaticText, 0x13d13f450, {{50.0, 401.0}, {303.0, 35.0}}, label: 'Sugerencias de comidas', value: Sugerencias de com..., Focused
+                                      Other, 0x13b52d530, {{16.0, 437.0}, {343.0, 16.0}}, Focused
+                                        StaticText, 0x13b7392d0, {{72.0, 437.0}, {231.0, 15.0}}, label: 'Elige según tus gustos, un país o al azar.', value: Elige según tus gu..., Focused
+                                    Other, 0x13b52ed20, {{148.0, 461.0}, {79.0, 20.0}}, label: 'Orientación', Focused
+                                      StaticText, 0x13b52dc00, {{148.0, 462.0}, {79.0, 18.0}}, label: 'Orientación', value: Orientación, Focused
+                                    Other, 0x13b52d890, {{103.0, 489.0}, {169.0, 29.0}}, value: Ninguna, Focused
+                                    Button, 0x13b5325b0, {{27.0, 534.0}, {60.0, 38.0}}, label: 'Por país', Focused
+                                    Button, 0x13b52f420, {{94.0, 534.0}, {127.0, 38.0}}, label: 'Un plato específico', Focused
+                                    Button, 0x13b52df60, {{228.0, 534.0}, {120.0, 38.0}}, label: 'Sorpréndeme', Focused
+                                    TextField, 0x13b52c780, {{16.0, 590.0}, {343.0, 50.0}}, label: 'Introduce tu ciudad o país', placeholderValue: 'Introduce tu ciudad o país', value: Introduce tu ciuda..., Focused
+                                    Button, 0x13b52e640, {{16.0, 652.0}, {343.0, 48.0}}, label: 'Validar', Focused
+                                    Link, 0x13b52ab50, {{16.0, 721.0}, {343.0, 44.0}}, label: 'Zumos y Postres Zumos frescos y postres deliciosos', Focused
+                                    Link, 0x13b52c420, {{62.0, 794.0}, {92.0, 15.0}}, label: 'Lista de compras', Focused
+                                      StaticText, 0x13b52e2d0, {{62.0, 794.0}, {92.0, 15.0}}, label: 'Lista de compras', value: Lista de compras, Focused
+                                    Link, 0x13b534ee0, {{197.0, 794.0}, {50.0, 15.0}}, label: 'Favoritos', Focused
+                                      StaticText, 0x13b52e9b0, {{197.0, 794.0}, {50.0, 15.0}}, label: 'Favoritos', value: Favoritos, Focused
+                                    Link, 0x13b536490, {{290.0, 794.0}, {45.0, 15.0}}, label: 'Historial', Focused
+                                      StaticText, 0x13b7393f0, {{290.0, 794.0}, {45.0, 15.0}}, label: 'Historial', value: Historial, Focused
+                                  Other, 0x13b534b50, {{0.0, 19.0}, {1.0, 1.0}}, label: 'aviso', Focused
+                                  Other, 0x13b537260, {{0.0, 477.0}, {375.0, 91.0}}, label: 'Navegación, navegación', Focused
+                                    Button, 0x13b52f770, {{0.0, 478.0}, {74.0, 90.0}}, label: 'Comidas', Focused
+                                    Button, 0x13b530030, {{73.0, 478.0}, {75.0, 90.0}}, label: 'Analizar', Focused
+                                    Button, 0x13b536ee0, {{147.0, 478.0}, {74.0, 90.0}}, label: 'En casa', Focused
+                                    Button, 0x13b536b70, {{220.0, 478.0}, {82.0, 90.0}}, label: 'Vegetariano', Focused
+                                    Button, 0x13b5367f0, {{301.0, 478.0}, {74.0, 90.0}}, label: 'Perfil', Focused
+                        Other, 0x13b535600, {{342.0, 20.0}, {30.0, 548.0}}, label: 'Barra de desplazamiento vertical, 2 páginas', value: 0 %
+                        Other, 0x13b5303c0, {{0.0, 535.0}, {375.0, 30.0}}, label: 'Barra de desplazamiento horizontal, 1 página', value: 0 %
+            Other, 0x13b539bb0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'CapsuleViewController'
+              Image, 0x13b539f30, {{-16.0, 537.0}, {407.0, 122.0}}, identifier: 'capsule_with_toolbar_shadow'
+              Other, 0x13b53a2d0, {{0.0, 568.0}, {375.0, 99.0}}
+                Other, 0x13b53b100, {{0.0, 568.0}, {375.0, 99.0}}
+                Other, 0x13b539850, {{0.0, 568.0}, {375.0, 99.0}}
+                  Other, 0x13b53b480, {{0.0, 568.0}, {375.0, 0.5}}
+              Other, 0x13b739510, {{0.0, 576.0}, {375.0, 91.0}}
+              Other, 0x13b739670, {{22.0, 576.0}, {331.0, 44.0}}
+                Other, 0x13b739790, {{22.0, 576.0}, {331.0, 44.0}}
+                  Other, 0x13b7398b0, {{22.0, 576.0}, {331.0, 44.0}}
+                  Other, 0x13b7399d0, {{22.0, 576.0}, {331.0, 44.0}}
+                  Other, 0x13b739af0, {{22.0, 576.0}, {331.0, 44.0}}
+                Other, 0x13b739c10, {{22.0, 576.0}, {331.0, 44.0}}
+                  Other, 0x13b53ad90, {{22.0, 576.0}, {331.0, 44.0}}, identifier: 'CapsuleNavigationBar?isSelected=true', Selected
+                    Button, 0x13d135300, {{22.0, 576.0}, {50.5, 44.0}}, identifier: 'PageFormatMenuButton', label: 'Ajustes de página'
+                      StaticText, 0x13b53a9f0, {{22.0, 576.0}, {0.0, 0.0}}
+                    TextField, 0x13b53b800, {{120.5, 588.0}, {134.5, 20.5}}, identifier: 'TabBarItemTitle', label: 'Dirección', value: ‎fooddashy.com, se...
+                    Button, 0x13b53a670, {{322.0, 588.0}, {18.0, 20.0}}, identifier: 'ReloadButton', label: 'actualizar'
+              Toolbar, 0x13b5394b0, {{0.0, 623.0}, {375.0, 44.0}}, identifier: 'BottomBrowserToolbar', label: 'Barra de herramientas'
+                Other, 0x13b53d7c0, {{0.0, 623.0}, {375.0, 44.0}}
+                  Other, 0x13b53d450, {{0.0, 623.0}, {375.0, 44.0}}
+                    Button, 0x13b53c950, {{0.0, 623.0}, {60.0, 44.0}}, identifier: 'BackButton', label: 'Atrás', Disabled
+                    Button, 0x13b53c600, {{79.0, 623.0}, {60.0, 44.0}}, identifier: 'ForwardButton', label: 'Adelante', Disabled
+                    Button, 0x13b539140, {{157.5, 623.0}, {60.0, 44.0}}, identifier: 'ShareButton', label: 'Compartir'
+                    Button, 0x13b538380, {{236.0, 623.0}, {61.0, 44.0}}, identifier: 'SidebarButton', label: 'Mostrar marcadores'
+                    Button, 0x13b538a60, {{315.0, 623.0}, {60.0, 44.0}}, identifier: 'TabOverviewButton', label: 'Pestañas'
+    Window, 0x13b538dd0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x13b538700, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x13b538010, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x13b5197f0, pid: 68880, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x13d6696f0, pid: 68880, label: 'Safari'
+  }
