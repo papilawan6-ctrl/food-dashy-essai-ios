@@ -7,3 +7,50 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:4F1804C1-9493-46C3-84A3-F945CD4251C7, OS:16.4, name:essai-toutes16-iphone-se-3rd-generation-es-ES-clair }
 { platform:iOS Simulator, arch:x86_64, id:4F1804C1-9493-46C3-84A3-F945CD4251C7, OS:16.4, name:essai-toutes16-iphone-se-3rd-generation-es-ES-clair }
+2026-12-24 17:32:19.784501+0000 EssaiUITests-Runner[68785:179826] [Default] Running tests...
+Test Suite 'Selected tests' started at 2026-12-24 17:32:27.933.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-24 17:32:27.933.
+Test Suite 'EssaiUITests' started at 2026-12-24 17:32:27.934.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-24 17:32:27.934
+    t =     0.24s Set Up
+    t =     0.24s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 16.4 ; écran 375 x 667 ; app es ; début 2026-12-24T17:32:27Z
+    t =     0.54s Open com.apple.mobilesafari
+    t =     0.57s     Launch com.apple.mobilesafari
+    t =     1.04s         Setting up automation session
+    t =     6.54s Find the Application 'com.apple.mobilesafari'
+    t =     6.89s Opening default application for URL https://www.fooddashy.com/es
+    t =     9.41s Find the Application 'com.apple.mobilesafari'
+    t =    11.69s Find the Application 'com.apple.mobilesafari'
+    t =    13.91s Find the Application 'com.apple.mobilesafari'
+    t =    15.82s Requesting snapshot of accessibility hierarchy for app with pid 68880
+    t =    17.13s Requesting snapshot of accessibility hierarchy for app with pid 68880
+    t =    17.31s Find the Application 'com.apple.mobilesafari'
+NOTE [  18 s] barre de Safari : « Pestañas » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
+NOTE [  18 s] barre de Safari : « Mostrar marcadores » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
+NOTE [  18 s] barre de Safari : « Compartir » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
+NOTE [  18 s] barre de Safari : « Adelante » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
+NOTE [  18 s] barre de Safari : « Atrás » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
+NOTE [  18 s] barre de Safari : « actualizar » id=ReloadButton x=322.0 y=588.0 l=18.0 h=20.0 milieu=331.0
+NOTE [  18 s] barre de Safari : « Dirección » id=TabBarItemTitle x=120.5 y=588.0 l=134.5 h=20.5 milieu=187.8
+NOTE [  18 s] barre de Safari : « Ajustes de página » id=PageFormatMenuButton x=22.0 y=576.0 l=50.5 h=44.0 milieu=47.2
+NOTE [  18 s] barre de l'app : « Introduce tu ciudad o país » id= x=16.0 y=590.0 l=343.0 h=50.0 milieu=187.5
+NOTE [  18 s] barre de l'app : « Sorpréndeme » id= x=228.0 y=534.0 l=120.0 h=38.0 milieu=288.0
+NOTE [  18 s] barre de l'app : « Un plato específico » id= x=94.0 y=534.0 l=127.0 h=38.0 milieu=157.5
+NOTE [  18 s] barre de l'app : « Por país » id= x=27.0 y=534.0 l=60.0 h=38.0 milieu=57.0
+NOTE [  18 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  18 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  18 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    18.04s Find the Application 'com.apple.mobilesafari'
+    t =    19.04s Find the Application 'com.apple.mobilesafari'
+NOTE [  19 s] installer : « Instalar » dans Safari id= type=9 x=33.0 y=170.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
+    t =    19.17s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 188.0)
+    t =    19.17s     Find the Application 'com.apple.mobilesafari'
+    t =    19.19s     Check for interrupting elements affecting "Safari" Application
+    t =    19.26s     Synthesize event
+    t =    19.29s         Find the Application 'com.apple.mobilesafari'
+    t =    19.31s         Find the Application 'com.apple.mobilesafari'
+    t =    19.39s         Find the Application 'com.apple.mobilesafari'
+    t =    19.85s Find the Application 'com.apple.mobilesafari'
