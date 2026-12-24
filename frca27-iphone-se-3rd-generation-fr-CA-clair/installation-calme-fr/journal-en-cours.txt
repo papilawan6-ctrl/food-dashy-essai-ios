@@ -1,0 +1,6 @@
+Command line invocation:
+    /Applications/Xcode_27.2.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=33661E63-EF2B-42D8-A7E9-8A34F05FA0E6" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
+
+Writing result bundle at path:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/frca27-iphone-se-3rd-generation-fr-CA-clair/installation-calme-fr/resultat.xcresult
+
