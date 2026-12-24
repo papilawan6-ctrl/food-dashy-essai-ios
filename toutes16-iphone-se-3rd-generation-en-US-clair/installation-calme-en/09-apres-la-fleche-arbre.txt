@@ -1,0 +1,234 @@
+Attributes: Application, 0x15f9f27b0, pid: 20635, label: 'Safari'
+Element subtree:
+ →Application, 0x15f9f27b0, pid: 20635, label: 'Safari'
+    Window (Main), 0x15f9e0840, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x15f9ffb10, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x15f9f1900, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x15f9e9190, {{-375.0, -667.0}, {1125.0, 2001.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup'
+          Other, 0x15f9ea6f0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=C4B088DC-D41F-41CC-BEEC-027D9A0CE409&SupportsTabBar=false&UsingLoweredBar=true&UsingUnifiedBar=false'
+            Other, 0x15f9d8480, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x15f9419f0, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x15f9f4690, {{0.0, 0.0}, {375.0, 20.0}}
+                  Other, 0x15f9f47b0, {{0.0, 0.0}, {375.0, 20.0}}
+                    Other, 0x15f9f76b0, {{0.0, 0.0}, {375.0, 20.0}}
+                Other, 0x15f9f77d0, {{0.0, 0.0}, {375.0, 20.0}}
+                ScrollView, 0x15f9f78f0, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x15f9f7a10, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=5FC04528-0C0C-41E2-A4F1-4BDB3D5E36A2&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=20662'
+                    WebView, 0x15f9f7b30, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'WebView'
+                      WebView, 0x15f9f7c50, {{0.0, 0.0}, {375.0, 667.0}}
+                        WebView, 0x15f941e10, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x15f941f30, {{0.0, 0.0}, {375.0, 667.0}}
+                            Other, 0x15f942050, {{0.0, 0.0}, {375.0, 667.0}}
+                              Other, 0x15f942170, {{0.0, 20.0}, {375.0, 667.0}}
+                                Other, 0x15f942290, {{0.0, 20.0}, {375.0, 941.0}}, label: '↑ Scroll to “Add to Home Screen”'
+                                  Other, 0x15f9423b0, {{0.0, 0.0}, {0.0, 0.0}}
+                                  Other, 0x15f9424d0, {{0.0, 0.0}, {0.0, 0.0}}
+                                  Other, 0x15f9425f0, {{0.0, 20.0}, {375.0, 548.0}}, label: 'Install Food Dashy, web dialog'
+                                    Other, 0x15f942710, {{0.0, 20.0}, {375.0, 548.0}}
+                                      Other, 0x15f942830, {{0.0, 20.0}, {375.0, 548.0}}
+                                      Other, 0x15f942950, {{27.0, 42.0}, {138.0, 26.0}}, label: 'Continue below', value: 2, Focused
+                                        StaticText, 0x15f942a70, {{27.0, 43.0}, {138.0, 23.0}}, label: 'Continue below', value: Continue below, Focused
+                                      Button, 0x15f942b90, {{241.0, 33.0}, {62.0, 44.0}}, label: 'Replay'
+                                      Button, 0x15f942cb0, {{312.0, 33.0}, {44.0, 44.0}}, label: 'Close'
+                                      Other, 0x15f942dd0, {{132.0, 79.0}, {220.0, 192.0}}
+                                        Other, 0x15f942ef0, {{132.0, 82.0}, {220.0, 64.0}}
+                                          StaticText, 0x15f943010, {{149.0, 104.0}, {10.0, 19.0}}, label: '2', value: 2
+                                          StaticText, 0x15f943130, {{175.0, 90.0}, {132.0, 23.0}}, label: 'Swipe up on the', value: Swipe up on the
+                                          StaticText, 0x15f943250, {{175.0, 113.0}, {25.0, 23.0}}, label: 'list'
+                                        Other, 0x15f9fe030, {{132.0, 153.0}, {220.0, 64.0}}
+                                          StaticText, 0x15f9fe150, {{149.0, 175.0}, {10.0, 18.0}}, label: '3', value: 3
+                                          StaticText, 0x15f9fe270, {{175.0, 161.0}, {107.0, 23.0}}, label: 'Add to Home', value: Add to Home
+                                          StaticText, 0x15f9f4130, {{175.0, 181.0}, {58.0, 23.0}}, label: 'Screen'
+                                        Other, 0x15f9f4250, {{132.0, 223.0}, {220.0, 45.0}}
+                                          StaticText, 0x15f9f4370, {{149.0, 235.0}, {10.0, 19.0}}, label: '4', value: 4
+                                          StaticText, 0x15f9d7520, {{175.0, 234.0}, {34.0, 23.0}}, label: 'Add', value: Add
+                                      Other, 0x15f9d7640, {{23.0, 79.0}, {97.0, 192.0}}
+                        Other, 0x15f9d7760, {{342.0, 20.0}, {30.0, 548.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                        Other, 0x15f9d7880, {{0.0, 535.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+            Other, 0x15f9d79a0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'CapsuleViewController'
+              Image, 0x15f9d7ac0, {{-16.0, 537.0}, {407.0, 122.0}}, identifier: 'capsule_with_toolbar_shadow'
+              Other, 0x15f9d7be0, {{0.0, 568.0}, {375.0, 99.0}}
+                Other, 0x15f9d7d00, {{0.0, 568.0}, {375.0, 99.0}}
+                Other, 0x15f9d7e20, {{0.0, 568.0}, {375.0, 99.0}}
+                  Other, 0x15f9d7f40, {{0.0, 568.0}, {375.0, 0.5}}
+              Other, 0x15f9d8060, {{0.0, 576.0}, {375.0, 91.0}}
+              Other, 0x15f9faca0, {{22.0, 576.0}, {331.0, 44.0}}
+                Other, 0x15f9fadc0, {{22.0, 576.0}, {331.0, 44.0}}
+                  Other, 0x15f9faee0, {{22.0, 576.0}, {331.0, 44.0}}
+                  Other, 0x15f9fb000, {{22.0, 576.0}, {331.0, 44.0}}
+                  Other, 0x15f9fb120, {{22.0, 576.0}, {331.0, 44.0}}
+                Other, 0x15f9fb240, {{22.0, 576.0}, {331.0, 44.0}}
+                  Other, 0x15f9fb360, {{22.0, 576.0}, {331.0, 44.0}}, identifier: 'CapsuleNavigationBar?isSelected=true', Selected
+                    Button, 0x15f9fb480, {{22.0, 576.0}, {50.5, 44.0}}, identifier: 'PageFormatMenuButton', label: 'Page Settings'
+                      StaticText, 0x15f9fb5a0, {{22.0, 576.0}, {0.0, 0.0}}
+                    TextField, 0x15f9fb6c0, {{120.5, 588.0}, {134.5, 20.5}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎fooddashy.com, se...
+                    Button, 0x15f9fb7e0, {{322.0, 588.0}, {18.0, 20.0}}, identifier: 'ReloadButton', label: 'refresh'
+              Toolbar, 0x15f9fb900, {{0.0, 623.0}, {375.0, 44.0}}, identifier: 'BottomBrowserToolbar', label: 'Toolbar'
+                Other, 0x15f9fba20, {{0.0, 623.0}, {375.0, 44.0}}
+                  Other, 0x15f9fbb40, {{0.0, 623.0}, {375.0, 44.0}}
+                    Button, 0x15f9fbc60, {{0.0, 623.0}, {60.0, 44.0}}, identifier: 'BackButton', label: 'Back', Disabled
+                    Button, 0x15f9fbd80, {{79.0, 623.0}, {60.0, 44.0}}, identifier: 'ForwardButton', label: 'Forward', Disabled
+                    Button, 0x15f9fbea0, {{157.5, 623.0}, {60.0, 44.0}}, identifier: 'ShareButton', label: 'Share'
+                    Button, 0x15f9fbfc0, {{236.0, 623.0}, {61.0, 44.0}}, identifier: 'SidebarButton', label: 'Show Bookmarks'
+                    Button, 0x15f9fc0e0, {{315.0, 623.0}, {60.0, 44.0}}, identifier: 'TabOverviewButton', label: 'Tabs'
+      Other, 0x15f9fc200, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x15f9fc320, {{-375.0, -667.0}, {1125.0, 2001.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup'
+        Other, 0x15f9fc440, {{0.0, 316.0}, {375.0, 351.0}}
+          Other, 0x15f9fc560, {{0.0, 316.0}, {375.0, 351.0}}
+            Other, 0x15e54e130, {{0.0, 316.0}, {375.0, 351.0}}
+              Other, 0x15e54e490, {{0.0, 316.0}, {375.0, 351.0}}, identifier: 'ActivityListView'
+                Other, 0x15e54da60, {{0.0, 316.0}, {375.0, 351.0}}
+                  NavigationBar, 0x15e523050, {{0.0, 316.0}, {375.0, 111.5}}, identifier: '↑ Scroll to “Add to Home Screen”'
+                    StaticText, 0x15f9fc680, {{0.0, 316.0}, {375.0, 111.5}}, label: '↑ Scroll to “Add to Home Screen”'
+                      Other, 0x15f9fc7a0, {{16.0, 316.0}, {343.0, 111.5}}, label: '↑ Scroll to “Add to Home Screen”, fooddashy.com'
+                        Other, 0x15f9fc8c0, {{16.0, 316.0}, {343.0, 111.5}}
+                          Other, 0x15f9fc9e0, {{16.0, 316.0}, {343.0, 111.5}}
+                            Other, 0x15f9fcb00, {{16.0, 316.0}, {343.0, 111.5}}
+                              Other, 0x15f9fcc20, {{16.0, 332.0}, {60.0, 60.0}}
+                                Image, 0x15f9fcd40, {{16.0, 332.0}, {60.0, 60.0}}
+                              Other, 0x15f9fce60, {{76.0, 316.0}, {224.0, 60.0}}
+                                Other, 0x15f9fcf80, {{92.0, 332.0}, {208.0, 18.0}}, label: '↑ Scroll to “Add to Home Screen”'
+                                  StaticText, 0x15f9fd0a0, {{92.0, 332.0}, {208.0, 18.0}}, label: '↑ Scroll to “Add to Home Screen”'
+                                Other, 0x15f9fd1c0, {{92.0, 352.0}, {208.0, 16.0}}, label: 'fooddashy.com'
+                                  StaticText, 0x15f9fd2e0, {{92.0, 352.0}, {208.0, 16.0}}, label: 'fooddashy.com'
+                              Other, 0x15f9fd400, {{92.0, 376.0}, {91.5, 35.5}}
+                                Button, 0x15f9fd520, {{92.0, 376.0}, {91.5, 35.5}}, label: 'Options '
+                                  StaticText, 0x15f9fd640, {{104.0, 383.5}, {67.5, 20.5}}, label: 'Options '
+                    Button, 0x15f9e1b50, {{324.0, 322.0}, {43.0, 44.0}}, label: 'Close'
+                  Other, 0x15f9e1c70, {{0.0, 316.0}, {375.0, 351.0}}
+                    Other, 0x15f9e1d90, {{0.0, 316.0}, {375.0, 351.0}}
+                      Other, 0x15f9e1eb0, {{0.0, 316.0}, {375.0, 351.0}}
+                        Other, 0x15f9e1fd0, {{0.0, 316.0}, {375.0, 351.0}}
+                          Other, 0x15f9e20f0, {{0.0, 316.0}, {375.0, 351.0}}
+                        CollectionView, 0x15f9e2210, {{0.0, 316.0}, {375.0, 351.0}}
+                          ScrollView, 0x15f9e2330, {{6.0, 427.5}, {363.0, 128.5}}
+                            Cell, 0x15f9e2450, {{6.0, 427.5}, {78.0, 115.5}}, label: 'Messages'
+                              Other, 0x15f9e2570, {{6.0, 427.5}, {78.0, 115.5}}
+                                Other, 0x15f9e2690, {{6.0, 514.5}, {78.0, 13.5}}
+                                  Other, 0x15f9e27b0, {{6.0, 514.5}, {78.0, 13.5}}
+                                StaticText, 0x15f9e28d0, {{6.0, 514.5}, {78.0, 13.5}}, label: 'Messages'
+                                Image, 0x15f9e29f0, {{15.0, 449.5}, {60.0, 60.0}}
+                            Cell, 0x15f9e2b10, {{92.0, 427.5}, {78.0, 115.5}}, label: 'News'
+                              Other, 0x15f9e2c30, {{92.0, 427.5}, {78.0, 115.5}}
+                                Other, 0x15f9e2d50, {{92.0, 514.5}, {78.0, 13.5}}
+                                  Other, 0x15f9e2e70, {{92.0, 514.5}, {78.0, 13.5}}
+                                StaticText, 0x15f9e2f90, {{92.0, 514.5}, {78.0, 13.5}}, label: 'News'
+                                Image, 0x15f9e30b0, {{101.0, 449.5}, {60.0, 60.0}}
+                            Cell, 0x15f9e31d0, {{177.5, 427.5}, {78.0, 128.5}}, label: 'XCElementSnapshotPrivilegedValuePlaceholder'
+                              Other, 0x15f9e3450, {{177.5, 427.5}, {78.0, 128.5}}
+                                Other, 0x15f9e3570, {{177.5, 514.5}, {78.0, 26.5}}
+                                  Other, 0x15f9e3690, {{177.5, 514.5}, {78.0, 26.5}}
+                                    Other, 0x15f9e37b0, {{177.5, 514.5}, {78.0, 26.5}}
+                                Other, 0x15f9e38d0, {{186.5, 449.5}, {60.0, 60.0}}
+                            Cell, 0x15f9e39f0, {{263.5, 427.5}, {78.0, 128.5}}, label: 'XCElementSnapshotPrivilegedValuePlaceholder'
+                              Other, 0x15f9e3b10, {{263.5, 427.5}, {78.0, 128.5}}
+                                Other, 0x15f9e3c30, {{263.5, 514.5}, {78.0, 26.5}}
+                                  Other, 0x15f9e3d50, {{263.5, 514.5}, {78.0, 26.5}}
+                                    Other, 0x15f9e3e70, {{263.5, 514.5}, {78.0, 26.5}}
+                                Other, 0x15f9e3f90, {{272.5, 449.5}, {60.0, 60.0}}
+                          Cell, 0x15f9e40b0, {{16.0, 556.0}, {343.0, 50.5}}, label: 'Copy'
+                            Other, 0x15f9e41d0, {{16.0, 556.0}, {343.0, 50.5}}
+                              Other, 0x15f9e42f0, {{16.0, 556.0}, {343.0, 50.5}}
+                            Other, 0x15f9e4410, {{16.0, 556.0}, {343.0, 50.5}}
+                              Other, 0x15f9e4530, {{16.0, 556.0}, {343.0, 50.5}}
+                                Other, 0x15f9e4650, {{16.0, 556.0}, {343.0, 50.5}}
+                              Other, 0x15f9e4770, {{32.0, 571.0}, {268.5, 20.5}}
+                                StaticText, 0x15f9e4890, {{32.0, 571.0}, {268.5, 20.5}}, label: 'Copy'
+                              Other, 0x15f9e49b0, {{32.0, 571.0}, {268.5, 20.5}}
+                              Other, 0x15f9e4ad0, {{316.5, 565.5}, {32.0, 32.0}}
+                                Image, 0x15f9e4bf0, {{316.5, 565.5}, {32.0, 32.0}}, label: 'copy'
+                          Cell, 0x15f9e4d10, {{16.0, 616.5}, {343.0, 50.5}}, label: 'Add to Reading List'
+                            Other, 0x15f9e4e30, {{16.0, 616.5}, {343.0, 50.5}}
+                              Other, 0x15f9e4f50, {{16.0, 616.5}, {343.0, 50.5}}
+                            Other, 0x15f9e5070, {{16.0, 616.5}, {343.0, 50.5}}
+                              Other, 0x15f9e5190, {{16.0, 616.5}, {343.0, 50.5}}
+                                Other, 0x15f9f4e30, {{16.0, 616.5}, {343.0, 50.5}}
+                              Other, 0x15f9f4f50, {{32.0, 631.5}, {268.5, 20.5}}
+                                StaticText, 0x15f9f5070, {{32.0, 631.5}, {268.5, 20.5}}, label: 'Add to Reading List'
+                              Other, 0x15f9f5190, {{32.0, 631.5}, {268.5, 20.5}}
+                              Other, 0x15f9f52b0, {{316.5, 626.0}, {32.0, 32.0}}
+                                Image, 0x15f9f53d0, {{316.5, 626.0}, {32.0, 32.0}}, label: 'reading list'
+                          Other, 0x15f9f54f0, {{16.0, 666.5}, {343.0, 0.5}}
+                          Cell, 0x15f9f5610, {{16.0, 667.0}, {343.0, 50.5}}, label: 'Add Bookmark'
+                            Other, 0x15f9f5730, {{16.0, 667.0}, {343.0, 50.5}}
+                              Other, 0x15f9f5850, {{16.0, 667.0}, {343.0, 50.5}}
+                            Other, 0x15f9f5970, {{16.0, 667.0}, {343.0, 50.5}}
+                              Other, 0x15f9f5a90, {{16.0, 667.0}, {343.0, 50.5}}
+                                Other, 0x15f9f5bb0, {{16.0, 667.0}, {343.0, 50.5}}
+                              Other, 0x15f9f5cd0, {{32.0, 682.0}, {268.5, 20.5}}
+                                StaticText, 0x15f9f5df0, {{32.0, 682.0}, {268.5, 20.5}}, label: 'Add Bookmark'
+                              Other, 0x15f9f5f10, {{32.0, 682.0}, {268.5, 20.5}}
+                              Other, 0x15f9f6030, {{316.5, 676.5}, {32.0, 32.0}}
+                                Image, 0x15f9f6150, {{316.5, 676.5}, {32.0, 32.0}}, label: 'bookmark'
+                          Other, 0x15f9f6270, {{16.0, 717.0}, {343.0, 0.5}}
+                          Cell, 0x15f9f6390, {{16.0, 717.5}, {343.0, 50.5}}, label: 'Add to Favorites'
+                            Other, 0x15f93fdb0, {{16.0, 717.5}, {343.0, 50.5}}
+                              Other, 0x15f93fed0, {{16.0, 717.5}, {343.0, 50.5}}
+                            Other, 0x15f93fff0, {{16.0, 717.5}, {343.0, 50.5}}
+                              Other, 0x15f940110, {{16.0, 717.5}, {343.0, 50.5}}
+                                Other, 0x15f940230, {{16.0, 717.5}, {343.0, 50.5}}
+                              Other, 0x15f93c050, {{32.0, 732.5}, {268.5, 20.5}}
+                                StaticText, 0x15f93c170, {{32.0, 732.5}, {268.5, 20.5}}, label: 'Add to Favorites'
+                              Other, 0x15f93c290, {{32.0, 732.5}, {268.5, 20.5}}
+                              Other, 0x15f93c3b0, {{316.5, 727.0}, {32.0, 32.0}}
+                                Image, 0x15f93c4d0, {{316.5, 727.0}, {32.0, 32.0}}, label: 'favorite'
+                          Other, 0x15f93c5f0, {{16.0, 767.5}, {343.0, 0.5}}
+                          Cell, 0x15f93c710, {{16.0, 768.0}, {343.0, 50.5}}, label: 'Find on Page'
+                            Other, 0x15f93c830, {{16.0, 768.0}, {343.0, 50.5}}
+                              Other, 0x15f93c950, {{16.0, 768.0}, {343.0, 50.5}}
+                            Other, 0x15f93ca70, {{16.0, 768.0}, {343.0, 50.5}}
+                              Other, 0x15f9f9de0, {{16.0, 768.0}, {343.0, 50.5}}
+                                Other, 0x15f9f9f00, {{16.0, 768.0}, {343.0, 50.5}}
+                              Other, 0x15f9fa020, {{32.0, 783.0}, {268.5, 20.5}}
+                                StaticText, 0x15f9fa140, {{32.0, 783.0}, {268.5, 20.5}}, label: 'Find on Page'
+                              Other, 0x15f9fa260, {{32.0, 783.0}, {268.5, 20.5}}
+                              Other, 0x15f9fa380, {{316.5, 777.5}, {32.0, 32.0}}
+                                Image, 0x15f9fa4a0, {{316.5, 777.5}, {32.0, 32.0}}, label: 'search document'
+                          Other, 0x15f9fa5c0, {{16.0, 818.0}, {343.0, 0.5}}
+                          Cell, 0x15f9fa6e0, {{16.0, 818.5}, {343.0, 50.5}}, label: 'Add to Home Screen'
+                            Other, 0x15f9fa800, {{16.0, 818.5}, {343.0, 50.5}}
+                              Other, 0x15f9fa920, {{16.0, 818.5}, {343.0, 50.5}}
+                            Other, 0x15f954e40, {{16.0, 818.5}, {343.0, 50.5}}
+                              Other, 0x15f954f60, {{16.0, 818.5}, {343.0, 50.5}}
+                                Other, 0x15f955080, {{16.0, 818.5}, {343.0, 50.5}}
+                              Other, 0x15f9f86f0, {{32.0, 833.5}, {268.5, 20.5}}
+                                StaticText, 0x15f9f8810, {{32.0, 833.5}, {268.5, 20.5}}, label: 'Add to Home Screen'
+                              Other, 0x15f9f8930, {{32.0, 833.5}, {268.5, 20.5}}
+                              Other, 0x15f9f8a50, {{316.5, 828.0}, {32.0, 32.0}}
+                                Image, 0x15f9f8b70, {{316.5, 828.0}, {32.0, 32.0}}, label: 'Add to home screen'
+                          Cell, 0x15f9f8f30, {{16.0, 879.0}, {343.0, 50.5}}, label: 'Markup'
+                            Other, 0x15f9f9050, {{16.0, 879.0}, {343.0, 50.5}}
+                              Other, 0x15f9f9170, {{16.0, 879.0}, {343.0, 50.5}}
+                            Other, 0x15f9f9290, {{16.0, 879.0}, {343.0, 50.5}}
+                              Other, 0x15f9f93b0, {{16.0, 879.0}, {343.0, 50.5}}
+                                Other, 0x15f9f94d0, {{16.0, 879.0}, {343.0, 50.5}}
+                              Other, 0x15f9f95f0, {{32.0, 894.0}, {268.5, 20.5}}
+                                StaticText, 0x15e7cc920, {{32.0, 894.0}, {268.5, 20.5}}, label: 'Markup'
+                              Other, 0x15e744b30, {{32.0, 894.0}, {268.5, 20.5}}
+                              Other, 0x15e7d42b0, {{316.5, 888.5}, {32.0, 32.0}}
+                                Image, 0x15e7c9e80, {{316.5, 888.5}, {32.0, 32.0}}, label: 'Markup'
+                          Other, 0x15e7c9620, {{16.0, 929.0}, {343.0, 0.5}}
+                          Cell, 0x15e7dfd70, {{16.0, 929.5}, {343.0, 50.5}}, label: 'Print'
+                            Other, 0x15e7e0190, {{16.0, 929.5}, {343.0, 50.5}}
+                              Other, 0x15e735d30, {{16.0, 929.5}, {343.0, 50.5}}
+                            Other, 0x15e7dccb0, {{16.0, 929.5}, {343.0, 50.5}}
+                              Other, 0x15e7442f0, {{16.0, 929.5}, {343.0, 50.5}}
+                                Other, 0x15e71a580, {{16.0, 929.5}, {343.0, 50.5}}
+                              Other, 0x15e7d46d0, {{32.0, 944.5}, {268.5, 20.5}}
+                                StaticText, 0x15e7cb840, {{32.0, 944.5}, {268.5, 20.5}}, label: 'Print'
+                              Other, 0x15e717d70, {{32.0, 944.5}, {268.5, 20.5}}
+                              Other, 0x15e7454f0, {{316.5, 939.0}, {32.0, 32.0}}
+                                Image, 0x15e7ca2a0, {{316.5, 939.0}, {32.0, 32.0}}, label: 'print'
+                          Other, 0x15e7dc890, {{16.0, 980.0}, {343.0, 59.0}}
+                            Button, 0x15e744710, {{32.0, 990.0}, {311.0, 33.0}}, label: 'Edit Actions…'
+                              StaticText, 0x15e7dafd0, {{32.0, 996.0}, {104.0, 21.0}}, label: 'Edit Actions…'
+    Window, 0x15e7dc470, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x15e7d3e90, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x15e7df530, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x15f9f27b0, pid: 20635, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x15e53c6a0, pid: 20635, label: 'Safari'
+  }
