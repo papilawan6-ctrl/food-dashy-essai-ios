@@ -1,0 +1,80 @@
+NOTE [ 197 s] OK S1 confidentialite, haut : barre de l'app de 687 à 776, barre de Safari à partir de 792
+    t =   196.96s Swipe up Application 'com.apple.mobilesafari'
+    t =   196.96s     Wait for com.apple.mobilesafari to idle
+    t =   196.96s     Find the Application 'com.apple.mobilesafari'
+    t =   197.00s     Check for interrupting elements affecting "Safari" Application
+    t =   197.06s     Synthesize event
+    t =   197.55s     Wait for com.apple.mobilesafari to idle
+    t =   199.29s Find the Application 'com.apple.mobilesafari'
+    t =   199.43s Swipe up Application 'com.apple.mobilesafari'
+    t =   199.43s     Wait for com.apple.mobilesafari to idle
+    t =   199.65s     Find the Application 'com.apple.mobilesafari'
+    t =   199.68s     Check for interrupting elements affecting "Safari" Application
+    t =   199.73s     Synthesize event
+    t =   200.15s     Wait for com.apple.mobilesafari to idle
+    t =   201.53s Find the Application 'com.apple.mobilesafari'
+    t =   201.68s Swipe up Application 'com.apple.mobilesafari'
+    t =   201.68s     Wait for com.apple.mobilesafari to idle
+    t =   201.88s     Find the Application 'com.apple.mobilesafari'
+    t =   201.95s     Check for interrupting elements affecting "Safari" Application
+    t =   202.00s     Synthesize event
+    t =   202.41s     Wait for com.apple.mobilesafari to idle
+    t =   203.82s Find the Application 'com.apple.mobilesafari'
+    t =   204.11s Added attachment named '30-confidentialite-bas'
+    t =   204.11s Find the Application 'com.apple.mobilesafari'
+NOTE [ 204 s] OK S1 confidentialite, bas : barre de l'app de 687 à 776, barre de Safari à partir de 792
+NOTE [ 204 s] OK R5 confidentialite : dernier élément « 10. Changes » finit à 627, barre de l'app à 687
+NOTE [ 204 s] fin 2026-12-24T00:09:39Z
+    t =   204.25s Added attachment named '00-releve'
+    t =   204.26s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testPages]' passed (204.927 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 00:09:40.360.
+	 Executed 1 test, with 0 failures (0 unexpected) in 204.927 (204.932) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 00:09:40.362.
+	 Executed 1 test, with 0 failures (0 unexpected) in 204.927 (204.933) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 00:09:40.363.
+	 Executed 1 test, with 0 failures (0 unexpected) in 204.927 (204.935) seconds
+2026-12-24 00:09:43.026 xcodebuild[43522:113607] [MT] IDETestOperationsObserverDebug: 213.324 elapsed -- Testing started completed.
+2026-12-24 00:09:43.026 xcodebuild[43522:113607] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 00:09:43.026 xcodebuild[43522:113607] [MT] IDETestOperationsObserverDebug: 213.324 sec, +213.324 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios26-iphone-17-en-US-en-clair-pages/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
+Exported 31 attachments for: EssaiUITests/testPages():
+File: 07DCFDFF-AAB7-48B3-BB02-5558F4A0CD7F.txt, suggested name: "00-releve_0_214AE55B-347D-41D8-9258-B8BD76B1A6A9.txt"
+File: EAA3F078-EA27-4143-A559-11B45BE65BF8.png, suggested name: "30-confidentialite-bas_0_A19DF3F1-BF76-4F16-9DCB-87DA996E0C40.png"
+File: B7CA788D-EB3C-4BC9-ADC2-34CF6D2FE532.png, suggested name: "29-confidentialite-haut_0_71C0BDE5-C31E-493F-B0E5-BA6BEA36C513.png"
+File: A03639D2-94C0-4C0B-B387-582EC059A0E8.png, suggested name: "28-planning-bas_0_2F0B9C3E-602B-4668-8988-461091402CB8.png"
+File: C4319A67-2296-4042-A321-00C0E6D907C2.png, suggested name: "27-planning-haut_0_6EC35404-2535-4FBA-B988-576A0D10DA18.png"
+File: AD942E03-A1E2-46F3-9531-C5F4F9D564A2.png, suggested name: "26-jus-bas_0_7AEDE063-7454-497D-9D6B-FD0C54B65DF5.png"
+File: F957BAF9-B82F-4DCA-BE33-8DBEEA9F8A1F.png, suggested name: "25-jus-haut_0_8282B59F-97C7-4A59-94CE-0BC19D1552DF.png"
+File: 65503776-CC26-4D43-9755-792530EFD2D2.png, suggested name: "24-liste-de-courses-bas_0_3D899092-5373-46CA-949C-BF3A277F9394.png"
+File: C6638D50-A304-44D3-A5D9-151596A0896F.png, suggested name: "23-liste-de-courses-haut_0_BA488FD9-33C3-4100-AC90-FA68E4B80501.png"
+File: C2099785-7502-4AE8-BF7F-59A2CA6D9CFF.png, suggested name: "22-historique-bas_0_6917B2E2-8418-46C3-8AE2-41FF4B51F47E.png"
+File: BDB50310-D26E-43EB-BFED-6EC0BBB045F7.png, suggested name: "21-historique-haut_0_B3E4DF0B-D780-40F4-B7FE-C203469034E1.png"
+File: 9B1417CA-E598-43E7-B7DE-EAD264CC601C.png, suggested name: "20-favoris-bas_0_495B1622-5056-481F-917A-B3F4F4DD90B5.png"
+File: 4638BBB1-A795-4B84-BEB4-3807988FE068.png, suggested name: "19-favoris-haut_0_8B68A2F8-3E77-4E32-BBF6-322DF2FD3680.png"
+File: 97F5D696-F186-48A9-B82B-93B6593FD753.png, suggested name: "18-abonnement-bas_0_6C6EDA77-1D16-4AFF-9913-35646FF38F3F.png"
+File: 0FF95206-ECC1-460C-AA95-D326FA1FF25D.png, suggested name: "17-abonnement-haut_0_7CF67A7A-AA5C-4A4E-8A8F-F8D9C113ADF2.png"
+File: BA52F0EE-89B0-43E6-9190-2169200EB44C.png, suggested name: "16-mot-de-passe-oublie-bas_0_C2E56633-C25C-4709-B34C-B3014EE26E5F.png"
+File: C9CAE51A-9928-4630-9DE1-ED562B2123AE.png, suggested name: "15-mot-de-passe-oublie-haut_0_CF42AD2A-20D7-45D3-B34E-AB2A2E9350B6.png"
+File: 575899D0-4294-4774-BE73-CAE7B64AF31E.png, suggested name: "14-inscription-bas_0_DE9791A8-98AA-49AA-949B-E3777ED8CA2B.png"
+File: 847A4BE1-C102-4FB2-88B8-DE9BD017558F.png, suggested name: "13-inscription-haut_0_8923C122-DE5D-486C-9109-66A0F0322CB2.png"
+File: 2EC4483F-306E-45B7-86AD-FCAE71BB7241.png, suggested name: "12-connexion-bas_0_8B91D763-7C20-4787-8A3D-BE8824F32907.png"
+File: 45B9FCB2-D072-4470-9369-51221ECE69B8.png, suggested name: "11-connexion-haut_0_D458EA02-CD1E-4169-91B8-A230A67D7A4E.png"
+File: 3557B799-672C-43DF-ACDE-A2DAC9762B27.png, suggested name: "10-guide-bas_0_59698610-0C39-4E65-951E-46A6AA334A33.png"
+File: 4F4478B6-2DFE-4A84-99EF-375FDF73D955.png, suggested name: "09-guide-haut_0_19411D47-C695-4558-B8A6-09C547841540.png"
+File: 090D21AC-BD4D-4C9F-9376-ECA033586D55.png, suggested name: "08-vegetarien-bas_0_272A7924-FDA1-4814-86EF-BA56B9C26988.png"
+File: 1D3DF9AD-37B7-4AB9-B0E6-8FB635E90A68.png, suggested name: "07-vegetarien-haut_0_1911941D-4216-4B84-A89F-C1683535879F.png"
+File: CD4CEF44-612D-49B1-9BC5-0C13373243E7.png, suggested name: "06-chez-moi-bas_0_9E6CFB10-6AC4-41A2-B48B-167F7D5690A7.png"
+File: FB7238C1-3D7D-48E6-9FFE-1CE0F84A596D.png, suggested name: "05-chez-moi-haut_0_01F09010-E792-4314-854D-6C06F9EF66F1.png"
+File: 8379E7A3-6BD9-441F-9EC0-0EDA71D6C33B.png, suggested name: "04-analyse-bas_0_3E22EEDE-1119-4D03-AA30-080D1FDB3CD2.png"
+File: 9E4A6D1A-A4D4-42ED-8EBD-273C32958C64.png, suggested name: "03-analyse-haut_0_C9584445-5F1D-44BE-BB07-2C9EA54D7829.png"
+File: 294DCE49-ED9B-4DC2-9933-41036BCEDEC7.png, suggested name: "02-accueil-bas_0_138B2664-EF0B-4C9C-B44C-475FCD838F4C.png"
+File: 87DC5688-4BF6-4366-90FB-08E200C98E15.png, suggested name: "01-accueil-haut_0_990575C3-1CA2-4F5C-A913-05068164FFC7.png"
+
+Generated manifest file with attachment details: /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios26-iphone-17-en-US-en-clair-pages/pieces/manifest.json
