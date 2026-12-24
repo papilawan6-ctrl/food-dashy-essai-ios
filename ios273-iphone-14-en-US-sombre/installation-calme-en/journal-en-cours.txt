@@ -1,22 +1,3 @@
-    t =    39.75s Find the Application 'com.apple.mobilesafari'
-    t =    46.21s Requesting snapshot of accessibility hierarchy for app with pid 38983
-    t =    46.88s Requesting snapshot of accessibility hierarchy for app with pid 38983
-    t =    47.01s Find the Application 'com.apple.mobilesafari'
-    t =    47.94s Find the Application 'com.apple.mobilesafari'
-    t =    48.04s Requesting snapshot of accessibility hierarchy for app with pid 38983
-    t =    48.71s Requesting snapshot of accessibility hierarchy for app with pid 38983
-    t =    49.66s Find the Application 'com.apple.mobilesafari'
-    t =    49.76s Requesting snapshot of accessibility hierarchy for app with pid 38983
-    t =    50.39s Requesting snapshot of accessibility hierarchy for app with pid 38983
-NOTE [  51 s] en-voir-plus : « View More » dans Safari id=actionGroupCell type=75 x=282.3 y=700.7 l=82.0 h=134.3 milieu=323.3 ; visible sans glisser
-    t =    50.54s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (323.3, 767.9)
-    t =    50.54s     Find the Application 'com.apple.mobilesafari'
-    t =    50.61s     Check for interrupting elements affecting "Safari" Application
-    t =    50.69s     Synthesize event
-    t =    50.70s         Find the Application 'com.apple.mobilesafari'
-    t =    50.76s         Find the Application 'com.apple.mobilesafari'
-    t =    50.83s         Find the Application 'com.apple.mobilesafari'
-    t =    51.20s Find the Application 'com.apple.mobilesafari'
     t =    54.51s Requesting snapshot of accessibility hierarchy for app with pid 38983
     t =    55.67s Requesting snapshot of accessibility hierarchy for app with pid 38983
     t =    55.87s Find the Application 'com.apple.mobilesafari'
@@ -58,3 +39,22 @@ NOTE [ 108 s] OK S5 : icône « Food Dashy »
     t =   107.24s     Find the "Food Dashy" Icon
     t =   107.27s     Check for interrupting elements affecting "Food Dashy" Icon
     t =   107.35s     Synthesize event
+NOTE [ 129 s] fin 2026-12-24T18:44:10Z
+    t =   128.37s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' passed (128.606 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-24 18:44:11.018.
+	 Executed 1 test, with 0 failures (0 unexpected) in 128.606 (128.613) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-24 18:44:11.019.
+	 Executed 1 test, with 0 failures (0 unexpected) in 128.606 (128.614) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 18:44:11.020.
+	 Executed 1 test, with 0 failures (0 unexpected) in 128.606 (128.616) seconds
+2026-12-24 18:44:11.931 xcodebuild[40581:107782] [MT] IDETestOperationsObserverDebug: 138.132 elapsed -- Testing started completed.
+2026-12-24 18:44:11.931 xcodebuild[40581:107782] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 18:44:11.931 xcodebuild[40581:107782] [MT] IDETestOperationsObserverDebug: 138.132 sec, +138.132 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ios273-iphone-14-en-US-sombre/installation-calme-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
