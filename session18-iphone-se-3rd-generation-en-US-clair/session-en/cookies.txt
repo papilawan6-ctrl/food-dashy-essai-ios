@@ -19,3 +19,9 @@
 1798214023.01 GET /session.json | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=- js=1 app=- | manifest same-origin | https essai.example.com | iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15
 1798214023.34 GET /etat?qui=APP&quand=ouverture-1 | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=1 js=1 app=- | empty same-origin | https essai.example.com | iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15
 1798214023.80 NOTE APP ouverture-1 | serveur : lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=1 js=1 app=- | page : js=1 local=- idb=- caches=- | standalone=true | /session.html?app=1
+1798214046.27 GET /session.html?pose=3 | lax=2 strict=2 sansfin=2 __Host-hote=2 chemin=- js=2 app=- | document none | https essai.example.com | iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15
+1798214046.43 GET /session.json | lax=3 strict=3 sansfin=3 __Host-hote=3 chemin=- js=3 app=- | manifest same-origin | https essai.example.com | iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15
+1798214046.45 GET /etat?qui=SAFARI&quand=pose-3 | lax=3 strict=3 sansfin=3 __Host-hote=3 chemin=3 js=3 app=- | empty same-origin | https essai.example.com | iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15
+1798214046.70 NOTE SAFARI pose-3 | serveur : lax=3 strict=3 sansfin=3 __Host-hote=3 chemin=3 js=3 app=- | page : js=3 local=3 idb=3 caches=3 | standalone=false | /session.html?pose=3
+1798214059.58 GET /etat?qui=APP&quand=retour-1 | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=1 js=1 app=oui | empty same-origin | https essai.example.com | iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15
+1798214059.68 NOTE APP retour-1 | serveur : lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=1 js=1 app=oui | page : js=1 local=- idb=- caches=- | standalone=true | /session.html?app=1
