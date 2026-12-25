@@ -1,0 +1,12 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=751D53BD-2FF0-46A2-8CD6-374F52201E5F" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
+
+Writing result bundle at path:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/regions26-iphone-se-3rd-generation-en-GB-clair/installation-calme-en/resultat.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:751D53BD-2FF0-46A2-8CD6-374F52201E5F, OS:26.5, name:essai-regions26-iphone-se-3rd-generation-en-GB-clair }
+{ platform:iOS Simulator, arch:x86_64, id:751D53BD-2FF0-46A2-8CD6-374F52201E5F, OS:26.5, name:essai-regions26-iphone-se-3rd-generation-en-GB-clair }
+2026-12-25 00:16:50.809487+0000 EssaiUITests-Runner[27753:329037] [Default] Running tests...
+2026-12-25 00:16:50.889994+0000 EssaiUITests-Runner[27753:329446] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-25 00:16:50.933442+0000 EssaiUITests-Runner[27753:329446] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
