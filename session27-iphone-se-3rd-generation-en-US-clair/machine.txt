@@ -69,3 +69,15 @@
 feuille.pem: OK
 16:03:59 démarré, charge 189.45
 16:04:08 charge 189.45 0.00M  échange 0.00M   libre 65%
+ %CPU %MEM STAT COMM
+ 80.6  0.3 Rs   SIM /Applications/Passbook.app/PlugIns/PassbookLockedWidgetsExtension.appex/PassbookLockedWidgetsExtension
+ 44.2  0.4 Rs   /usr/libexec/mobileassetd
+ 36.3  0.5 Ss   SIM /usr/libexec/diagnosticd
+ 18.8  0.1 Ss   /usr/libexec/diagnosticd
+ 18.6  1.1 Rs   SIM /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+ 15.4  0.4 Rs   /System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/BackgroundShortcutRunner.xpc/Contents/MacOS/BackgroundShortcutRunn
+  6.9  7.7 Rs   SIM /System/Library/CoreServices/SpringBoard.app/SpringBoard
+  6.4  0.3 Ss   /sbin/launchd
+  5.1  0.4 S    /System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+  2.3  0.9 S    /usr/libexec/duetexpertd
+  2.0  2.8 Ss   SIM /usr/libexec/routined
