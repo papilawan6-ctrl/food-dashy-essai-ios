@@ -7,3 +7,22 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:232FD6B9-22C5-4ED8-B1F5-58D709A796E2, OS:26.5, name:essai-signe26-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:232FD6B9-22C5-4ED8-B1F5-58D709A796E2, OS:26.5, name:essai-signe26-iphone-se-3rd-generation-en-US-clair }
+2026-12-25 07:14:45.040550+0000 EssaiUITests-Runner[48532:132464] [Default] Running tests...
+2026-12-25 07:14:45.166853+0000 EssaiUITests-Runner[48532:133305] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-25 07:14:45.209916+0000 EssaiUITests-Runner[48532:133302] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+objc[48532]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1083bc310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 07:14:52.124.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 07:14:52.125.
+Test Suite 'EssaiUITests' started at 2026-12-25 07:14:52.125.
+Test Case '-[EssaiUITests.EssaiUITests testSigne]' started.
+    t =     0.00s Start Test at 2026-12-25 07:14:52.127
+    t =     1.14s Set Up
+    t =     1.15s Find the Application 'com.apple.springboard'
+NOTE [   2 s] SIGNE : iOS 26.5 ; écran 375 x 667
+    t =     1.44s Open com.apple.mobilesafari
+    t =     1.44s     Launch com.apple.mobilesafari
+    t =     2.76s         Setting up automation session
+    t =     3.63s         Wait for com.apple.mobilesafari to idle
+    t =    12.80s Opening default application for URL http://localhost:8123/signe.html
+    t =    12.96s     Wait for com.apple.mobilesafari to idle
