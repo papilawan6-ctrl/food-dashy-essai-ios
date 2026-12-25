@@ -1,0 +1,80 @@
+    t =    71.41s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =    72.34s Find the Application 'com.apple.mobilesafari'
+    t =    72.48s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =    73.35s Requesting snapshot of accessibility hierarchy for app with pid 40457
+NOTE [  74 s] en-voir-plus : « عرض المزيد » dans Safari id=actionGroupCell type=75 x=23.5 y=502.5 l=82.0 h=137.5 milieu=64.5 ; visible sans glisser
+    t =    73.49s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (64.5, 571.2)
+    t =    73.49s     Find the Application 'com.apple.mobilesafari'
+    t =    73.58s     Check for interrupting elements affecting "سفاري" Application
+    t =    73.68s     Synthesize event
+    t =    73.70s         Find the Application 'com.apple.mobilesafari'
+    t =    73.77s         Find the Application 'com.apple.mobilesafari'
+    t =    73.86s         Find the Application 'com.apple.mobilesafari'
+NOTE [  75 s] OK MOT en-voir-plus : l'iPhone affiche « عرض المزيد », le guide aussi
+    t =    74.23s Find the Application 'com.apple.mobilesafari'
+    t =    77.54s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =    78.81s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =    78.98s Find the Application 'com.apple.mobilesafari'
+    t =    80.01s Find the Application 'com.apple.mobilesafari'
+    t =    80.19s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =    81.19s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =    82.19s Find the Application 'com.apple.mobilesafari'
+    t =    82.37s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =    83.43s Requesting snapshot of accessibility hierarchy for app with pid 40457
+NOTE [  84 s] sur-ecran : « إضافة إلى الصفحة الرئيسية » dans Safari id=actionGroupCell type=75 x=16.0 y=609.5 l=343.0 h=54.5 milieu=187.5 ; visible sans glisser
+    t =    83.62s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 636.8)
+    t =    83.62s     Find the Application 'com.apple.mobilesafari'
+    t =    83.72s     Check for interrupting elements affecting "سفاري" Application
+    t =    83.83s     Synthesize event
+    t =    83.85s         Find the Application 'com.apple.mobilesafari'
+    t =    83.93s         Find the Application 'com.apple.mobilesafari'
+    t =    84.02s         Find the Application 'com.apple.mobilesafari'
+NOTE [  85 s] OK MOT sur-ecran : l'iPhone affiche « إضافة إلى الصفحة الرئيسية », le guide aussi
+    t =   109.89s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =   111.21s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =   111.46s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =   112.87s Requesting snapshot of accessibility hierarchy for app with pid 40457
+NOTE [ 113 s] titre de la fenêtre : « إضافة إلى الصفحة الرئيسية » x=16.0 y=609.5 l=343.0 h=54.5 milieu=187.5
+NOTE [ 113 s] OK MOT app-web : l'iPhone affiche « فتح كتطبيق ويب », le guide aussi
+    t =   113.15s Find the Application 'com.apple.mobilesafari'
+    t =   114.31s Find the Application 'com.apple.mobilesafari'
+    t =   114.46s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =   115.93s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =   117.04s Find the Application 'com.apple.mobilesafari'
+NOTE [ 118 s] ajouter : « إضافة » dans Safari id=AddToHomeScreenAddButton type=9 x=20.0 y=40.0 l=66.0 h=36.0 milieu=53.0 ; visible sans glisser
+    t =   117.20s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (53.0, 58.0)
+    t =   117.20s     Find the Application 'com.apple.mobilesafari'
+    t =   117.34s     Check for interrupting elements affecting "سفاري" Application
+    t =   117.49s     Synthesize event
+    t =   117.51s         Find the Application 'com.apple.mobilesafari'
+    t =   117.63s         Find the Application 'com.apple.mobilesafari'
+    t =   117.75s         Find the Application 'com.apple.mobilesafari'
+NOTE [ 119 s] OK MOT ajouter : l'iPhone affiche « إضافة », le guide aussi
+    t =   126.37s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =   127.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =   127.41s         Checking existence of `"Food Dashy" Icon`
+    t =   130.56s Find the "Food Dashy" Icon
+NOTE [ 131 s] OK S5 : icône « Food Dashy »
+    t =   130.59s Tap "Food Dashy" Icon
+    t =   130.59s     Find the "Food Dashy" Icon
+    t =   130.61s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =   130.66s     Synthesize event
+NOTE [ 152 s] fin 2026-12-25T01:35:48Z
+    t =   151.31s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' passed (151.648 seconds).
+Test Suite 'EssaiUITests' passed at ١٤٤٨-٠٧-١٦ ٠١:٣٥:٤٩.١٢٢.
+	 Executed 1 test, with 0 failures (0 unexpected) in 151.648 (151.680) seconds
+Test Suite 'EssaiUITests.xctest' passed at ١٤٤٨-٠٧-١٦ ٠١:٣٥:٤٩.١٢٣.
+	 Executed 1 test, with 0 failures (0 unexpected) in 151.648 (151.681) seconds
+Test Suite 'Selected tests' passed at ١٤٤٨-٠٧-١٦ ٠١:٣٥:٤٩.١٢٣.
+	 Executed 1 test, with 0 failures (0 unexpected) in 151.648 (151.684) seconds
+2026-12-25 01:35:50.272 xcodebuild[38821:109287] [MT] IDETestOperationsObserverDebug: 184.498 elapsed -- Testing started completed.
+2026-12-25 01:35:50.272 xcodebuild[38821:109287] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 01:35:50.272 xcodebuild[38821:109287] [MT] IDETestOperationsObserverDebug: 184.498 sec, +184.498 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ar27-iphone-se-3rd-generation-ar-SA-clair/installation-calme-ar/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
