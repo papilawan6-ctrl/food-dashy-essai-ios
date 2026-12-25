@@ -1,37 +1,3 @@
-NOTE [  57 s] HEURE 1798182293.09 feuille : ouverte
-    t =    57.02s Find the Application 'com.apple.mobilesafari'
-    t =    58.00s Find the Application 'com.apple.mobilesafari'
-    t =    58.19s Requesting snapshot of accessibility hierarchy for app with pid 45576
-    t =    59.32s Requesting snapshot of accessibility hierarchy for app with pid 45576
-    t =    60.29s Find the Application 'com.apple.mobilesafari'
-    t =    60.43s Requesting snapshot of accessibility hierarchy for app with pid 45576
-    t =    61.94s Requesting snapshot of accessibility hierarchy for app with pid 45576
-NOTE [  63 s] en-voir-plus : « View More » dans Safari id=actionGroupCell type=75 x=269.5 y=524.5 l=82.0 h=133.5 milieu=310.5 ; visible sans glisser
-    t =    62.09s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (310.5, 591.2)
-    t =    62.09s     Wait for com.apple.mobilesafari to idle
-    t =    62.09s     Find the Application 'com.apple.mobilesafari'
-    t =    62.17s     Check for interrupting elements affecting "Safari" Application
-    t =    62.25s     Synthesize event
-    t =    62.29s         Find the Application 'com.apple.mobilesafari'
-    t =    62.36s         Find the Application 'com.apple.mobilesafari'
-    t =    62.45s         Find the Application 'com.apple.mobilesafari'
-    t =    62.87s     Wait for com.apple.mobilesafari to idle
-    t =    62.89s Find the Application 'com.apple.mobilesafari'
-NOTE [  66 s] HEURE 1798182302.06 liste : ouverte
-NOTE [  66 s] HEURE 1798182302.07 sur-ecran : avant l'appui
-    t =    65.99s Find the Application 'com.apple.mobilesafari'
-    t =    67.14s Find the Application 'com.apple.mobilesafari'
-    t =    67.46s Requesting snapshot of accessibility hierarchy for app with pid 45576
-    t =    71.03s Requesting snapshot of accessibility hierarchy for app with pid 45576
-    t =    72.11s Find the Application 'com.apple.mobilesafari'
-    t =    72.43s Requesting snapshot of accessibility hierarchy for app with pid 45576
-    t =    74.61s Requesting snapshot of accessibility hierarchy for app with pid 45576
-NOTE [  75 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCell type=75 x=16.0 y=562.0 l=343.0 h=50.5 milieu=187.5 ; visible sans glisser
-    t =    74.88s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 587.2)
-    t =    74.88s     Wait for com.apple.mobilesafari to idle
-    t =    74.88s     Find the Application 'com.apple.mobilesafari'
-    t =    75.01s     Check for interrupting elements affecting "Safari" Application
-    t =    75.19s     Synthesize event
     t =    75.22s         Find the Application 'com.apple.mobilesafari'
     t =    75.37s         Find the Application 'com.apple.mobilesafari'
     t =    75.61s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +24,37 @@ NOTE [ 111 s] annuler : « Close » dans Safari id=header.closeButton type=9 x=3
     t =   112.17s     Wait for com.apple.mobilesafari to idle
 NOTE [ 113 s] HEURE 1798182348.25 annuler : après l'appui
     t =   120.35s Requesting snapshot of accessibility hierarchy for app with pid 45576
+    t =   133.70s Requesting snapshot of accessibility hierarchy for app with pid 45576
+    t =   136.65s Find the Application 'com.apple.mobilesafari'
+    t =   139.94s Ignoring failure to get hierarchy for remote element in process 45857 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 142 s] HEURE 1798182377.33 menu : appui
+    t =   141.26s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (114.7, 609.0)
+    t =   141.26s     Wait for com.apple.mobilesafari to idle
+    t =   141.26s     Find the Application 'com.apple.mobilesafari'
+    t =   142.21s Ignoring failure to get hierarchy for remote element in process 45857 (Error getting main window kAXErrorServerNotFound)
+    t =   142.34s     Check for interrupting elements affecting "Safari" Application
+    t =   142.36s         Wait for com.apple.springboard to idle
+    t =   142.45s     Open com.apple.mobilesafari
+    t =   142.45s         Activate com.apple.mobilesafari
+    t =   143.62s             Wait for com.apple.mobilesafari to idle
+    t =   143.67s     Synthesize event
+    t =   143.68s         Find the Application 'com.apple.mobilesafari'
+    t =   143.72s         Find the Application 'com.apple.mobilesafari'
+    t =   143.76s         Find the Application 'com.apple.mobilesafari'
+    t =   144.09s     Wait for com.apple.mobilesafari to idle
+NOTE [ 149 s] HEURE 1798182384.87 menu : ouvert
+    t =   148.80s Find the Application 'com.apple.mobilesafari'
+    t =   149.71s Find the Application 'com.apple.mobilesafari'
+    t =   149.82s Requesting snapshot of accessibility hierarchy for app with pid 45576
+    t =   150.51s Requesting snapshot of accessibility hierarchy for app with pid 45576
+NOTE [ 151 s] partager : « Share » dans Safari id=ShareButton type=9 x=90.0 y=186.0 l=250.0 h=42.0 milieu=215.0 ; visible sans glisser
+    t =   150.63s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (215.0, 207.0)
+    t =   150.63s     Wait for com.apple.mobilesafari to idle
+    t =   150.64s     Find the Application 'com.apple.mobilesafari'
+    t =   150.71s     Check for interrupting elements affecting "Safari" Application
+    t =   150.80s     Synthesize event
+    t =   150.81s         Find the Application 'com.apple.mobilesafari'
+    t =   150.87s         Find the Application 'com.apple.mobilesafari'
+    t =   150.92s         Find the Application 'com.apple.mobilesafari'
+    t =   151.28s     Wait for com.apple.mobilesafari to idle
+    t =   153.02s Find the Application 'com.apple.mobilesafari'
