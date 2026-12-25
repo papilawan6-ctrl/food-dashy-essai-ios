@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Session</title>
+<link rel="manifest" href="session.json"><link rel="apple-touch-icon" href="icone.png"><meta name="apple-mobile-web-app-title" content="Session">
+<style>body{font:15px/1.45 system-ui;background:#fff8f3;color:#1c1917;margin:0;padding:60px 16px;min-height:120vh}pre{white-space:pre-wrap;font:13px/1.5 ui-monospace,monospace}</style>
+<h2>Session</h2><pre id="vu"></pre><button id="fin">...</button>
+<script>
+// Page d'essai du robot : que reçoit l'app installée de ce que Safari savait ? Le serveur du Mac pose des cookies numérotés (labo/serveur-session.py).
+// Le numéro lu dans l'app dit QUAND l'iPhone les a copiés. Aucune donnée, aucun compte, aucun autre site.
+const params=new URLSearchParams(location.search),pose=params.get("pose"),app=navigator.standalone===true||matchMedia("(display-mode: standalone)").matches;
+const base=()=>new Promise(ok=>{let r;try{r=indexedDB.open("session",1)}catch(e){return ok(null)}r.onupgradeneeded=()=>r.result.createObjectStore("s");r.onsuccess=()=>ok(r.result);r.onerror=()=>ok(null)});
+const lis=async()=>{const b=await base();if(!b)return "refus";return new Promise(ok=>{const q=b.transaction("s").objectStore("s").get("n");q.onsuccess=()=>ok(q.result??"-");q.onerror=()=>ok("erreur")})};
+const ecris=async v=>{const b=await base();if(!b)return;await new Promise(ok=>{const t=b.transaction("s","readwrite");t.objectStore("s").put(v,"n");t.oncomplete=ok;t.onerror=ok})};
+const cache=async v=>{if(!self.caches)return "absent";const c=await caches.open("session");if(v)return c.put("/n",new Response(v));const r=await c.match("/n");return r?r.text():"-"};
+const biscuit=n=>(document.cookie.split("; ").find(c=>c.startsWith(n+"="))||"").split("=")[1]||"-";
+async function releve(quand){
+  let recu="?";try{recu=await (await fetch(`/etat?qui=${app?"APP":"SAFARI"}&quand=${quand}`,{cache:"no-store"})).text()}catch(e){recu="panne "+e.message}
+  const ligne=`${app?"APP":"SAFARI"} ${quand} | serveur : ${recu} | page : js=${biscuit("js")} local=${localStorage.getItem("n")??"-"} idb=${await lis()} caches=${await cache()} | standalone=${navigator.standalone} | ${location.pathname}${location.search}`;
+  document.getElementById("vu").textContent+=ligne.replaceAll(" | ","\n")+"\n\n";
+  await fetch("/note",{method:"POST",body:ligne,keepalive:true}).catch(()=>{});
+}
+(async()=>{
+  if(app){localStorage.setItem("ouvertures",String(1+Number(localStorage.getItem("ouvertures")||0)));await releve("ouverture-"+localStorage.getItem("ouvertures"));document.getElementById("fin").textContent="APP PRETE"}
+  else if(pose){const s=location.protocol==="https:"?"; Secure":"";document.cookie=`js=${pose}; Path=/; Max-Age=86400; SameSite=Lax${s}`;localStorage.setItem("n",pose);await ecris(pose);await cache(pose);await releve("pose-"+pose);document.getElementById("fin").textContent="LABO PRET "+pose}
+  let retours=0;document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&app)releve("retour-"+(++retours))});
+})();
+</script></html>

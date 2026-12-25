@@ -435,6 +435,11 @@ final class EssaiUITests: XCTestCase {
                 ouverte = cherche(surEcran, .telephone, attente: 14) != nil
             }
             attends(2.5); heure("liste : ouverte")
+        } else if cherche(surEcran, .telephone, attente: 12) == nil {
+            for _ in 0..<3 where cherche(surEcran, .telephone, attente: 3) == nil {
+                let bas = safari.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.85)), haut = safari.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.45))
+                bas.press(forDuration: 0.05, thenDragTo: haut); attends(2)
+            }
         }
         heure("sur-ecran : avant l'appui")
         guard touche("sur-ecran", surEcran, .telephone) else { return false }
@@ -457,6 +462,48 @@ final class EssaiUITests: XCTestCase {
         guard ouvreLaFenetre(version) else { return }
         heure("ajouter : avant l'appui"); _ = touche("ajouter", ajouter, .telephone, attente: 30, voisin: false); heure("ajouter : après l'appui")
         attends(12); garde("apres-ajouter")
+    }
+
+    // ── Session : que reçoit l'app installée de ce que Safari savait ? (lot INSTALL-SESSION). labo/session.html, servie en https par
+    // labo/serveur-session.py, pose des cookies numérotés et note ce que l'app reçoit. Le numéro dit QUAND l'iPhone les a copiés :
+    // 1 posé avant « Add », 2 après « Add » mais avant la première ouverture, 3 après elle. Tout est dans cookies.txt.
+    func testSession() {
+        ecran = bureau.frame
+        let version = Int(UIDevice.current.systemVersion.split(separator: ".")[0]) ?? 0
+        note("SESSION : iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height))")
+        defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
+        var base = "https://localhost:8443"
+        func pose(_ n: Int) -> Bool {
+            if safari.state != .runningForeground { safari.activate(); attends(3) }
+            XCUIDevice.shared.system.open(URL(string: "\(base)/session.html?pose=\(n)")!); attends(8)
+            let lue = cherche(["LABO PRET \(n)"], .page, attente: 70) != nil
+            heure("pose \(n) : \(lue ? "page lue" : "PAGE ABSENTE") (\(base))"); garde("safari-\(n)", arbre: lue ? [] : [safari])
+            return lue
+        }
+        func lance(_ n: Int) -> Bool {
+            XCUIDevice.shared.press(.home); attends(3)
+            let icone = bureau.icons["Session"].firstMatch
+            guard icone.waitForExistence(timeout: 60) else { note("NON : icône « Session » absente (\(n))"); garde("icone-absente-\(n)"); return false }
+            heure("ouverture \(n) : appui sur l'icône"); icone.tap(); attends(22); garde("app-\(n)")
+            return true
+        }
+        if !pose(1) {
+            base = "http://localhost:8123"; note("https refusé : essai en http, sans « Secure »")
+            guard pose(1) else { return }
+        }
+        fermeLaBulle(); attends(2)
+        guard ouvreLaFenetre(version) else { return }
+        garde("fenetre", arbre: [safari])
+        heure("ajouter : avant l'appui")
+        guard touche("ajouter", ajouter, .telephone, attente: 40, voisin: false) else { return }
+        heure("ajouter : après l'appui"); attends(12); garde("apres-ajouter")
+        _ = pose(2); guard lance(1) else { return }
+        _ = pose(3); _ = lance(2)
+        // Arrêtée pour de bon, puis rouverte : l'app garde-t-elle ses propres cookies ?
+        let app = XCUIApplication(bundleIdentifier: "com.apple.webapp")
+        note("programme de l'app installée : état \(app.state.rawValue)")
+        if app.state != .notRunning && app.state != .unknown { app.terminate(); attends(3); heure("app arrêtée"); _ = lance(3) }
+        _ = pose(4)
     }
 
     // ── S8 et S9 : les champs de moins de 16 points, et le téléphone couché ──
