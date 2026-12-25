@@ -1,42 +1,3 @@
-    t =    27.02s         Find the Application 'com.apple.mobilesafari'
-    t =    27.06s         Find the Application 'com.apple.mobilesafari'
-    t =    27.12s         Find the Application 'com.apple.mobilesafari'
-    t =    27.50s     Wait for com.apple.mobilesafari to idle
-NOTE [  28 s] HEURE 1798209287.65 sur-ecran : après l'appui
-NOTE [  53 s] HEURE 1798209312.66 fenetre : 25 secondes passées
-    t =    52.94s Requesting snapshot of accessibility hierarchy for app with pid 31044
-    t =    53.64s Requesting snapshot of accessibility hierarchy for app with pid 31044
-NOTE [  54 s] HEURE 1798209313.56 ajouter : avant l'appui
-    t =    53.79s Find the Application 'com.apple.mobilesafari'
-    t =    54.74s Find the Application 'com.apple.mobilesafari'
-    t =    54.85s Requesting snapshot of accessibility hierarchy for app with pid 31044
-    t =    55.41s Requesting snapshot of accessibility hierarchy for app with pid 31044
-NOTE [  56 s] ajouter : « Add » dans Safari id= type=9 x=327.0 y=46.0 l=40.0 h=44.0 milieu=347.0 ; visible sans glisser
-    t =    55.55s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (347.0, 68.0)
-    t =    55.55s     Wait for com.apple.mobilesafari to idle
-    t =    55.56s     Find the Application 'com.apple.mobilesafari'
-    t =    55.66s     Check for interrupting elements affecting "Safari" Application
-    t =    55.77s     Synthesize event
-    t =    55.79s         Find the Application 'com.apple.mobilesafari'
-    t =    55.89s         Find the Application 'com.apple.mobilesafari'
-    t =    55.99s         Find the Application 'com.apple.mobilesafari'
-    t =    56.51s     Wait for com.apple.mobilesafari to idle
-NOTE [  58 s] HEURE 1798209317.18 ajouter : après l'appui
-    t =    69.54s Open com.apple.mobilesafari
-    t =    69.54s     Activate com.apple.mobilesafari
-    t =    69.84s         Wait for com.apple.mobilesafari to idle
-    t =    72.85s Opening default application for URL https://localhost:8443/session.html?pose=2
-    t =    72.90s     Wait for com.apple.mobilesafari to idle
-    t =    80.97s Find the Application 'com.apple.mobilesafari'
-NOTE [  81 s] HEURE 1798209340.81 pose 2 : page lue (https://localhost:8443)
-    t =    81.10s Pressing Home button
-    t =    84.58s Waiting 60.0s for "Session" Icon to exist
-    t =    85.58s     Checking `Expect predicate `existsNoRetry == 1` for object "Session" Icon`
-    t =    85.59s         Checking existence of `"Session" Icon`
-NOTE [  86 s] HEURE 1798209345.43 ouverture 1 : appui sur l'icône
-    t =    85.66s Tap "Session" Icon
-    t =    85.66s     Wait for com.apple.springboard to idle
-    t =    85.66s     Find the "Session" Icon
     t =    85.73s     Check for interrupting elements affecting "Session" Icon
     t =    85.76s     Synthesize event
     t =    86.07s     Wait for com.apple.springboard to idle
@@ -58,3 +19,42 @@ NOTE [ 124 s] HEURE 1798209384.14 ouverture 2 : appui sur l'icône
     t =   124.40s     Check for interrupting elements affecting "Session" Icon
     t =   124.43s     Synthesize event
     t =   124.71s     Wait for com.apple.springboard to idle
+NOTE [ 147 s] programme de l'app installée : état 4
+    t =   146.96s Terminate com.apple.webapp:36406
+NOTE [ 151 s] HEURE 1798209410.75 app arrêtée
+    t =   150.98s Pressing Home button
+    t =   154.48s Waiting 60.0s for "Session" Icon to exist
+    t =   155.49s     Checking `Expect predicate `existsNoRetry == 1` for object "Session" Icon`
+    t =   155.49s         Checking existence of `"Session" Icon`
+NOTE [ 156 s] HEURE 1798209415.30 ouverture 3 : appui sur l'icône
+    t =   155.53s Tap "Session" Icon
+    t =   155.53s     Wait for com.apple.springboard to idle
+    t =   155.54s     Find the "Session" Icon
+    t =   155.57s     Check for interrupting elements affecting "Session" Icon
+    t =   155.68s     Synthesize event
+    t =   155.69s         Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+    t =   155.69s         Requesting snapshot of accessibility hierarchy for app with pid 25272
+    t =   156.79s     Retrying `Tap "Session" Icon` (attempt #2)
+    t =   156.79s         Wait for com.apple.springboard to idle
+    t =   156.80s         Find the "Session" Icon
+    t =   156.85s         Check for interrupting elements affecting "Session" Icon
+    t =   156.89s         Synthesize event
+    t =   156.89s             Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+    t =   156.89s             Requesting snapshot of accessibility hierarchy for app with pid 25272
+    t =   157.97s     Retrying `Tap "Session" Icon` (attempt #3)
+    t =   157.97s         Wait for com.apple.springboard to idle
+    t =   157.97s         Find the "Session" Icon
+    t =   158.01s         Check for interrupting elements affecting "Session" Icon
+    t =   158.04s         Synthesize event
+    t =   158.04s             Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+    t =   158.05s             Requesting snapshot of accessibility hierarchy for app with pid 25272
+    t =   158.11s Requesting snapshot of accessibility hierarchy for app with pid 25272
+/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/EssaiUITests/EssaiUITests.swift:487: error: -[EssaiUITests.EssaiUITests testSession] : Failed to not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+    t =   158.27s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testSession]' failed (158.520 seconds).
+Test Suite 'EssaiUITests' failed at 2026-12-25 14:36:58.291.
+	 Executed 1 test, with 1 failure (0 unexpected) in 158.520 (158.520) seconds
+Test Suite 'EssaiUITests.xctest' failed at 2026-12-25 14:36:58.292.
+	 Executed 1 test, with 1 failure (0 unexpected) in 158.520 (158.520) seconds
+Test Suite 'Selected tests' failed at 2026-12-25 14:36:58.292.
+	 Executed 1 test, with 1 failure (0 unexpected) in 158.520 (158.522) seconds
