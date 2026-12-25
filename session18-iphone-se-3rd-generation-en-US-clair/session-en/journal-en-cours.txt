@@ -1,0 +1,3 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=5EB11578-BF66-4654-82ED-584A39E975D4" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
+
