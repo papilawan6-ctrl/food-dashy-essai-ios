@@ -18,3 +18,12 @@ NOTE [   2 s] SESSION : iOS 27.2 ; écran 375 x 667
     t =     1.49s Open com.apple.mobilesafari
     t =     1.49s     Launch com.apple.mobilesafari
     t =     1.84s         Setting up automation session
+    t =     7.61s         Wait for com.apple.mobilesafari to idle
+    t =    16.40s Opening default application for URL https://essai.example.com/session.html?pose=1
+    t =    17.59s     Wait for com.apple.mobilesafari to idle
+    t =    25.63s Find the Application 'com.apple.mobilesafari'
+    t =    26.88s Find the Application 'com.apple.mobilesafari'
+    t =    28.02s Find the Application 'com.apple.mobilesafari'
+    t =    29.10s Find the Application 'com.apple.mobilesafari'
+NOTE [  29 s] HEURE 1798214952.02 pose 1 : page lue (https://essai.example.com)
+    t =    29.29s Find the Application 'com.apple.mobilesafari'
