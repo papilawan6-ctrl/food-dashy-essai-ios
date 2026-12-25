@@ -1,18 +1,3 @@
-Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=EA96C8DB-9CB6-4E34-9B93-0C7CE15C5288" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/session26-iphone-se-3rd-generation-en-US-clair/session-en/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:EA96C8DB-9CB6-4E34-9B93-0C7CE15C5288, OS:26.5, name:essai-session26-iphone-se-3rd-generation-en-US-clair }
-{ platform:iOS Simulator, arch:x86_64, id:EA96C8DB-9CB6-4E34-9B93-0C7CE15C5288, OS:26.5, name:essai-session26-iphone-se-3rd-generation-en-US-clair }
-2026-12-25 18:02:54.876586+0000 EssaiUITests-Runner[40083:111051] [Default] Running tests...
-objc[40083]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108f4c310) 
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-25 18:03:02.797.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-25 18:03:02.798.
-Test Suite 'EssaiUITests' started at 2026-12-25 18:03:02.798.
 Test Case '-[EssaiUITests.EssaiUITests testSession]' started.
     t =     0.00s Start Test at 2026-12-25 18:03:02.799
     t =     0.94s Set Up
@@ -52,3 +37,24 @@ NOTE [   1 s] SESSION : iOS 26.5 ; écran 375 x 667
     t =    48.10s Find the Application 'com.apple.mobilesafari'
     t =    49.17s Find the Application 'com.apple.mobilesafari'
     t =    50.23s Find the Application 'com.apple.mobilesafari'
+    t =    51.28s Find the Application 'com.apple.mobilesafari'
+    t =    52.35s Find the Application 'com.apple.mobilesafari'
+    t =    53.41s Find the Application 'com.apple.mobilesafari'
+    t =    54.47s Find the Application 'com.apple.mobilesafari'
+    t =    55.52s Find the Application 'com.apple.mobilesafari'
+    t =    56.59s Find the Application 'com.apple.mobilesafari'
+    t =    57.64s Find the Application 'com.apple.mobilesafari'
+    t =    58.71s Find the Application 'com.apple.mobilesafari'
+    t =    59.81s Find the Application 'com.apple.mobilesafari'
+    t =    60.86s Find the Application 'com.apple.mobilesafari'
+    t =    61.92s Find the Application 'com.apple.mobilesafari'
+    t =    62.97s Find the Application 'com.apple.mobilesafari'
+    t =    64.03s Find the Application 'com.apple.mobilesafari'
+    t =    65.09s Find the Application 'com.apple.mobilesafari'
+    t =    66.16s Find the Application 'com.apple.mobilesafari'
+    t =    67.22s Find the Application 'com.apple.mobilesafari'
+    t =    68.29s Find the Application 'com.apple.mobilesafari'
+    t =    69.34s Find the Application 'com.apple.mobilesafari'
+    t =    70.40s Find the Application 'com.apple.mobilesafari'
+    t =    71.45s Find the Application 'com.apple.mobilesafari'
+    t =    72.52s Find the Application 'com.apple.mobilesafari'
