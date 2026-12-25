@@ -1,8 +1,3 @@
-    t =   132.80s     Wait for com.apple.mobilesafari to idle
-    t =   132.80s Find the Application 'com.apple.mobilesafari'
-NOTE [ 136 s] HEURE 1798221918.48 liste : ouverte
-NOTE [ 136 s] HEURE 1798221918.48 sur-ecran : avant l'appui
-    t =   135.69s Find the Application 'com.apple.mobilesafari'
     t =   136.65s Find the Application 'com.apple.mobilesafari'
     t =   136.83s Requesting snapshot of accessibility hierarchy for app with pid 40519
     t =   137.90s Requesting snapshot of accessibility hierarchy for app with pid 40519
@@ -58,3 +53,8 @@ NOTE [ 207 s] HEURE 1798221989.54 ouverture 1 : appui sur l'icône
     t =   206.84s     Check for interrupting elements affecting "Session" Icon
     t =   206.95s     Synthesize event
     t =   208.17s     Wait for com.apple.springboard to idle
+    t =   230.32s Open com.apple.mobilesafari
+    t =   230.32s     Activate com.apple.mobilesafari
+    t =   230.46s         Wait for com.apple.mobilesafari to idle
+    t =   233.87s Opening default application for URL https://localhost:8443/session.html?pose=3
+    t =   233.92s     Wait for com.apple.mobilesafari to idle

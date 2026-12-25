@@ -24,3 +24,7 @@
 1798221996.67 GET /session.json | lax=- strict=- sansfin=- __Host-hote=- chemin=- js=- app=- | manifest same-origin | https localhost:8443 | iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15
 1798221997.41 GET /etat?qui=APP&quand=ouverture-1 | lax=- strict=- sansfin=- __Host-hote=- chemin=- js=- app=- | empty same-origin | https localhost:8443 | iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15
 1798221997.82 NOTE APP ouverture-1 | serveur : lax=- strict=- sansfin=- __Host-hote=- chemin=- js=- app=- | page : js=- local=- idb=- caches=- | standalone=true | /session.html?app=1
+1798222017.40 GET /session.html?pose=3 | lax=2 strict=2 sansfin=2 __Host-hote=2 chemin=- js=2 app=- | document none | https localhost:8443 | iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15
+1798222017.66 GET /session.json | lax=3 strict=3 sansfin=3 __Host-hote=3 chemin=- js=3 app=- | manifest same-origin | https localhost:8443 | iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15
+1798222017.69 GET /etat?qui=SAFARI&quand=pose-3 | lax=3 strict=3 sansfin=3 __Host-hote=3 chemin=3 js=3 app=- | empty same-origin | https localhost:8443 | iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15
+1798222018.14 NOTE SAFARI pose-3 | serveur : lax=3 strict=3 sansfin=3 __Host-hote=3 chemin=3 js=3 app=- | page : js=3 local=3 idb=3 caches=3 | standalone=false | /session.html?pose=3
