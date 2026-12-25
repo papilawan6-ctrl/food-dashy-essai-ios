@@ -4,3 +4,20 @@ Command line invocation:
 Writing result bundle at path:
 	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/session27-iphone-se-3rd-generation-en-US-clair/session-en/resultat.xcresult
 
+2026-12-25 14:37:44.799688+0000 EssaiUITests-Runner[47000:125708] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 14:37:53.805.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 14:37:53.806.
+Test Suite 'EssaiUITests' started at 2026-12-25 14:37:53.806.
+Test Case '-[EssaiUITests.EssaiUITests testSession]' started.
+    t =     0.07s Start Test at 2026-12-25 14:37:53.875
+objc[47000]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.d45CHB/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Access
+    t =     1.16s Set Up
+    t =     1.16s Find the Application 'com.apple.springboard'
+NOTE [   2 s] SESSION : iOS 27.2 ; écran 375 x 667
+    t =     1.87s Open com.apple.mobilesafari
+    t =     1.87s     Launch com.apple.mobilesafari
+    t =     2.26s         Setting up automation session
+    t =     6.75s         Wait for com.apple.mobilesafari to idle
+    t =    15.73s Opening default application for URL https://localhost:8443/session.html?pose=1
+    t =    15.89s     Wait for com.apple.mobilesafari to idle
