@@ -1,27 +1,3 @@
-NOTE [  34 s] bouton du bas : « Mostrar marcadores » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
-NOTE [  34 s] bouton du bas : « actualizar » id=ReloadButton x=322.0 y=588.0 l=18.0 h=20.0 milieu=331.0
-NOTE [  34 s] bouton du bas : « Pestañas » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
-NOTE [  34 s] OK S3 : flèche à x=187.5, bouton « Compartir » à x=187.5, écart 0.0 points (6 au plus)
-    t =    33.82s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
-    t =    33.82s     Find the Application 'com.apple.mobilesafari'
-    t =    33.84s     Check for interrupting elements affecting "Safari" Application
-    t =    33.87s     Synthesize event
-    t =    33.91s         Find the Application 'com.apple.mobilesafari'
-    t =    33.94s         Find the Application 'com.apple.mobilesafari'
-    t =    33.97s         Find the Application 'com.apple.mobilesafari'
-    t =    36.85s Requesting snapshot of accessibility hierarchy for app with pid 61061
-    t =    37.57s Requesting snapshot of accessibility hierarchy for app with pid 61061
-    t =    37.71s Find the Application 'com.apple.mobilesafari'
-    t =    37.83s Find the Application 'com.apple.mobilesafari'
-    t =    38.77s Find the Application 'com.apple.mobilesafari'
-    t =    38.87s Requesting snapshot of accessibility hierarchy for app with pid 61061
-    t =    39.46s Requesting snapshot of accessibility hierarchy for app with pid 61061
-    t =    39.61s Press Application 'com.apple.mobilesafari'[0.50, 0.85] for 0.1 seconds, then drag to Application 'com.apple.mobilesafari'[0.50, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
-    t =    39.61s     Find the Application 'com.apple.mobilesafari'
-    t =    39.66s     Check for interrupting elements affecting "Safari" Application
-    t =    39.73s     Synthesize event
-    t =    39.79s         Find the Application 'com.apple.mobilesafari'
-    t =    39.85s         Find the Application 'com.apple.mobilesafari'
     t =    39.89s         Find the Application 'com.apple.mobilesafari'
     t =    39.94s         Find the Application 'com.apple.mobilesafari'
     t =    39.99s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +34,27 @@ NOTE [  74 s] OK MOT ajouter : l'iPhone affiche « Agregar », le guide aussi
     t =    82.12s Waiting 60.0s for "Food Dashy" Icon to exist
     t =    83.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
     t =    83.15s         Checking existence of `"Food Dashy" Icon`
+    t =    86.33s Find the "Food Dashy" Icon
+NOTE [  86 s] OK S5 : icône « Food Dashy »
+    t =    86.38s Tap "Food Dashy" Icon
+    t =    86.38s     Find the "Food Dashy" Icon
+    t =    86.44s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =    86.48s     Synthesize event
+NOTE [ 107 s] fin 2026-12-25T00:25:06Z
+    t =   106.89s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' passed (107.116 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-25 00:25:06.915.
+	 Executed 1 test, with 0 failures (0 unexpected) in 107.116 (107.117) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-25 00:25:06.916.
+	 Executed 1 test, with 0 failures (0 unexpected) in 107.116 (107.119) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 00:25:06.917.
+	 Executed 1 test, with 0 failures (0 unexpected) in 107.116 (107.121) seconds
+2026-12-25 00:25:08.264 xcodebuild[59865:156791] [MT] IDETestOperationsObserverDebug: 127.025 elapsed -- Testing started completed.
+2026-12-25 00:25:08.265 xcodebuild[59865:156791] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 00:25:08.266 xcodebuild[59865:156791] [MT] IDETestOperationsObserverDebug: 127.026 sec, +127.026 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/reste16b-iphone-se-3rd-generation-es-419-clair/installation-calme-es/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
