@@ -44,3 +44,17 @@
 00:08:46 installation-calme:fr : départ, charge 36.68
 00:11:27 installation-calme:fr : code du test 137, charge 8.75
 00:11:27 installation-calme:fr : le programme de test n'a pas commencé (lancement 1), simulateur redémarré
+00:12:21 démarré, charge 141.59
+00:12:21 charge 141.59 0.00M  échange 0.00M   libre 55%
+ %CPU %MEM STAT COMM
+ 19.2  0.3 R<   /var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/provjobd2086221711
+ 17.8  1.0 Ss   SIM /usr/libexec/diagnosticd
+ 13.2  0.1 Ss   /usr/libexec/diagnosticd
+  9.9  0.6 Rs   SIM /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+  7.3  0.1 Ss   /usr/libexec/diskarbitrationd
+  6.9  0.3 Ss   /usr/libexec/diskimagesiod
+  5.0  0.2 Ss   /sbin/launchd
+  4.7  0.1 S    (diskutil)
+  3.5  0.2 Ss   /usr/libexec/diskimagesiod
+  3.0  0.1 Ss   /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+  2.7  0.3 Ss   /usr/libexec/diskimagesiod
