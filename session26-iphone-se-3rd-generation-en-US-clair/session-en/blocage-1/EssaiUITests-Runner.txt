@@ -1,0 +1,260 @@
+
+Analysis of sampling EssaiUITests-Runner (pid 38083) every 1 millisecond
+Process:         EssaiUITests-Runner [38083]
+Path:            /Users/USER/Library/Developer/CoreSimulator/Devices/AC6DC343-9DDA-4093-A69D-5671BA52932F/data/Containers/Bundle/Application/0C7AE725-620D-4023-9F04-290467228ABE/EssaiUITests-Runner.app/EssaiUITests-Runne
+Load Address:    0x100464000
+Identifier:      com.fooddashy.essai.tests.xctrunner
+Version:         1.0 (1)
+Code Type:       ARM64
+Platform:        iOS Simulator
+Parent Process:  launchd_sim [30369]
+Target Type:     live task
+
+Date/Time:       2026-12-25 19:31:15.618 +0000
+Launch Time:     2026-12-25 19:28:27.663 +0000
+OS Version:      macOS 26.7.3 (25G342)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+
+Physical footprint:         42.6M
+Physical footprint (peak):  42.7M
+Idle exit:                  untracked
+----
+
+Call graph:
+    534 Thread_103231   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 534 start  (in dyld) + 6992  [0x1007604e4]
+    +   534 start_sim  (in dyld_sim) + 20  [0x1005cb0e4]
+    +     534 main  (in EssaiUITests-Runner) + 176  [0x100466324]
+    +       534 UIApplicationMain  (in UIKitCore) + 120  [0x186b9f910]
+    +         534 -[UIApplication _run]  (in UIKitCore) + 776  [0x1864a54cc]
+    +           534 GSEventRunModal  (in GraphicsServices) + 116  [0x1933599c0]
+    +             534 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 496  [0x18041c904]
+    +               534 __CFRunLoopRun  (in CoreFoundation) + 744  [0x1804217f8]
+    +                 534 __CFRunLoopDoBlocks  (in CoreFoundation) + 340  [0x1804224b4]
+    +                   534 __CFRUNLOOP_IS_CALLING_OUT_TO_A_BLOCK__  (in CoreFoundation) + 20  [0x180422d28]
+    +                     534 __46-[_XCTRunnerAppDelegate runTestsInBackground:]_block_invoke  (in EssaiUITests-Runner) + 12  [0x100465dd0]
+    +                       534 _XCTRunnerRunTests  (in EssaiUITests-Runner) + 432  [0x100465f80]
+    +                         534 _XCTestMain  (in XCTestCore) + 116  [0x1014ec3fc]
+    +                           534 -[XCTestDriver _runTests]  (in XCTestCore) + 1124  [0x1014ea50c]
+    +                             534 -[XCTestObservationCenter _observeTestExecutionForTestBundle:inBlock:]  (in XCTestCore) + 96  [0x1014fbd08]
+    +                               534 __25-[XCTestDriver _runTests]_block_invoke.289  (in XCTestCore) + 52  [0x1014eab2c]
+    +                                 534 -[XCTExecutionWorker runWithError:]  (in XCTestCore) + 76  [0x1014ecc28]
+    +                                   534 __72-[XCTExecutionWorker enqueueTestIdentifiersToRun:testIdentifiersToSkip:]_block_invoke  (in XCTestCore) + 120  [0x1014ec73c]
+    +                                     534 XCTAsyncEnumerateWithWaiter  (in XCTestCore) + 480  [0x1014ec96c]
+    +                                       534 __XCTAsyncEnumerate_block_invoke.100  (in XCTestCore) + 52  [0x1014edb48]
+    +                                         534 __XCTAsyncEnumerateWithWaiter_block_invoke  (in XCTestCore) + 212  [0x1014ed9b4]
+    +                                           534 __72-[XCTExecutionWorker enqueueTestIdentifiersToRun:testIdentifiersToSkip:]_block_invoke_2  (in XCTestCore) + 128  [0x1014ecaf4]
+    +                                             534 -[XCTTestRunSession executeTestsWithIdentifiers:skippingTestsWithIdentifiers:completion:]  (in XCTestCore) + 296  [0x1014f67a8]
+    +                                               534 +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x1014973e8]
+    +                                                 534 +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x1014974e0]
+    +                                                   534 __89-[XCTTestRunSession executeTestsWithIdentifiers:skippingTestsWithIdentifiers:completion:]_block_invoke  (in XCTestCore) + 96  [0x1014f68f8]
+    +                                                     534 -[XCTest runTest]  (in XCTestCore) + 44  [0x1014cb6a0]
+    +                                                       534 -[XCTestSuite performTest:]  (in XCTestCore) + 208  [0x1014d9fc8]
+    +                                                         534 -[XCTestSuite _performProtectedSectionForTest:testSection:]  (in XCTestCore) + 140  [0x1014d9a90]
+    +                                                           534 +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x1014973e8]
+    +                                                             534 +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x1014974e0]
+    +                                                               534 __59-[XCTestSuite _performProtectedSectionForTest:testSection:]_block_invoke  (in XCTestCore) + 40  [0x1014d9b14]
+    +                                                                 534 __27-[XCTestSuite performTest:]_block_invoke  (in XCTestCore) + 176  [0x1014da518]
+    +                                                                   534 -[XCTestSuite runTestBasedOnRepetitionPolicy:testRun:]  (in XCTestCore) + 60  [0x1014da6e8]
+    +                                                                     534 -[XCTest runTest]  (in XCTestCore) + 44  [0x1014cb6a0]
+    +                                                                       534 -[XCTestSuite performTest:]  (in XCTestCore) + 208  [0x1014d9fc8]
+    +                                                                         534 -[XCTestSuite _performProtectedSectionForTest:testSection:]  (in XCTestCore) + 140  [0x1014d9a90]
+    +                                                                           534 +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x1014973e8]
+    +                                                                             534 +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x1014974e0]
+    +                                                                               534 __59-[XCTestSuite _performProtectedSectionForTest:testSection:]_block_invoke  (in XCTestCore) + 40  [0x1014d9b14]
+    +                                                                                 534 __27-[XCTestSuite performTest:]_block_invoke  (in XCTestCore) + 176  [0x1014da518]
+    +                                                                                   534 -[XCTestSuite runTestBasedOnRepetitionPolicy:testRun:]  (in XCTestCore) + 60  [0x1014da6e8]
+    +                                                                                     534 -[XCTest runTest]  (in XCTestCore) + 44  [0x1014cb6a0]
+    +                                                                                       534 -[XCTestSuite performTest:]  (in XCTestCore) + 208  [0x1014d9fc8]
+    +                                                                                         534 -[XCTestSuite _performProtectedSectionForTest:testSection:]  (in XCTestCore) + 140  [0x1014d9a90]
+    +                                                                                           534 +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x1014973e8]
+    +                                                                                             534 +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x1014974e0]
+    +                                                                                               534 __59-[XCTestSuite _performProtectedSectionForTest:testSection:]_block_invoke  (in XCTestCore) + 40  [0x1014d9b14]
+    +                                                                                                 534 __27-[XCTestSuite performTest:]_block_invoke  (in XCTestCore) + 176  [0x1014da518]
+    +                                                                                                   534 -[XCTestSuite runTestBasedOnRepetitionPolicy:testRun:]  (in XCTestCore) + 60  [0x1014da6e8]
+    +                                                                                                     534 -[XCTest runTest]  (in XCTestCore) + 44  [0x1014cb6a0]
+    +                                                                                                       534 -[XCTestCase performTest:]  (in XCTestCore) + 248  [0x1014cf730]
+    +                                                                                                         534 +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x1014973e8]
+    +                                                                                                           534 +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x101
+    +                                                                                                             534 __26-[XCTestCase performTest:]_block_invoke.117  (in XCTestCore) + 492  [0x1014cfc60]
+    +                                                                                                               534 -[XCTestCase(XCTIssueHandling) _caughtUnhandledDeveloperExceptionPermittingControlFlowInterruptions:
+    +                                                                                                                 534 __26-[XCTestCase performTest:]_block_invoke.127  (in XCTestCore) + 32  [0x1014d0264]
+    +                                                                                                                   534 -[XCTestCase invokeTest]  (in XCTestCore) + 524  [0x1014ce8b8]
+    +                                                                                                                     534 -[XCTestCase(XCTIssueHandling) _caughtUnhandledDeveloperExceptionPermittingControlFlowInterrup
+    +                                                                                                                       534 __24-[XCTestCase invokeTest]_block_invoke.90  (in XCTestCore) + 64  [0x1014cecc4]
+    +                                                                                                                         534 -[XCTestCase invokeTestMethod:]  (in XCTestCore) + 60  [0x1014ce670]
+    +                                                                                                                           534 +[XCTFailableInvocation invokeInvocation:lastObservedErrorIssue:]  (in XCTestCore) + 68 
+    +                                                                                                                             534 +[XCTFailableInvocation invokeInvocation:withTestMethodConvention:lastObservedErrorIss
+    +                                                                                                                               534 +[XCTFailableInvocation invokeWithAsynchronousWait:lastObservedErrorIssue:block:]  (
+    +                                                                                                                                 534 +[XCTSwiftErrorObservation observeErrorsInBlock:]  (in XCTestCore) + 164  [0x10149
+    +                                                                                                                                   534 @objc static XCTSwiftErrorObservation._observeErrors(in:)  (in XCTestCore) + 44 
+    +                                                                                                                                     534 static XCTSwiftErrorObservation._observeErrors(in:)  (in XCTestCore) + 312  [0
+    +                                                                                                                                       534 __49+[XCTSwiftErrorObservation observeErrorsInBlock:]_block_invoke  (in XCTe
+    +                                                                                                                                         534 __81+[XCTFailableInvocation invokeWithAsynchronousWait:lastObservedErrorIs
+    +                                                                                                                                           534 __90+[XCTFailableInvocation invokeInvocation:withTestMethodConvention:la
+    +                                                                                                                                             534 +[XCTFailableInvocation invokeStandardConventionInvocation:completion:
+    +                                                                                                                                               534 -[NSInvocation invoke]  (in CoreFoundation) + 276  [0x1804c78f4]
+    +                                                                                                                                                 534 __invoking___  (in CoreFoundation) + 144  [0x1804ca690]
+    +                                                                                                                                                   534 @objc EssaiUITests.testSession()  (in EssaiUITests) + 44  [0x101
+    +                                                                                                                                                     534 EssaiUITests.testSession()  (in EssaiUITests) + 2068  [0x101c3
+    +                                                                                                                                                       534 pose #1 (_:) in EssaiUITests.testSession()  (in EssaiUITests
+    +                                                                                                                                                         519 EssaiUITests.cherche(_:_:attente:)  (in EssaiUITests) + 16
+    +                                                                                                                                                         ! 519 EssaiUITests.attends(_:)  (in EssaiUITests) + 56  [0x101
+    +                                                                                                                                                         !   519 +[NSThread sleepForTimeInterval:]  (in Foundation) + 1
+    +                                                                                                                                                         !     519 nanosleep  (in libsystem_c.dylib) + 216  [0x180178b8
+    +                                                                                                                                                         !       519 __semwait_signal  (in libsystem_kernel.dylib) + 8 
+    +                                                                                                                                                         15 EssaiUITests.cherche(_:_:attente:)  (in EssaiUITests) + 328
+    +                                                                                                                                                           15 EssaiUITests.vue(_:)  (in EssaiUITests) + 492  [0x101c18f
+    +                                                                                                                                                             9 -[XCUIElement(XCUIElementSnapshotProviding) snapshotWith
+    +                                                                                                                                                             : 9 -[XCUIApplication resolveOrRaiseTestFailure:error:]  (
+    +                                                                                                                                                             :   9 -[XCUIElement resolveOrRaiseTestFailure:error:]  (in
+    +                                                                                                                                                             :     9 -[XCTContext runInternalActivityNamed:block:]  (in
+    +                                                                                                                                                             :       9 -[XCTContext _runActivityNamed:type:block:]  (in
+    +                                                                                                                                                             :         9 __47-[XCUIElement resolveOrRaiseTestFailure:er
+    +                                                                                                                                                             :           9 -[XCUIElementQuery uniqueMatchingSnapshotWit
+    +                                                                                                                                                             :             9 -[XCUIElementQuery _executeWithError:]  (i
+    +                                                                                                                                                             :               7 -[XCUIElementQuery _matchingSnapshotsFor
+    +                                                                                                                                                             :               | 7 -[XCTRunnerAutomationSession matchesFo
+    +                                                                                                                                                             :               |   7 -[XCTFuture error]  (in XCTestCore) 
+    +                                                                                                                                                             :               |     7 -[XCTFuture _waitForFulfillmentSyn
+    +                                                                                                                                                             :               |       7 -[XCTWaiter waitForExpectations:
+    +                                                                                                                                                             :               |         7 -[XCTWaiter _waitForExpectatio
+    +                                                                                                                                                             :               |           6 -[XCTWaiter _performWait:man
+    +                                                                                                                                                             :               |           + 6 +[XCTWaiter _synchronously
+    +                                                                                                                                                             :               |           +   6 _CFRunLoopRunSpecificWit
+    +                                                                                                                                                             :               |           +     6 __CFRunLoopRun  (in Co
+    +                                                                                                                                                             :               |           +       6 __CFRunLoopServiceMa
+    +                                                                                                                                                             :               |           +         6 mach_msg  (in libs
+    +                                                                                                                                                             :               |           +           6 mach_msg_overwri
+    +                                                                                                                                                             :               |           +             6 mach_msg2_inte
+    +                                                                                                                                                             :               |           +               6 mach_msg2_tr
+    +                                                                                                                                                             :               |           1 -[XCTWaiter _performWait:man
+    +                                                                                                                                                             :               |             1 _XCINFLog  (in XCTestCore)
+    +                                                                                                                                                             :               |               1 -[XCTDefaultDebugLogHand
+    +                                                                                                                                                             :               |                 1 -[XCTDefaultDebugLogHa
+    +                                                                                                                                                             :               |                   1 __45-[XCTDefaultDebu
+    +                                                                                                                                                             :               |                     1 -[XCTRunnerIDESess
+    +                                                                                                                                                             :               |                       1 _CF_forwarding_p
+    +                                                                                                                                                             :               |                         1 ___forwarding_
+    +                                                                                                                                                             :               |                           1 ???  (in DTX
+    +                                                                                                                                                             :               |                             1 ???  (in D
+    +                                                                                                                                                             :               |                               1 ???  (in
+    +                                                                                                                                                             :               |                                 1 +[NSKe
+    +                                                                                                                                                             :               |                                   1 -[NS
+    +                                                                                                                                                             :               |                                     1 -[
+    +                                                                                                                                                             :               |                                       1 
+    +                                                                                                                                                             :               |                                         
+    +                                                                                                                                                             :               |                                         
+    +                                                                                                                                                             :               |                                         
+    +                                                                                                                                                             :               |                                         
+    +                                                                                                                                                             :               |                                         
+    +                                                                                                                                                             :               |                                         
+    +                                                                                                                                                             :               2 -[XCUIElementQuery _matchingSnapshotsFor
+    +                                                                                                                                                             :                 2 -[XCUIElementQuery _resolveRemoteEleme
+    +                                                                                                                                                             :                   2 -[XCAXClient_iOS requestSnapshotForE
+    +                                                                                                                                                             :                     2 -[XCTFuture error]  (in XCTestCore
+    +                                                                                                                                                             :                       2 -[XCTFuture _waitForFulfillmentS
+    +                                                                                                                                                             :                         2 -[XCTWaiter waitForExpectation
+    +                                                                                                                                                             :                           2 -[XCTWaiter _waitForExpectat
+    +                                                                                                                                                             :                             2 -[XCTWaiter _performWait:m
+    +                                                                                                                                                             :                               2 +[XCTWaiter _synchronous
+    +                                                                                                                                                             :                                 2 _CFRunLoopRunSpecificW
+    +                                                                                                                                                             :                                   2 __CFRunLoopRun  (in 
+    +                                                                                                                                                             :                                     2 __CFRunLoopService
+    +                                                                                                                                                             :                                       2 mach_msg  (in li
+    +                                                                                                                                                             :                                         2 mach_msg_overw
+    +                                                                                                                                                             :                                           2 mach_msg2_in
+    +                                                                                                                                                             :                                             2 mach_msg2_
+    +                                                                                                                                                             6 -[XCUIElement(XCUIElementSnapshotProviding) snapshotWith
+    +                                                                                                                                                               6 -[XCUIElementQuery snapshotForElement:attributes:param
+    +                                                                                                                                                                 6 -[XCAXClient_iOS requestSnapshotForElement:attribute
+    +                                                                                                                                                                   6 -[XCTFuture error]  (in XCTestCore) + 24  [0x1014b
+    +                                                                                                                                                                     6 -[XCTFuture _waitForFulfillmentSync:withCompleti
+    +                                                                                                                                                                       6 -[XCTWaiter waitForExpectations:timeout:enforc
+    +                                                                                                                                                                         6 -[XCTWaiter _waitForExpectations:timeout:enf
+    +                                                                                                                                                                           6 -[XCTWaiter _performWait:manager:completio
+    +                                                                                                                                                                             6 +[XCTWaiter _synchronouslyWaitForTimeInt
+    +                                                                                                                                                                               6 _CFRunLoopRunSpecificWithOptions  (in 
+    +                                                                                                                                                                                 6 __CFRunLoopRun  (in CoreFoundation) 
+    +                                                                                                                                                                                   6 __CFRunLoopServiceMachPort  (in Co
+    +                                                                                                                                                                                     6 mach_msg  (in libsystem_kernel.d
+    +                                                                                                                                                                                       6 mach_msg_overwrite  (in libsys
+    +                                                                                                                                                                                         6 mach_msg2_internal  (in libs
+    +                                                                                                                                                                                           6 mach_msg2_trap  (in libsys
+    534 Thread_103399
+    + 534 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x1018f1a28]
+    +   534 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x1018f2c74]
+    +     534 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x1013fa698]
+    534 Thread_103401: com.apple.uikit.eventfetch-thread
+    + 534 thread_start  (in libsystem_pthread.dylib) + 8  [0x1018f1a34]
+    +   534 _pthread_start  (in libsystem_pthread.dylib) + 104  [0x1018f663c]
+    +     534 __NSThread__start__  (in Foundation) + 716  [0x181154edc]
+    +       534 -[UIEventFetcher threadMain]  (in UIKitCore) + 404  [0x1861d7ad4]
+    +         534 -[NSRunLoop(NSRunLoop) runUntilDate:]  (in Foundation) + 60  [0x18112fc68]
+    +           534 -[NSRunLoop(NSRunLoop) runMode:beforeDate:]  (in Foundation) + 208  [0x18112fa4c]
+    +             534 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 496  [0x18041c904]
+    +               534 __CFRunLoopRun  (in CoreFoundation) + 1128  [0x180421978]
+    +                 534 __CFRunLoopServiceMachPort  (in CoreFoundation) + 156  [0x1804227c0]
+    +                   534 mach_msg  (in libsystem_kernel.dylib) + 20  [0x1013f8ef0]
+    +                     534 mach_msg_overwrite  (in libsystem_kernel.dylib) + 484  [0x101400c44]
+    +                       534 mach_msg2_internal  (in libsystem_kernel.dylib) + 72  [0x101409e84]
+    +                         534 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x1013f8b70]
+    534 Thread_104332
+    + 534 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x1018f1a28]
+    +   534 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x1018f2c74]
+    +     534 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x1013fa698]
+    533 Thread_103398
+    + 533 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x1018f1a28]
+    +   533 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x1018f2c74]
+    +     533 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x1013fa698]
+    533 Thread_103402
+    + 533 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x1018f1a28]
+    +   533 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x1018f2c74]
+    +     533 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x1013fa698]
+    2 Thread_<multiple>   DispatchQueue_78: com.apple.NSXPCConnection.m-user.com.apple.testmanagerd  (serial)
+      2 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x1018f1a28]
+        2 _pthread_wqthread  (in libsystem_pthread.dylib) + 288  [0x1018f2c28]
+          2 _dispatch_workloop_worker_thread  (in libdispatch.dylib) + 692  [0x18019a608]
+            2 _dispatch_root_queue_drain_deferred_wlh  (in libdispatch.dylib) + 288  [0x18019aec0]
+              2 _dispatch_lane_invoke  (in libdispatch.dylib) + 396  [0x1801901e8]
+                2 _dispatch_lane_serial_drain  (in libdispatch.dylib) + 304  [0x18018f47c]
+                  2 _dispatch_mach_msg_async_reply_invoke  (in libdispatch.dylib) + 508  [0x1801a563c]
+                    2 <deduplicated_symbol>  (in libdispatch.dylib) + 12  [0x1801a0ec0]
+                      2 _xpc_connection_call_reply_async  (in libxpc.dylib) + 92  [0x1800d0c84]
+                        2 _xpc_connection_reply_callout  (in libxpc.dylib) + 60  [0x1800de338]
+                          2 __88-[NSXPCConnection _sendInvocation:orArguments:count:methodSignature:selector:withProxy:]_block_invoke_5  (in Foundation) + 184  [0x18121333c]
+                            2 -[NSXPCConnection _decodeAndInvokeReplyBlockWithEvent:sequence:replyInfo:]  (in Foundation) + 156  [0x18120f308]
+                              2 -[NSXPCDecoder _decodeReplyFromXPCObject:forSelector:]  (in Foundation) + 72  [0x18121daa0]
+                                1 -[NSXPCDecoder __decodeXPCObject:allowingSimpleMessageSend:outInvocation:outArguments:outArgumentsMaxCount:outMethodSignature:outSelector:isReply:replySelector:]  (in Foundation) + 656  
+                                ! 1 +[NSInvocation _invocationWithMethodSignature:frame:]  (in CoreFoundation) + 16  [0x1804c68f8]
+                                1 -[NSXPCDecoder __decodeXPCObject:allowingSimpleMessageSend:outInvocation:outArguments:outArgumentsMaxCount:outMethodSignature:outSelector:isReply:replySelector:]  (in Foundation) + 684  
+                                  1 _NSXPCSerializationDecodeInvocationArgumentArray  (in Foundation) + 380  [0x1810a9abc]
+                                    1 _NSXPCSerializationDecodeTypedObjCValuesFromArray  (in Foundation) + 836  [0x1810a940c]
+                                      1 -[NSXPCDecoder _decodeObjectOfClasses:atObject:]  (in Foundation) + 72  [0x18121ce40]
+                                        1 _decodeObject  (in Foundation) + 1156  [0x18121d404]
+                                          1 -[XCUIElementSnapshotRequestResult initWithCoder:]  (in XCTAutomationSupport) + 72  [0x1004e2e9c]
+                                            1 -[NSXPCDecoder decodeObjectOfClass:forKey:]  (in Foundation) + 48  [0x18121d85c]
+                                              1 _decodeObjectAfterSettingAllowListForKey  (in Foundation) + 116  [0x18121d940]
+                                                1 _decodeObject  (in Foundation) + 1156  [0x18121d404]
+                                                  1 -[XCElementSnapshot initWithCoder:]  (in XCTAutomationSupport) + 400  [0x1004ef668]
+                                                    1 -[NSXPCDecoder decodeObjectOfClass:forKey:]  (in Foundation) + 48  [0x18121d85c]
+                                                      1 _decodeObjectAfterSettingAllowListForKey  (in Foundation) + 116  [0x18121d940]
+                                                        1 _decodeObject  (in Foundation) + 1156  [0x18121d404]
+                                                          1 newDecodedValue  (in Foundation) + 792  [0x18116bdc0]
+                                                            1 -[NSCoder(NSKeyedGeometryCoding) decodeRectForKey:]  (in Foundation) + 56  [0x1810d30d0]
+                                                              1 NSRectFromString  (in Foundation) + 48  [0x181088ed0]
+                                                                1 parseFloats  (in Foundation) + 80  [0x181088cd8]
+                                                                  1 -[__NSCFString getCString:maxLength:encoding:]  (in CoreFoundation) + 44  [0x1803f2a34]
+
+Total number in stack (recursive counted multiple, when >=5):
+        5       +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x1014974e0]
+        5       +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x1014973e8]
+        5       _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 496  [0x18041c904]
+        5       start_wqthread  (in libsystem_pthread.dylib) + 8  [0x1018f1a28]
+
+Sort by top of stack, same collapsed (when >= 5):
+        __workq_kernreturn  (in libsystem_kernel.dylib)        2134
+        mach_msg2_trap  (in libsystem_kernel.dylib)        548
+        __semwait_signal  (in libsystem_kernel.dylib)        519
+
