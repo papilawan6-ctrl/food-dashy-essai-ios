@@ -1,0 +1,146 @@
+Attributes: Application, 0x1081c2800, pid: 40457, label: 'سفاري'
+Element subtree:
+ →Application, 0x1081c2800, pid: 40457, label: 'سفاري'
+    Window (Main), 0x1081c35c0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x1081c3ac0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x1081c12c0, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x1081c0000, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x1081c2bc0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=8CBE35B6-E87A-40C2-A7FA-9DC28E640B13&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false'
+            Other, 0x1081c2080, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x1081c1cc0, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x1081c03c0, {{0.0, 0.0}, {375.0, 7.0}}
+                  Other, 0x1081c1e00, {{0.0, 0.0}, {375.0, 7.0}}
+                  Other, 0x1081c2f80, {{0.0, 0.0}, {375.0, 7.0}}
+                Other, 0x1081c0280, {{0.0, 0.0}, {375.0, 20.0}}
+                ScrollView, 0x1081c08c0, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x1081c0dc0, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x1081c30c0, {{0.0, 0.0}, {375.0, 60.0}}
+                  Other, 0x1081c2940, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x1081c0500, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=F24E3634-798A-4274-AF5E-2EEF93FD0E7E&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=40873'
+                    WebView, 0x1081c0780, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'WebView'
+                      WebView, 0x1081c0a00, {{0.0, 0.0}, {375.0, 667.0}}
+                        Other, 0x1081c3c00, {{0.0, 0.0}, {375.0, 20.0}}
+                        Other, 0x1081c2d00, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x1081c0c80, {{0.0, 529.0}, {375.0, 138.0}}
+                        Other, 0x1081c1f40, {{0.0, 0.0}, {375.0, 667.0}}
+                        WebView, 0x1081c1400, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x1081c26c0, {{0.0, 0.0}, {375.0, 667.0}}
+                            Other, 0x1081c2580, {{0.0, 0.0}, {375.0, 667.0}}
+                              Other, 0x1081c3700, {{0.0, 20.0}, {375.0, 667.0}}
+                                Other, 0x1081c1b80, {{0.0, 20.0}, {375.0, 930.0}}, label: 'عرض المزيد ↓ «إضافة إلى الصفحة الرئيسية»'
+                                  Other, 0x1081c1040, {{0.0, 0.0}, {0.0, 0.0}}, Disabled
+                                  Other, 0x1081c1540, {{0.0, 0.0}, {0.0, 0.0}}, Disabled
+                                  Other, 0x1081c3980, {{0.0, 20.0}, {375.0, 549.0}}, label: 'تثبيت Food Dashy, مربع حوار الويب'
+                                    Other, 0x1081c3340, {{244.0, 41.0}, {108.0, 27.0}}, label: 'تابع في الأسفل', value: 2, Focused
+                                      StaticText, 0x1081c3d40, {{244.0, 43.0}, {108.0, 24.0}}, label: 'تابع في الأسفل', value: تابع في الأسفل, Focused
+                                    Button, 0x1081c2300, {{77.0, 33.0}, {44.0, 44.0}}, label: 'إعادة'
+                                    Button, 0x1081c1900, {{23.0, 33.0}, {44.0, 44.0}}, label: 'إغلاق'
+                                    Other, 0x1081c2e40, {{23.0, 79.0}, {226.0, 182.0}}
+                                      Other, 0x1081c0f00, {{23.0, 82.0}, {226.0, 35.0}}
+                                        StaticText, 0x1081c2a80, {{222.0, 90.0}, {10.0, 19.0}}, label: '2', value: 2
+                                        StaticText, 0x1081c21c0, {{162.0, 88.0}, {46.0, 20.0}}, label: 'مشاركة', value: مشاركة
+                                      Other, 0x1081c17c0, {{23.0, 124.0}, {226.0, 35.0}}
+                                        StaticText, 0x1081c0b40, {{222.0, 132.0}, {10.0, 19.0}}, label: '3', value: 3
+                                        StaticText, 0x1081c3200, {{19.0, 95.0}, {337.0, 454.0}}, label: 'المزيد', value: المزيد
+                                      Other, 0x1081c1a40, {{23.0, 166.0}, {226.0, 49.0}}
+                                        StaticText, 0x1081c0640, {{222.0, 181.0}, {10.0, 19.0}}, label: '4', value: 4
+                                        StaticText, 0x1081c3480, {{94.0, 169.0}, {114.0, 20.0}}, label: 'إضافة إلى الصفحة', value: إضافة إلى الصفحة
+                                        StaticText, 0x1081c1180, {{157.0, 188.0}, {51.0, 20.0}}, label: 'الرئيسية', value: الرئيسية
+                                      Other, 0x1081c0140, {{23.0, 222.0}, {226.0, 35.0}}
+                                        StaticText, 0x1081c1680, {{222.0, 230.0}, {10.0, 19.0}}, label: '5', value: 5
+                                        StaticText, 0x1081fe080, {{170.0, 230.0}, {38.0, 20.0}}, label: 'إضافة', value: إضافة
+                        Other, 0x1081fc000, {{0.0, 569.0}, {375.0, 98.0}}
+                        Other, 0x1081fcdc0, {{-24.0, 20.0}, {30.0, 647.0}}, label: 'شريط تمرير رأسي, صفحتان', value: ‏٠٪؜
+                          Other, 0x1081fd040, {{3.0, 23.0}, {3.0, 408.0}}
+                        Other, 0x1081fcf00, {{0.0, 634.0}, {375.0, 30.0}}, label: 'شريط تمرير أفقي, صفحة واحدة', value: ‏١٠٠٪؜
+                          Other, 0x1081fc8c0, {{6.0, 661.0}, {366.0, 3.0}}
+                        Other, 0x1081fcc80, {{-24.0, 20.0}, {30.0, 647.0}}, label: 'شريط تمرير رأسي, صفحتان', value: ‏٠٪؜
+                          Other, 0x1081fcb40, {{3.0, 23.0}, {3.0, 408.0}}
+                        Other, 0x1081fca00, {{0.0, 634.0}, {375.0, 30.0}}, label: 'شريط تمرير أفقي, صفحة واحدة', value: ‏١٠٠٪؜
+                          Other, 0x1081fc500, {{6.0, 661.0}, {366.0, 3.0}}
+                  Other, 0x1081fc780, {{0.0, 634.0}, {375.0, 30.0}}, label: 'شريط تمرير أفقي, صفحة واحدة', value: ‏١٠٠٪؜
+                    Other, 0x1081fc640, {{-39.0, 661.0}, {36.0, 3.0}}
+            Other, 0x1081fc140, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'CapsuleViewController'
+              Other, 0x1081fc3c0, {{0.0, 569.0}, {375.0, 98.0}}
+                Other, 0x1081fc280, {{0.0, 569.0}, {375.0, 98.0}}
+                Other, 0x104e870c0, {{90.0, 585.0}, {195.0, 48.0}}
+                  Other, 0x104e87340, {{90.0, 585.0}, {195.0, 48.0}}
+                    Other, 0x104e875c0, {{90.0, 585.0}, {195.0, 48.0}}
+                      Other, 0x104e87980, {{90.0, 585.0}, {195.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x104e87700, {{237.0, 585.0}, {48.0, 48.0}}, identifier: 'MoreMenuButton', label: 'قائمة الصفحة'
+                          StaticText, 0x104e87840, {{237.0, 585.0}, {0.0, 0.0}}
+                        TextField, 0x104e84640, {{134.0, 598.0}, {101.0, 22.5}}, identifier: 'TabBarItemTitle', label: 'العنوان', value: ‎fooddashy.com
+                        Button, 0x104e87480, {{103.0, 598.0}, {18.0, 22.0}}, identifier: 'ReloadButton', label: 'تحديث'
+      Other, 0x104e84dc0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'TabBarMoreMenu'
+        Other, 0x104fe9cc0, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x104feb980, {{35.0, 113.0}, {250.0, 520.0}}
+            Other, 0x104feabc0, {{35.0, 113.0}, {250.0, 520.0}}
+              Other, 0x104feb5c0, {{35.0, 113.0}, {250.0, 520.0}}
+                Other, 0x104feb340, {{35.0, 113.0}, {250.0, 520.0}}
+                CollectionView, 0x104fea580, {{35.0, 113.0}, {250.0, 667.0}}
+                  Cell, 0x104feae40, {{35.0, 123.0}, {250.0, 42.0}}
+                    Button, 0x104fe9e00, {{35.0, 123.0}, {250.0, 42.0}}, identifier: 'ShareButton', label: 'مشاركة'
+                      Image, 0x104fe9680, {{235.5, 131.0}, {19.0, 23.0}}, identifier: 'square.and.arrow.up', label: 'مشاركة'
+                  Cell, 0x104febc00, {{35.0, 165.0}, {250.0, 66.0}}
+                    Button, 0x104fea1c0, {{35.0, 165.0}, {250.0, 66.0}}, identifier: 'FastAddBookmark', label: 'إضافة إلى ⁨الإشارات المرجعية⁩'
+                      Image, 0x104fe97c0, {{236.5, 187.5}, {17.5, 21.0}}, identifier: 'bookmark', label: 'إشارة مرجعية'
+                  Cell, 0x104fe8f00, {{35.0, 231.0}, {250.0, 66.0}}
+                    Button, 0x104fe9900, {{35.0, 231.0}, {250.0, 66.0}}, label: 'إضافة إشارة مرجعية إلى…'
+                      Image, 0x104fe9f40, {{233.5, 254.5}, {25.5, 21.5}}, identifier: 'book.badge.plus', label: 'كتاب مع شارة زائد'
+                  Other, 0x104fe92c0, {{59.0, 307.0}, {202.0, 1.0}}
+                  Cell, 0x104fe8500, {{35.0, 318.0}, {250.0, 42.0}}
+                    Button, 0x104fea080, {{35.0, 318.0}, {250.0, 42.0}}, identifier: 'FindOnPage', label: 'البحث في الصفحة'
+                      Image, 0x104febd40, {{236.0, 328.0}, {18.5, 23.5}}, identifier: 'doc.text.magnifyingglass', label: 'بحث في المستند'
+                  Cell, 0x104feaf80, {{35.0, 360.0}, {250.0, 42.0}}
+                    Button, 0x104feb200, {{35.0, 360.0}, {250.0, 42.0}}, label: 'تكبير/تصغير الصفحة'
+                      Image, 0x104feb0c0, {{235.0, 371.0}, {20.5, 19.5}}, identifier: 'plus.magnifyingglass', label: 'تكبير'
+                  Cell, 0x104fe9b80, {{35.0, 402.0}, {250.0, 66.0}}
+                    Button, 0x104fe8c80, {{35.0, 402.0}, {250.0, 66.0}}, identifier: 'Scribble', label: 'إخفاء العناصر المشتتة للانتباه'
+                      Image, 0x104fe9180, {{232.0, 424.0}, {26.0, 21.0}}, identifier: 'eye.slash', label: 'إخفاء'
+                  Other, 0x104fea800, {{59.0, 478.0}, {202.0, 1.0}}
+                  Cell, 0x104fea300, {{35.0, 489.0}, {250.0, 42.0}}
+                    Button, 0x104febe80, {{35.0, 489.0}, {250.0, 42.0}}, label: 'إجراءات علامة التبويب'
+                      Image, 0x104fea6c0, {{61.5, 503.5}, {9.0, 13.0}}, identifier: 'chevron.forward', label: 'الأمام'
+                      Image, 0x104feaa80, {{235.5, 500.5}, {19.5, 18.5}}, identifier: 'arrow.up.right.square', label: 'سهم يشير لأعلى اليمين داخل مربع'
+                  Cell, 0x104feb840, {{35.0, 531.0}, {250.0, 42.0}}
+                    Button, 0x104fe9040, {{35.0, 531.0}, {250.0, 42.0}}, label: 'الخصوصية والأمن'
+                      Image, 0x104fe8a00, {{61.5, 545.5}, {9.0, 13.0}}, identifier: 'chevron.forward', label: 'الأمام'
+                      Image, 0x104fea940, {{236.0, 542.0}, {18.0, 20.0}}, identifier: 'shield.lefthalf.filled', label: 'درع نصفه الأيسر ممتلئ'
+                  Cell, 0x104fea440, {{35.0, 573.0}, {250.0, 66.0}}
+                    Button, 0x104fe88c0, {{35.0, 573.0}, {250.0, 66.0}}, identifier: 'ToggleDesktopMobileWebsite', label: 'طلب موقع ويب سطح المكتب'
+                      Image, 0x104feb700, {{233.0, 596.0}, {24.0, 20.0}}, identifier: 'desktopcomputer', label: 'كمبيوتر'
+                  Cell, 0x104fead00, {{35.0, 639.0}, {250.0, 42.0}}
+                    Button, 0x104febac0, {{35.0, 639.0}, {250.0, 42.0}}, identifier: 'HideToolbar', label: 'إخفاء شريط الأدوات'
+                      Image, 0x104feb480, {{235.0, 650.5}, {20.0, 19.0}}, identifier: 'arrow.up.left.and.arrow.down.right', label: 'دخول إلى وضع ملء الشاشة'
+                  Cell, 0x1081a8000, {{35.0, 681.0}, {250.0, 66.0}}
+                    Button, 0x1081a8140, {{35.0, 681.0}, {250.0, 66.0}}, identifier: 'WebsiteSettings', label: 'إعدادات الموقع الإلكتروني…'
+                      Image, 0x1081a8280, {{234.0, 702.5}, {22.5, 22.5}}, identifier: 'gear', label: 'الإعدادات'
+                  Cell, 0x1081a83c0, {{35.0, 747.0}, {250.0, 66.0}}
+                    Button, 0x1081a8500, {{35.0, 747.0}, {250.0, 66.0}}, identifier: 'ReportWebCompatibilityIssue', label: 'الإبلاغ عن مشكلة في الموقع الإلكتروني'
+                      Image, 0x1081a8640, {{234.0, 770.0}, {22.5, 20.5}}, identifier: 'exclamationmark.bubble', label: 'تنبيه'
+                  Other, 0x1081a8780, {{279.0, 143.0}, {30.0, 460.0}}, label: 'شريط تمرير رأسي, صفحتان', value: ‏٠٪؜
+                    Other, 0x1081a88c0, {{279.0, 146.0}, {3.0, 329.0}}
+                  Other, 0x1081a8a00, {{35.0, 570.0}, {250.0, 30.0}}, label: 'شريط تمرير أفقي, صفحة واحدة', value: ‏١٠٠٪؜
+                    Other, 0x1081a8b40, {{38.0, 597.0}, {241.0, 3.0}}
+                  Other, 0x1081a8c80, {{279.0, 143.0}, {30.0, 460.0}}, label: 'شريط تمرير رأسي, صفحتان', value: ‏٠٪؜
+                    Other, 0x1081a8dc0, {{279.0, 146.0}, {3.0, 329.0}}
+                  Other, 0x1081a8f00, {{35.0, 570.0}, {250.0, 30.0}}, label: 'شريط تمرير أفقي, صفحة واحدة', value: ‏١٠٠٪؜
+                    Other, 0x1081a9040, {{38.0, 597.0}, {241.0, 3.0}}
+              Other, 0x1081a9180, {{35.0, 113.0}, {250.0, 520.0}}
+                Other, 0x1081a92c0, {{35.0, 113.0}, {250.0, 520.0}}
+                  Other, 0x1081a9400, {{35.0, 113.0}, {250.0, 520.0}}
+                    Other, 0x1081a9540, {{35.0, 113.0}, {250.0, 520.0}}
+                      Other, 0x1081a9680, {{35.0, 113.0}, {250.0, 520.0}}
+                        Other, 0x1081a97c0, {{35.0, 113.0}, {250.0, 44.0}}
+                    Other, 0x1081a9900, {{35.0, 113.0}, {250.0, 520.0}}
+                      Other, 0x1081a9a40, {{35.0, 113.0}, {250.0, 44.0}}
+    Window, 0x1081a9b80, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x1081a9cc0, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x1081a9e00, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x1081c2800, pid: 40457, label: 'سفاري'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x1081a9f40, pid: 40457, label: 'سفاري'
+  }
