@@ -1,7 +1,3 @@
-    t =    64.72s         Find the Application 'com.apple.mobilesafari'
-    t =    64.80s         Find the Application 'com.apple.mobilesafari'
-    t =    65.21s     Wait for com.apple.mobilesafari to idle
-NOTE [  66 s] HEURE 1798214988.53 sur-ecran : après l'appui
 NOTE [  91 s] HEURE 1798215013.53 fenetre : 25 secondes passées
     t =    90.94s Requesting snapshot of accessibility hierarchy for app with pid 47223
     t =    92.57s Requesting snapshot of accessibility hierarchy for app with pid 47223
@@ -58,3 +54,7 @@ NOTE [ 168 s] HEURE 1798215090.82 ouverture 2 : appui sur l'icône
     t =   168.01s     Check for interrupting elements affecting "Session" Icon
     t =   168.05s     Synthesize event
     t =   168.96s     Wait for com.apple.springboard to idle
+NOTE [ 192 s] programme de l'app installée : état 4
+    t =   191.33s Terminate com.apple.webapp:52674
+NOTE [ 196 s] HEURE 1798215118.24 app arrêtée
+    t =   195.40s Pressing Home button
