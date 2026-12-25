@@ -1,11 +1,3 @@
-    t =    20.24s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
-    t =    20.24s     Wait for com.apple.mobilesafari to idle
-    t =    20.24s     Find the Application 'com.apple.mobilesafari'
-    t =    20.27s     Check for interrupting elements affecting "Safari" Application
-    t =    20.31s     Synthesize event
-    t =    20.31s         Find the Application 'com.apple.mobilesafari'
-    t =    20.33s         Find the Application 'com.apple.mobilesafari'
-    t =    20.36s         Find the Application 'com.apple.mobilesafari'
     t =    20.84s     Wait for com.apple.mobilesafari to idle
 NOTE [  24 s] HEURE 1798213954.70 menu : ouvert
     t =    24.26s Find the Application 'com.apple.mobilesafari'
@@ -58,3 +50,11 @@ NOTE [  59 s] ajouter : « Add » dans Safari id= type=9 x=327.0 y=46.0 l=40.0 h
     t =    59.57s         Find the Application 'com.apple.mobilesafari'
     t =    59.96s     Wait for com.apple.mobilesafari to idle
 NOTE [  60 s] HEURE 1798213990.55 ajouter : après l'appui
+    t =    72.38s Open com.apple.mobilesafari
+    t =    72.38s     Activate com.apple.mobilesafari
+    t =    72.93s         Wait for com.apple.mobilesafari to idle
+    t =    76.33s Opening default application for URL https://essai.example.com/session.html?pose=2
+    t =    76.38s     Wait for com.apple.mobilesafari to idle
+    t =    84.55s Find the Application 'com.apple.mobilesafari'
+NOTE [  85 s] HEURE 1798214015.11 pose 2 : page lue (https://essai.example.com)
+    t =    84.73s Pressing Home button
