@@ -1,27 +1,3 @@
-    t =    30.21s Find the Application 'com.apple.mobilesafari'
-    t =    31.13s Find the Application 'com.apple.mobilesafari'
-NOTE [  31 s] je-le-fais : « Je le fais » dans Safari id= type=9 x=128.0 y=500.0 l=231.0 h=52.0 milieu=243.5 ; visible sans glisser
-    t =    31.28s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (243.5, 526.0)
-    t =    31.28s     Find the Application 'com.apple.mobilesafari'
-    t =    31.34s     Check for interrupting elements affecting "Safari" Application
-    t =    31.39s     Synthesize event
-    t =    31.41s         Find the Application 'com.apple.mobilesafari'
-    t =    31.45s         Find the Application 'com.apple.mobilesafari'
-    t =    31.49s         Find the Application 'com.apple.mobilesafari'
-    t =    31.84s Find the Application 'com.apple.mobilesafari'
-    t =    34.50s Requesting snapshot of accessibility hierarchy for app with pid 21137
-    t =    34.77s Requesting snapshot of accessibility hierarchy for app with pid 21137
-    t =    34.83s Find the Application 'com.apple.mobilesafari'
-NOTE [  35 s] bouton du bas : « Précédent » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
-NOTE [  35 s] bouton du bas : « Réglages de la page » id=PageFormatMenuButton x=22.0 y=576.0 l=50.5 h=44.0 milieu=47.2
-NOTE [  35 s] bouton du bas : « Suivant » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
-NOTE [  35 s] bouton du bas : « Envoyer » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
-NOTE [  35 s] bouton du bas : « Afficher les signets » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
-NOTE [  35 s] bouton du bas : « actualiser » id=ReloadButton x=322.0 y=588.0 l=18.0 h=20.0 milieu=331.0
-NOTE [  35 s] bouton du bas : « Onglets » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
-NOTE [  35 s] OK S3 : flèche à x=187.5, bouton « Envoyer » à x=187.5, écart 0.0 points (6 au plus)
-    t =    34.90s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
-    t =    34.90s     Find the Application 'com.apple.mobilesafari'
     t =    34.93s     Check for interrupting elements affecting "Safari" Application
     t =    34.97s     Synthesize event
     t =    34.99s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +34,27 @@ NOTE [  45 s] OK MOT sur-ecran : l'iPhone affiche « Sur l'écran d'accueil », 
     t =    70.63s Requesting snapshot of accessibility hierarchy for app with pid 21137
     t =    71.82s Requesting snapshot of accessibility hierarchy for app with pid 21137
     t =    71.97s Requesting snapshot of accessibility hierarchy for app with pid 21137
+    t =    72.79s Requesting snapshot of accessibility hierarchy for app with pid 21137
+NOTE [  73 s] titre de la fenêtre : « Sur l'écran d'accueil » x=16.0 y=542.5 l=343.0 h=50.5 milieu=187.5
+    t =    72.96s Find the Application 'com.apple.mobilesafari'
+    t =    73.90s Find the Application 'com.apple.mobilesafari'
+    t =    74.04s Requesting snapshot of accessibility hierarchy for app with pid 21137
+    t =    74.84s Requesting snapshot of accessibility hierarchy for app with pid 21137
+NOTE [  75 s] ajouter : « Ajouter » dans Safari id= type=9 x=300.5 y=46.0 l=66.5 h=44.0 milieu=333.8 ; visible sans glisser
+    t =    75.00s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (333.8, 68.0)
+    t =    75.00s     Find the Application 'com.apple.mobilesafari'
+    t =    75.08s     Check for interrupting elements affecting "Safari" Application
+    t =    75.17s     Synthesize event
+    t =    75.20s         Find the Application 'com.apple.mobilesafari'
+    t =    75.27s         Find the Application 'com.apple.mobilesafari'
+    t =    75.35s         Find the Application 'com.apple.mobilesafari'
+NOTE [  76 s] OK MOT ajouter : l'iPhone affiche « Ajouter », le guide aussi
+    t =    83.88s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =    84.93s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =    84.95s         Checking existence of `"Food Dashy" Icon`
+    t =    88.39s Find the "Food Dashy" Icon
+NOTE [  88 s] OK S5 : icône « Food Dashy »
+    t =    88.44s Tap "Food Dashy" Icon
+    t =    88.44s     Find the "Food Dashy" Icon
+    t =    88.47s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =    88.52s     Synthesize event
