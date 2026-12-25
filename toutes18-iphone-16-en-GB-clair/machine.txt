@@ -67,3 +67,16 @@
   3.5  0.3 Ss   /usr/libexec/diskimagesiod
   2.8  0.1 Ss   /usr/libexec/diskimagesiod
   2.2  0.1 Ss   /usr/libexec/diskarbitrationd
+00:32:51 charge 48.64 0.00M  échange 0.00M   libre 46%
+ %CPU %MEM STAT COMM
+ 68.4  0.5 Ss   SIM /usr/libexec/diagnosticd
+ 50.8  0.1 Ss   /usr/libexec/diagnosticd
+ 32.5  0.9 Ss   SIM /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+ 18.1  0.5 Rs   SIM /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/LegacyProfilesSubscriber.xpc/LegacyProfilesSubscriber
+  6.1  0.1 Ss   /usr/libexec/diskarbitrationd
+  3.2  0.3 S    launchd_sim
+  3.2  0.2 Ss   /sbin/launchd
+  3.2  0.7 Rs   SIM /usr/libexec/trustd
+  2.4  0.1 Ss   /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+  2.2  1.0 Ss   SIM /usr/libexec/securityd
+  1.7  0.5 Ss   SIM /usr/libexec/logd
