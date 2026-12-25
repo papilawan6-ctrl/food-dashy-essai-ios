@@ -1,23 +1,3 @@
-NOTE [  37 s] HEURE 1798214959.99 menu : ouvert
-    t =    37.14s Find the Application 'com.apple.mobilesafari'
-    t =    38.05s Find the Application 'com.apple.mobilesafari'
-    t =    38.12s Requesting snapshot of accessibility hierarchy for app with pid 47223
-    t =    38.93s Requesting snapshot of accessibility hierarchy for app with pid 47223
-NOTE [  39 s] partager : « Share » dans Safari id=ShareButton type=9 x=90.0 y=186.0 l=250.0 h=42.0 milieu=215.0 ; visible sans glisser
-    t =    39.00s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (215.0, 207.0)
-    t =    39.00s     Wait for com.apple.mobilesafari to idle
-    t =    39.00s     Find the Application 'com.apple.mobilesafari'
-    t =    39.04s     Check for interrupting elements affecting "Safari" Application
-    t =    39.10s     Synthesize event
-    t =    39.11s         Find the Application 'com.apple.mobilesafari'
-    t =    39.15s         Find the Application 'com.apple.mobilesafari'
-    t =    39.19s         Find the Application 'com.apple.mobilesafari'
-    t =    39.55s     Wait for com.apple.mobilesafari to idle
-    t =    41.91s Find the Application 'com.apple.mobilesafari'
-    t =    43.02s Find the Application 'com.apple.mobilesafari'
-    t =    43.08s Requesting snapshot of accessibility hierarchy for app with pid 47223
-    t =    43.26s Requesting snapshot of accessibility hierarchy for app with pid 47223
-    t =    44.31s Find the Application 'com.apple.mobilesafari'
     t =    45.77s Find the Application 'com.apple.mobilesafari'
 NOTE [  52 s] HEURE 1798214974.84 feuille : ouverte
     t =    52.00s Find the Application 'com.apple.mobilesafari'
@@ -58,3 +38,23 @@ NOTE [  65 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCel
     t =    64.80s         Find the Application 'com.apple.mobilesafari'
     t =    65.21s     Wait for com.apple.mobilesafari to idle
 NOTE [  66 s] HEURE 1798214988.53 sur-ecran : après l'appui
+NOTE [  91 s] HEURE 1798215013.53 fenetre : 25 secondes passées
+    t =    90.94s Requesting snapshot of accessibility hierarchy for app with pid 47223
+    t =    92.57s Requesting snapshot of accessibility hierarchy for app with pid 47223
+NOTE [  93 s] HEURE 1798215015.74 ajouter : avant l'appui
+    t =    92.90s Find the Application 'com.apple.mobilesafari'
+    t =    94.11s Find the Application 'com.apple.mobilesafari'
+    t =    94.35s Requesting snapshot of accessibility hierarchy for app with pid 47223
+    t =    95.93s Requesting snapshot of accessibility hierarchy for app with pid 47223
+    t =    97.07s Find the Application 'com.apple.mobilesafari'
+NOTE [  97 s] ajouter : « Add » dans Safari id=AddToHomeScreenAddButton type=9 x=299.0 y=40.0 l=56.0 h=36.0 milieu=327.0 ; visible sans glisser
+    t =    97.30s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (327.0, 58.0)
+    t =    97.30s     Wait for com.apple.mobilesafari to idle
+    t =    97.30s     Find the Application 'com.apple.mobilesafari'
+    t =    97.49s     Check for interrupting elements affecting "Safari" Application
+    t =    97.71s     Synthesize event
+    t =    97.74s         Find the Application 'com.apple.mobilesafari'
+    t =    97.90s         Find the Application 'com.apple.mobilesafari'
+    t =    98.07s         Find the Application 'com.apple.mobilesafari'
+    t =    98.58s     Wait for com.apple.mobilesafari to idle
+NOTE [  99 s] HEURE 1798215021.44 ajouter : après l'appui
