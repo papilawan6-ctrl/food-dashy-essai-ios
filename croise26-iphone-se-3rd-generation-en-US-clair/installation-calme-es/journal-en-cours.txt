@@ -7,3 +7,33 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:C8831021-64D4-4CC0-9702-17634ED5AC41, OS:26.5, name:essai-croise26-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:C8831021-64D4-4CC0-9702-17634ED5AC41, OS:26.5, name:essai-croise26-iphone-se-3rd-generation-en-US-clair }
+2026-12-25 14:52:23.982731+0000 EssaiUITests-Runner[32045:86858] [Default] Running tests...
+objc[32045]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10ac3c310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 14:52:28.737.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 14:52:28.738.
+Test Suite 'EssaiUITests' started at 2026-12-25 14:52:28.738.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-25 14:52:28.739
+    t =     0.47s Set Up
+    t =     0.47s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 26.5 ; écran 375 x 667 ; app es ; début 2026-12-25T14:52:28Z
+    t =     0.61s Open com.apple.mobilesafari
+    t =     0.61s     Launch com.apple.mobilesafari
+    t =     1.16s         Setting up automation session
+    t =     5.69s Find the Application 'com.apple.mobilesafari'
+    t =     5.85s Opening default application for URL https://www.fooddashy.com/es
+    t =     8.04s Find the Application 'com.apple.mobilesafari'
+    t =    10.12s Find the Application 'com.apple.mobilesafari'
+    t =    12.44s Find the Application 'com.apple.mobilesafari'
+NOTE [  13 s] bulle de Safari fermée : « Close » x=324.5 y=400.0 l=26.0 h=26.0 milieu=337.5
+    t =    12.61s Requesting snapshot of accessibility hierarchy for app with pid 32745
+    t =    13.13s Requesting snapshot of accessibility hierarchy for app with pid 32745
+    t =    13.21s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (337.5, 413.0)
+    t =    13.21s     Find the Application 'com.apple.mobilesafari'
+    t =    13.25s     Check for interrupting elements affecting "Safari" Application
+    t =    13.29s     Synthesize event
+    t =    13.29s         Find the Application 'com.apple.mobilesafari'
+    t =    13.32s         Find the Application 'com.apple.mobilesafari'
+    t =    13.36s         Find the Application 'com.apple.mobilesafari'
