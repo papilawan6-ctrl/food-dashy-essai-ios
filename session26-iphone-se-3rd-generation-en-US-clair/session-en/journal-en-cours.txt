@@ -1,15 +1,3 @@
-NOTE [ 247 s] en-voir-plus : « View More » dans Safari id=actionGroupCell type=75 x=269.5 y=525.0 l=82.0 h=133.5 milieu=310.5 ; visible sans glisser
-    t =   246.97s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (310.5, 591.8)
-    t =   246.97s     Wait for com.apple.mobilesafari to idle
-    t =   246.97s     Find the Application 'com.apple.mobilesafari'
-    t =   247.03s     Check for interrupting elements affecting "Safari" Application
-    t =   247.08s     Synthesize event
-    t =   247.08s         Find the Application 'com.apple.mobilesafari'
-    t =   247.12s         Find the Application 'com.apple.mobilesafari'
-    t =   247.17s         Find the Application 'com.apple.mobilesafari'
-    t =   247.50s     Wait for com.apple.mobilesafari to idle
-    t =   248.01s Find the Application 'com.apple.mobilesafari'
-NOTE [ 251 s] HEURE 1798227165.51 liste : ouverte
 NOTE [ 251 s] HEURE 1798227165.51 sur-ecran : avant l'appui
     t =   250.75s Find the Application 'com.apple.mobilesafari'
     t =   251.68s Find the Application 'com.apple.mobilesafari'
@@ -58,3 +46,15 @@ NOTE [ 286 s] HEURE 1798227200.25 ajouter : après l'appui
 NOTE [ 309 s] HEURE 1798227223.90 pose 2 : page lue (https://essai.example.com)
     t =   309.19s Pressing Home button
     t =   312.67s Waiting 60.0s for "Session" Icon to exist
+    t =   313.67s     Checking `Expect predicate `existsNoRetry == 1` for object "Session" Icon`
+    t =   313.67s         Checking existence of `"Session" Icon`
+NOTE [ 314 s] HEURE 1798227228.49 ouverture 1 : appui sur l'icône
+    t =   313.74s Tap "Session" Icon
+    t =   313.74s     Wait for com.apple.springboard to idle
+    t =   313.74s     Find the "Session" Icon
+    t =   313.77s     Check for interrupting elements affecting "Session" Icon
+    t =   313.81s     Synthesize event
+    t =   314.13s     Wait for com.apple.springboard to idle
+    t =   336.45s Open com.apple.mobilesafari
+    t =   336.45s     Activate com.apple.mobilesafari
+    t =   336.67s         Wait for com.apple.mobilesafari to idle
