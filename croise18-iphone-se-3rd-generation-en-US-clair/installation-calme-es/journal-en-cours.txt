@@ -1,26 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=B695587E-5D05-44C3-A159-2A3DBB4268C9" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/croise18-iphone-se-3rd-generation-en-US-clair/installation-calme-es/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:B695587E-5D05-44C3-A159-2A3DBB4268C9, OS:18.6, name:essai-croise18-iphone-se-3rd-generation-en-US-clair }
-{ platform:iOS Simulator, arch:x86_64, id:B695587E-5D05-44C3-A159-2A3DBB4268C9, OS:18.6, name:essai-croise18-iphone-se-3rd-generation-en-US-clair }
-2026-12-25 14:51:19.406780+0000 EssaiUITests-Runner[27994:76164] [Default] Running tests...
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-25 14:51:26.109.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-25 14:51:26.110.
-Test Suite 'EssaiUITests' started at 2026-12-25 14:51:26.110.
-Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
-    t =     0.00s Start Test at 2026-12-25 14:51:26.110
-    t =     0.73s Set Up
-    t =     0.73s Find the Application 'com.apple.springboard'
-NOTE [   1 s] attente des animations retirée : oui
-NOTE [   1 s] iOS 18.6 ; écran 375 x 667 ; app es ; début 2026-12-25T14:51:25Z
-    t =     1.03s Open com.apple.mobilesafari
-    t =     1.04s     Launch com.apple.mobilesafari
-    t =     2.25s         Setting up automation session
-    t =     6.50s Find the Application 'com.apple.mobilesafari'
-    t =     6.68s Opening default application for URL https://www.fooddashy.com/es
-    t =     9.04s Find the Application 'com.apple.mobilesafari'
+    t =    35.55s         Find the Application 'com.apple.mobilesafari'
+    t =    37.68s Find the Application 'com.apple.mobilesafari'
+NOTE [  38 s] ÉTAPE 6 DU GUIDE : Food Dashy — ¿Qué voy a comer? | Instalar Food Dashy, web dialog | Toca «Share». El cuadrado con una flecha, abajo en Safari. | Vertical scroll bar, 2 pages | Toca «Share» | . | El cuadrado con una flecha, abajo en Safari. | Paso 1 de 4 | Paso 2 de 4 | Paso 3 de 4 | 
+    t =    37.93s Find the Application 'com.apple.mobilesafari'
+    t =    38.87s Find the Application 'com.apple.mobilesafari'
+NOTE [  39 s] je-le-fais : « Lo hago yo » dans Safari id= type=9 x=128.0 y=499.0 l=231.0 h=52.0 milieu=243.5 ; visible sans glisser
+    t =    39.00s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (243.5, 525.0)
+    t =    39.00s     Find the Application 'com.apple.mobilesafari'
+    t =    39.04s     Check for interrupting elements affecting "Safari" Application
+    t =    39.09s     Synthesize event
+    t =    39.10s         Find the Application 'com.apple.mobilesafari'
+    t =    39.13s         Find the Application 'com.apple.mobilesafari'
+    t =    39.18s         Find the Application 'com.apple.mobilesafari'
+    t =    39.59s Find the Application 'com.apple.mobilesafari'
+    t =    42.52s Requesting snapshot of accessibility hierarchy for app with pid 28474
+    t =    43.11s Requesting snapshot of accessibility hierarchy for app with pid 28474
+    t =    43.19s Find the Application 'com.apple.mobilesafari'
+NOTE [  43 s] bouton du bas : « Back » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
+NOTE [  43 s] bouton du bas : « Page Menu » id=PageFormatMenuButton x=22.0 y=575.0 l=50.5 h=45.0 milieu=47.2
+NOTE [  43 s] bouton du bas : « Forward » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
+NOTE [  43 s] bouton du bas : « Share » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
+NOTE [  43 s] bouton du bas : « Show Bookmarks » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
+NOTE [  43 s] bouton du bas : « refresh » id=ReloadButton x=322.0 y=587.5 l=18.0 h=20.0 milieu=331.0
+NOTE [  43 s] bouton du bas : « Tabs » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
+NOTE [  43 s] OK S3 : flèche à x=187.5, bouton « Share » à x=187.5, écart 0.0 points (6 au plus)
+    t =    43.38s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
+    t =    43.38s     Find the Application 'com.apple.mobilesafari'
+    t =    43.41s     Check for interrupting elements affecting "Safari" Application
+    t =    43.46s     Synthesize event
+    t =    43.46s         Find the Application 'com.apple.mobilesafari'
+    t =    43.50s         Find the Application 'com.apple.mobilesafari'
+    t =    43.56s         Find the Application 'com.apple.mobilesafari'
+    t =    46.52s Requesting snapshot of accessibility hierarchy for app with pid 28474
+    t =    48.95s Requesting snapshot of accessibility hierarchy for app with pid 28474
+    t =    49.28s Find the Application 'com.apple.mobilesafari'
+    t =    49.49s Find the Application 'com.apple.mobilesafari'
+    t =    50.47s Find the Application 'com.apple.mobilesafari'
+    t =    50.68s Requesting snapshot of accessibility hierarchy for app with pid 28474
+    t =    51.69s Requesting snapshot of accessibility hierarchy for app with pid 28474
+    t =    51.89s Press Application 'com.apple.mobilesafari'[0.50, 0.85] for 0.1 seconds, then drag to Application 'com.apple.mobilesafari'[0.50, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    51.89s     Find the Application 'com.apple.mobilesafari'
+    t =    51.95s     Check for interrupting elements affecting "Safari" Application
+    t =    52.07s     Synthesize event
+    t =    52.08s         Find the Application 'com.apple.mobilesafari'
+    t =    52.15s         Find the Application 'com.apple.mobilesafari'
+    t =    52.25s         Find the Application 'com.apple.mobilesafari'
+    t =    52.35s         Find the Application 'com.apple.mobilesafari'
+    t =    52.44s         Find the Application 'com.apple.mobilesafari'
+    t =    54.66s Find the Application 'com.apple.mobilesafari'
+    t =    54.81s Requesting snapshot of accessibility hierarchy for app with pid 28474
+    t =    55.75s Requesting snapshot of accessibility hierarchy for app with pid 28474
+NOTE [  56 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCell type=75 x=16.0 y=545.5 l=343.0 h=50.5 milieu=187.5 ; visible après 1 glissade(s)
+    t =    55.89s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 570.8)
+    t =    55.89s     Find the Application 'com.apple.mobilesafari'
+    t =    55.96s     Check for interrupting elements affecting "Safari" Application
+    t =    56.05s     Synthesize event
+    t =    56.06s         Find the Application 'com.apple.mobilesafari'
+    t =    56.12s         Find the Application 'com.apple.mobilesafari'
+    t =    56.19s         Find the Application 'com.apple.mobilesafari'
+NOTE [  57 s] OK MOT sur-ecran : l'iPhone affiche « Add to Home Screen », le guide aussi
