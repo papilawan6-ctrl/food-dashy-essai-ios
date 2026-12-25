@@ -1,8 +1,3 @@
-    t =    24.23s     Find the Application 'com.apple.mobilesafari'
-    t =    24.29s     Check for interrupting elements affecting "Safari" Application
-    t =    24.36s     Synthesize event
-    t =    24.37s         Find the Application 'com.apple.mobilesafari'
-    t =    24.43s         Find the Application 'com.apple.mobilesafari'
     t =    24.49s         Find the Application 'com.apple.mobilesafari'
     t =    24.54s         Find the Application 'com.apple.mobilesafari'
     t =    24.59s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +53,8 @@ NOTE [  89 s] HEURE 1798234848.97 ouverture 1 : appui sur l'icône
     t =    89.35s     Check for interrupting elements affecting "Session" Icon
     t =    89.38s     Synthesize event
     t =    89.71s     Wait for com.apple.springboard to idle
+    t =   111.83s Open com.apple.mobilesafari
+    t =   111.83s     Activate com.apple.mobilesafari
+    t =   112.15s         Wait for com.apple.mobilesafari to idle
+    t =   115.31s Opening default application for URL https://essai.example.com/session.html?pose=3
+    t =   115.36s     Wait for com.apple.mobilesafari to idle
