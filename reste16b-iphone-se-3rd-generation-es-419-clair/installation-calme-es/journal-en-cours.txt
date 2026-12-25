@@ -7,3 +7,51 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:83E87E69-4917-4F36-8B81-338149FCBDAD, OS:16.4, name:essai-reste16b-iphone-se-3rd-generation-es-419-clair }
 { platform:iOS Simulator, arch:x86_64, id:83E87E69-4917-4F36-8B81-338149FCBDAD, OS:16.4, name:essai-reste16b-iphone-se-3rd-generation-es-419-clair }
+2026-12-25 00:23:14.346369+0000 EssaiUITests-Runner[60893:159188] [Default] Running tests...
+Test Suite 'Selected tests' started at 2026-12-25 00:23:19.796.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 00:23:19.797.
+Test Suite 'EssaiUITests' started at 2026-12-25 00:23:19.798.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-25 00:23:19.799
+    t =     0.15s Set Up
+    t =     0.15s Find the Application 'com.apple.springboard'
+NOTE [   0 s] attente des animations retirée : oui
+NOTE [   0 s] iOS 16.4 ; écran 375 x 667 ; app es ; début 2026-12-25T00:23:19Z
+    t =     0.40s Open com.apple.mobilesafari
+    t =     0.42s     Launch com.apple.mobilesafari
+    t =     0.57s         Setting up automation session
+    t =     6.08s Find the Application 'com.apple.mobilesafari'
+    t =     6.24s Ignoring failure to get hierarchy for remote element in process 61228 (Error getting main window kAXErrorServerNotFound)
+    t =     6.43s Opening default application for URL https://www.fooddashy.com/es
+    t =     8.86s Find the Application 'com.apple.mobilesafari'
+    t =    11.52s Find the Application 'com.apple.mobilesafari'
+    t =    11.87s Requesting snapshot of accessibility hierarchy for app with pid 61061
+    t =    12.58s Requesting snapshot of accessibility hierarchy for app with pid 61061
+    t =    12.67s Find the Application 'com.apple.mobilesafari'
+NOTE [  13 s] barre de Safari : « Pestañas » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
+NOTE [  13 s] barre de Safari : « Mostrar marcadores » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
+NOTE [  13 s] barre de Safari : « Compartir » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
+NOTE [  13 s] barre de Safari : « Adelante » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
+NOTE [  13 s] barre de Safari : « Atrás » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
+NOTE [  13 s] barre de Safari : « actualizar » id=ReloadButton x=322.0 y=588.0 l=18.0 h=20.0 milieu=331.0
+NOTE [  13 s] barre de Safari : « Dirección » id=TabBarItemTitle x=120.5 y=588.0 l=134.5 h=20.5 milieu=187.8
+NOTE [  13 s] barre de Safari : « Configuración de página » id=PageFormatMenuButton x=22.0 y=576.0 l=50.5 h=44.0 milieu=47.2
+NOTE [  13 s] barre de l'app : « Introduce tu ciudad o país » id= x=16.0 y=590.0 l=343.0 h=50.0 milieu=187.5
+NOTE [  13 s] barre de l'app : « Sorpréndeme » id= x=228.0 y=534.0 l=120.0 h=38.0 milieu=288.0
+NOTE [  13 s] barre de l'app : « Un plato específico » id= x=94.0 y=534.0 l=127.0 h=38.0 milieu=157.5
+NOTE [  13 s] barre de l'app : « Por país » id= x=27.0 y=534.0 l=60.0 h=38.0 milieu=57.0
+NOTE [  13 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  13 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  13 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    12.80s Find the Application 'com.apple.mobilesafari'
+    t =    13.73s Find the Application 'com.apple.mobilesafari'
+NOTE [  14 s] installer : « Instalar » dans Safari id= type=9 x=33.0 y=170.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
+    t =    13.84s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 188.0)
+    t =    13.84s     Find the Application 'com.apple.mobilesafari'
+    t =    13.88s     Check for interrupting elements affecting "Safari" Application
+    t =    13.94s     Synthesize event
+    t =    13.96s         Find the Application 'com.apple.mobilesafari'
+    t =    14.00s         Find the Application 'com.apple.mobilesafari'
+    t =    14.04s         Find the Application 'com.apple.mobilesafari'
+    t =    14.49s Find the Application 'com.apple.mobilesafari'
+    t =    14.83s Requesting snapshot of accessibility hierarchy for app with pid 61061
