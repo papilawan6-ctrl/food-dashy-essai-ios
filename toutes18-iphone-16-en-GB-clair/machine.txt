@@ -40,3 +40,16 @@
   3.1  0.1 Ss   /sbin/launchd
   3.0  0.1 R<   bash
   2.7  0.1 Rs   /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+00:29:11 charge 62.68 0.00M  échange 0.00M   libre 38%
+ %CPU %MEM STAT COMM
+ 86.5  0.4 Ss   SIM /usr/libexec/diagnosticd
+ 68.7  0.1 Rs   /usr/libexec/diagnosticd
+ 35.8  0.8 Ss   SIM /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+ 12.9  3.1 Rs   SIM /System/Library/PrivateFrameworks/HealthPluginHost.framework/healthappd
+  7.5  1.0 Rs   /usr/libexec/triald
+  6.5  2.0 Rs   SIM /System/Library/Frameworks/HealthKit.framework/healthd
+  6.4  0.2 R    xpcproxy_sim
+  5.0  0.4 Ss   /usr/libexec/diskimagesiod
+  4.8  1.1 Rs   SIM /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+  2.8  0.7 Rs   SIM /usr/libexec/trustd
+  2.3  0.9 Ss   SIM /usr/libexec/securityd
