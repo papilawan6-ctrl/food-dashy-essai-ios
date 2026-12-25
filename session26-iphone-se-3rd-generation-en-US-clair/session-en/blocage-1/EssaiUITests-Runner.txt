@@ -1,0 +1,260 @@
+
+Analysis of sampling EssaiUITests-Runner (pid 40083) every 1 millisecond
+Process:         EssaiUITests-Runner [40083]
+Path:            /Users/USER/Library/Developer/CoreSimulator/Devices/EA96C8DB-9CB6-4E34-9B93-0C7CE15C5288/data/Containers/Bundle/Application/D879D482-FD89-42F4-B8F9-38FFE857B9B5/EssaiUITests-Runner.app/EssaiUITests-Runne
+Load Address:    0x102058000
+Identifier:      com.fooddashy.essai.tests.xctrunner
+Version:         1.0 (1)
+Code Type:       ARM64
+Platform:        iOS Simulator
+Parent Process:  launchd_sim [31032]
+Target Type:     live task
+
+Date/Time:       2026-12-25 18:07:07.543 +0000
+Launch Time:     2026-12-25 18:02:49.922 +0000
+OS Version:      macOS 26.7.3 (25G342)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+
+Physical footprint:         45.6M
+Physical footprint (peak):  61.0M
+Idle exit:                  untracked
+----
+
+Call graph:
+    486 Thread_111051   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 486 start  (in dyld) + 6992  [0x1021904e4]
+    +   486 start_sim  (in dyld_sim) + 20  [0x10207b0e4]
+    +     486 main  (in EssaiUITests-Runner) + 176  [0x10205a324]
+    +       486 UIApplicationMain  (in UIKitCore) + 120  [0x186b9f910]
+    +         486 -[UIApplication _run]  (in UIKitCore) + 776  [0x1864a54cc]
+    +           486 GSEventRunModal  (in GraphicsServices) + 116  [0x1933599c0]
+    +             486 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 496  [0x18041c904]
+    +               486 __CFRunLoopRun  (in CoreFoundation) + 744  [0x1804217f8]
+    +                 486 __CFRunLoopDoBlocks  (in CoreFoundation) + 340  [0x1804224b4]
+    +                   486 __CFRUNLOOP_IS_CALLING_OUT_TO_A_BLOCK__  (in CoreFoundation) + 20  [0x180422d28]
+    +                     486 __46-[_XCTRunnerAppDelegate runTestsInBackground:]_block_invoke  (in EssaiUITests-Runner) + 12  [0x102059dd0]
+    +                       486 _XCTRunnerRunTests  (in EssaiUITests-Runner) + 432  [0x102059f80]
+    +                         486 _XCTestMain  (in XCTestCore) + 116  [0x1030543fc]
+    +                           486 -[XCTestDriver _runTests]  (in XCTestCore) + 1124  [0x10305250c]
+    +                             486 -[XCTestObservationCenter _observeTestExecutionForTestBundle:inBlock:]  (in XCTestCore) + 96  [0x103063d08]
+    +                               486 __25-[XCTestDriver _runTests]_block_invoke.289  (in XCTestCore) + 52  [0x103052b2c]
+    +                                 486 -[XCTExecutionWorker runWithError:]  (in XCTestCore) + 76  [0x103054c28]
+    +                                   486 __72-[XCTExecutionWorker enqueueTestIdentifiersToRun:testIdentifiersToSkip:]_block_invoke  (in XCTestCore) + 120  [0x10305473c]
+    +                                     486 XCTAsyncEnumerateWithWaiter  (in XCTestCore) + 480  [0x10305496c]
+    +                                       486 __XCTAsyncEnumerate_block_invoke.100  (in XCTestCore) + 52  [0x103055b48]
+    +                                         486 __XCTAsyncEnumerateWithWaiter_block_invoke  (in XCTestCore) + 212  [0x1030559b4]
+    +                                           486 __72-[XCTExecutionWorker enqueueTestIdentifiersToRun:testIdentifiersToSkip:]_block_invoke_2  (in XCTestCore) + 128  [0x103054af4]
+    +                                             486 -[XCTTestRunSession executeTestsWithIdentifiers:skippingTestsWithIdentifiers:completion:]  (in XCTestCore) + 296  [0x10305e7a8]
+    +                                               486 +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x102fff3e8]
+    +                                                 486 +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x102fff4e0]
+    +                                                   486 __89-[XCTTestRunSession executeTestsWithIdentifiers:skippingTestsWithIdentifiers:completion:]_block_invoke  (in XCTestCore) + 96  [0x10305e8f8]
+    +                                                     486 -[XCTest runTest]  (in XCTestCore) + 44  [0x1030336a0]
+    +                                                       486 -[XCTestSuite performTest:]  (in XCTestCore) + 208  [0x103041fc8]
+    +                                                         486 -[XCTestSuite _performProtectedSectionForTest:testSection:]  (in XCTestCore) + 140  [0x103041a90]
+    +                                                           486 +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x102fff3e8]
+    +                                                             486 +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x102fff4e0]
+    +                                                               486 __59-[XCTestSuite _performProtectedSectionForTest:testSection:]_block_invoke  (in XCTestCore) + 40  [0x103041b14]
+    +                                                                 486 __27-[XCTestSuite performTest:]_block_invoke  (in XCTestCore) + 176  [0x103042518]
+    +                                                                   486 -[XCTestSuite runTestBasedOnRepetitionPolicy:testRun:]  (in XCTestCore) + 60  [0x1030426e8]
+    +                                                                     486 -[XCTest runTest]  (in XCTestCore) + 44  [0x1030336a0]
+    +                                                                       486 -[XCTestSuite performTest:]  (in XCTestCore) + 208  [0x103041fc8]
+    +                                                                         486 -[XCTestSuite _performProtectedSectionForTest:testSection:]  (in XCTestCore) + 140  [0x103041a90]
+    +                                                                           486 +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x102fff3e8]
+    +                                                                             486 +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x102fff4e0]
+    +                                                                               486 __59-[XCTestSuite _performProtectedSectionForTest:testSection:]_block_invoke  (in XCTestCore) + 40  [0x103041b14]
+    +                                                                                 486 __27-[XCTestSuite performTest:]_block_invoke  (in XCTestCore) + 176  [0x103042518]
+    +                                                                                   486 -[XCTestSuite runTestBasedOnRepetitionPolicy:testRun:]  (in XCTestCore) + 60  [0x1030426e8]
+    +                                                                                     486 -[XCTest runTest]  (in XCTestCore) + 44  [0x1030336a0]
+    +                                                                                       486 -[XCTestSuite performTest:]  (in XCTestCore) + 208  [0x103041fc8]
+    +                                                                                         486 -[XCTestSuite _performProtectedSectionForTest:testSection:]  (in XCTestCore) + 140  [0x103041a90]
+    +                                                                                           486 +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x102fff3e8]
+    +                                                                                             486 +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x102fff4e0]
+    +                                                                                               486 __59-[XCTestSuite _performProtectedSectionForTest:testSection:]_block_invoke  (in XCTestCore) + 40  [0x103041b14]
+    +                                                                                                 486 __27-[XCTestSuite performTest:]_block_invoke  (in XCTestCore) + 176  [0x103042518]
+    +                                                                                                   486 -[XCTestSuite runTestBasedOnRepetitionPolicy:testRun:]  (in XCTestCore) + 60  [0x1030426e8]
+    +                                                                                                     486 -[XCTest runTest]  (in XCTestCore) + 44  [0x1030336a0]
+    +                                                                                                       486 -[XCTestCase performTest:]  (in XCTestCore) + 248  [0x103037730]
+    +                                                                                                         486 +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x102fff3e8]
+    +                                                                                                           486 +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x102
+    +                                                                                                             486 __26-[XCTestCase performTest:]_block_invoke.117  (in XCTestCore) + 492  [0x103037c60]
+    +                                                                                                               486 -[XCTestCase(XCTIssueHandling) _caughtUnhandledDeveloperExceptionPermittingControlFlowInterruptions:
+    +                                                                                                                 486 __26-[XCTestCase performTest:]_block_invoke.127  (in XCTestCore) + 32  [0x103038264]
+    +                                                                                                                   486 -[XCTestCase invokeTest]  (in XCTestCore) + 524  [0x1030368b8]
+    +                                                                                                                     486 -[XCTestCase(XCTIssueHandling) _caughtUnhandledDeveloperExceptionPermittingControlFlowInterrup
+    +                                                                                                                       486 __24-[XCTestCase invokeTest]_block_invoke.90  (in XCTestCore) + 64  [0x103036cc4]
+    +                                                                                                                         486 -[XCTestCase invokeTestMethod:]  (in XCTestCore) + 60  [0x103036670]
+    +                                                                                                                           486 +[XCTFailableInvocation invokeInvocation:lastObservedErrorIssue:]  (in XCTestCore) + 68 
+    +                                                                                                                             486 +[XCTFailableInvocation invokeInvocation:withTestMethodConvention:lastObservedErrorIss
+    +                                                                                                                               486 +[XCTFailableInvocation invokeWithAsynchronousWait:lastObservedErrorIssue:block:]  (
+    +                                                                                                                                 486 +[XCTSwiftErrorObservation observeErrorsInBlock:]  (in XCTestCore) + 164  [0x10300
+    +                                                                                                                                   486 @objc static XCTSwiftErrorObservation._observeErrors(in:)  (in XCTestCore) + 44 
+    +                                                                                                                                     486 static XCTSwiftErrorObservation._observeErrors(in:)  (in XCTestCore) + 312  [0
+    +                                                                                                                                       486 __49+[XCTSwiftErrorObservation observeErrorsInBlock:]_block_invoke  (in XCTe
+    +                                                                                                                                         486 __81+[XCTFailableInvocation invokeWithAsynchronousWait:lastObservedErrorIs
+    +                                                                                                                                           486 __90+[XCTFailableInvocation invokeInvocation:withTestMethodConvention:la
+    +                                                                                                                                             486 +[XCTFailableInvocation invokeStandardConventionInvocation:completion:
+    +                                                                                                                                               486 -[NSInvocation invoke]  (in CoreFoundation) + 276  [0x1804c78f4]
+    +                                                                                                                                                 486 __invoking___  (in CoreFoundation) + 144  [0x1804ca690]
+    +                                                                                                                                                   486 @objc EssaiUITests.testSession()  (in EssaiUITests) + 44  [0x104
+    +                                                                                                                                                     486 EssaiUITests.testSession()  (in EssaiUITests) + 3324  [0x10425
+    +                                                                                                                                                       486 lance #1 (_:) in EssaiUITests.testSession()  (in EssaiUITest
+    +                                                                                                                                                         486 EssaiUITests.attends(_:)  (in EssaiUITests) + 56  [0x10423
+    +                                                                                                                                                           486 +[NSThread sleepForTimeInterval:]  (in Foundation) + 148
+    +                                                                                                                                                             486 nanosleep  (in libsystem_c.dylib) + 216  [0x180178b8c]
+    +                                                                                                                                                               486 __semwait_signal  (in libsystem_kernel.dylib) + 8  [
+    486 Thread_111455: com.apple.uikit.eventfetch-thread
+    + 486 thread_start  (in libsystem_pthread.dylib) + 8  [0x102c79a34]
+    +   486 _pthread_start  (in libsystem_pthread.dylib) + 104  [0x102c7e63c]
+    +     486 __NSThread__start__  (in Foundation) + 716  [0x181154edc]
+    +       486 -[UIEventFetcher threadMain]  (in UIKitCore) + 404  [0x1861d7ad4]
+    +         486 -[NSRunLoop(NSRunLoop) runUntilDate:]  (in Foundation) + 60  [0x18112fc68]
+    +           486 -[NSRunLoop(NSRunLoop) runMode:beforeDate:]  (in Foundation) + 208  [0x18112fa4c]
+    +             486 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 496  [0x18041c904]
+    +               486 __CFRunLoopRun  (in CoreFoundation) + 1128  [0x180421978]
+    +                 486 __CFRunLoopServiceMachPort  (in CoreFoundation) + 156  [0x1804227c0]
+    +                   486 mach_msg  (in libsystem_kernel.dylib) + 20  [0x102c0cef0]
+    +                     486 mach_msg_overwrite  (in libsystem_kernel.dylib) + 484  [0x102c14c44]
+    +                       486 mach_msg2_internal  (in libsystem_kernel.dylib) + 72  [0x102c1de84]
+    +                         486 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x102c0cb70]
+    486 Thread_134260
+    + 486 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x102c79a28]
+    +   486 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x102c7ac74]
+    +     486 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x102c0e698]
+    196 Thread_132338
+      196 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x102c79a28]
+        196 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x102c7ac74]
+          196 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x102c0e698]
+
+Total number in stack (recursive counted multiple, when >=5):
+        5       +[XCTContext _runInChildOfContext:forTestCase:markAsReportingBase:block:]  (in XCTestCore) + 164  [0x102fff4e0]
+        5       +[XCTContext runInContextForTestCase:markAsReportingBase:block:]  (in XCTestCore) + 96  [0x102fff3e8]
+
+Sort by top of stack, same collapsed (when >= 5):
+        __workq_kernreturn  (in libsystem_kernel.dylib)        682
+        __semwait_signal  (in libsystem_kernel.dylib)        486
+        mach_msg2_trap  (in libsystem_kernel.dylib)        486
+
+Binary Images:
+       0x102058000 -        0x10205d14b +com.fooddashy.essai.tests.xctrunner (1.0 - 1) <4B3AB1DC-491B-3CC2-B11F-778E188053BF> /Users/*/Library/Developer/CoreSimulator/Devices/EA96C8DB-9CB6-4E34-9B93-0C7CE15C5288/data/Con
+       0x102070000 -        0x1020bee9b +dyld_sim (1378) <BA544D9A-46AB-3C59-A00F-ABA1479D2079> /Volumes/*/dyld_sim
+       0x102154000 -        0x102154e77 +lib_TestingInterop.dylib (1902) <9041177A-7662-332C-8391-B281790623F9> /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/lib_Tes
+       0x102170000 -        0x102223523  dyld (1.0.0 - 1387.2) <57F4E7E7-A497-38BB-A3D2-A459C622460B> /usr/lib/dyld
+       0x1022c8000 -        0x1022cf8a3  com.apple.dt.XCTest (16.0 - 24904) <8773B01C-31D0-34EB-BED2-FFB523EB2272> /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Fram
+       0x1022e4000 -        0x10233e96b  com.apple.dt.XCTAutomationSupport (16.0 - 24904) <B14D201B-D6DD-342C-BE52-9FFFC4D132EF> /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Develope
+       0x1023a0000 -        0x1023a693f  com.apple.dt.XCTestSupport (16.0 - 24904) <6862DD79-D8AD-377A-A09B-AD2D129A24D4> /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Libra
+       0x1023bc000 -        0x1023c43d3  libsystem_platform.dylib (375.120.2) <BF77EE79-A9D5-3EA9-AE07-7442B40F0EE9> /usr/lib/system/libsystem_platform.dylib
+       0x1023e8000 -        0x1023e8557  com.apple.performance.SignpostNotification (1.174.8 - 174.8) <64930330-365E-3217-9700-35AA1008DBEA> /Volumes/*/SignpostNotification.framework/SignpostNotification
+       0x102400000 -        0x1024992af +libRPAC.dylib (103) <843AE2A4-B2F6-3BA2-992E-095C9632DF73> /Volumes/*/libRPAC.dylib
+       0x102ab8000 -        0x102afb65f +libMainThreadChecker.dylib (64575.39.1) <7AF2E14E-10E0-3A05-A5DF-9775C2C6A88E> /Volumes/*/libMainThreadChecker.dylib
+       0x102c0c000 -        0x102c46ee7  libsystem_kernel.dylib (12377.161.15.701.48) <8FEA541A-C0CB-3E96-A6D0-19942C9B5C5D> /usr/lib/system/libsystem_kernel.dylib
+       0x102c78000 -        0x102c8410b  libsystem_pthread.dylib (539.100.4) <83AB28F7-C547-3BAC-841D-62F58D543A57> /usr/lib/system/libsystem_pthread.dylib
+       0x102ce0000 -        0x102ce0387 +libswiftUIKit.dylib (9126.5.5.2.103) <710BE927-BAC3-3B9E-B7CE-DBE0C5E8E2A5> /Volumes/*/libswiftUIKit.dylib
+       0x102cec000 -        0x102d17d9f  com.apple.metricmeasurement (0 - 1) <647486DE-B471-3526-894F-40F574823770> /Volumes/*/MetricMeasurement.framework/MetricMeasurement
+       0x102d60000 -        0x102d86f5f  com.apple.dt.instruments.DTXConnectionServices (16.0 - 64575.73.1) <A2674411-8F4F-3D47-96EF-48502EC139F7> /Volumes/*/DTXConnectionServices.framework/DTXConnectionServices
+       0x102e08000 -        0x102e0f2df  com.apple.dt.AutomationMode (1.0 - 1) <87AC4F92-DBBE-3B84-968E-BC3FE8B019E7> /Volumes/*/AutomationMode.framework/AutomationMode
+       0x102e78000 -        0x102e7adff  com.apple.accessibility.SpeakTypingServices (1.0 - 1) <FCA9C32B-F9D0-392D-A442-65BCDC6521E0> /Volumes/*/SpeakTypingServices.framework/SpeakTypingServices
+       0x102e94000 -        0x102e9c03f +libobjc-trampolines.dylib (951.7) <75FA6778-178F-394F-9C63-711780430596> /Volumes/*/libobjc-trampolines.dylib
+       0x102ea8000 -        0x102eadbcb  com.apple.dt.swift-testing.overlay.Foundation (1.0 - 1902) <3EDD8475-B9B6-3178-A879-609B4F8E2E7D> /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platfor
+       0x102ed0000 -        0x102ef2cff  com.apple.accessibility.AccessibilityPlatformTranslation (1.0 - 545.18) <D8718C84-DC1D-3FDA-807E-0A4C12A9FB1F> /Volumes/*/AccessibilityPlatformTranslation.framework/AccessibilityP
+       0x102f28000 -        0x102f365df  com.apple.dt.PreviewsServices (16.0 - 23.50.7) <03114EC6-7864-3EC1-99F1-AE4BEFF8380E> /Volumes/*/PreviewsServices.framework/PreviewsServices
+       0x102f58000 -        0x102f9215f  com.apple.accessibility.AccessibilityAudit (1.0 - 187.40) <09FA43BA-70DE-3AAD-AAD0-26359AD27945> /Volumes/*/AccessibilityAudit.framework/AccessibilityAudit
+       0x102ff4000 -        0x1030f26fb  com.apple.dt.XCTestCore (16.0 - 24904) <4BB39E92-1823-32D8-A676-5C13990D1256> /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/
+       0x1031f0000 -        0x1032d6c5b  com.apple.dt.XCUIAutomation (16.0 - 24904) <49193C4F-373C-3FCE-A99A-C140B6546116> /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Libr
+       0x1033ec000 -        0x10344a583 +libXCTestSwiftSupport.dylib (24904) <1662868E-5940-3E4E-B4C9-BACB4D37EEE7> /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/lib
+       0x103534000 -        0x1035a3cbf  com.apple.UIUnderstanding (1.0 - 1) <576E64EB-8AA4-3B1E-A89D-365C4DE0C7C8> /Volumes/*/UIUnderstanding.framework/UIUnderstanding
+       0x103a00000 -        0x103a00b99  com.apple.accessibility.AXAssetLoader (1.0 - 1) <F99C05FD-527C-3111-A9A3-211A079CD65A> /Volumes/*/AXGuestPassServices.framework/AXGuestPassServices
+       0x103a4c000 -        0x103ba0c27  com.apple.dt.swift-testing (1.0 - 1902) <C2C90BCE-5C54-3458-BA12-FBBDCD569A26> /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library
+       0x10407c000 -        0x10407fe5f  com.apple.SpeakThisServices (1.0 - 1) <3F7B53EF-0F58-39E9-92B9-00BC6C0F6666> /Volumes/*/SpeakThisServices.framework/SpeakThisServices
+       0x104238000 -        0x10426de0f +com.fooddashy.essai.tests (0) <6242B8D5-D733-3B3C-BC1B-D82B81DAF4CF> /Users/*/Library/Developer/CoreSimulator/Devices/EA96C8DB-9CB6-4E34-9B93-0C7CE15C5288/data/Containers/Bundle/A
+       0x1042a0000 -        0x1042a949f  com.apple.accessibility.AccessibilityUI (1.0 - 1) <62D9FC79-3F71-3256-A479-4221C156C030> /Volumes/*/AccessibilityUI.framework/AccessibilityUI
+       0x1042c4000 -        0x1042cab7f  com.apple.accessibility.AccessibilityUIShared (1.0 - 1) <C22EBBB2-7D2B-3377-B210-6F707509F76E> /Volumes/*/AccessibilityUIShared.framework/AccessibilityUIShared
+       0x1042e4000 -        0x1042ef39f  com.apple.AXFrontBoardUtils (1.0 - 1) <95E7BFAD-DF50-32F1-9E64-1AF971F7B4A4> /Volumes/*/AXFrontBoardUtils.framework/AXFrontBoardUtils
+       0x104338000 -        0x10435127f  com.apple.AccessibilitySettingsLoader (1.0 - 1.0) <B2090025-27E4-3129-91FA-FA07DA8B138D> /Volumes/*/AccessibilitySettingsLoader.bundle/AccessibilitySettingsLoader
+       0x1043c8000 -        0x1043ce5ff  com.apple.SwiftUI.axbundle (1.0 - 1.0) <7AF90D5C-2D70-350D-97CA-5852C7CAD4F6> /Volumes/*/SwiftUI
+       0x1043e8000 -        0x1043e995f  com.apple.StoreKitFramework.axbundle (1.0 - 1.0) <0758FA74-F009-31A0-97B6-1D42DC629C90> /Volumes/*/StoreKitFramework
+       0x1071d0000 -        0x1071d2bdf  com.apple.GeoServices.axbundle (1.0 - 1.0) <69D2FB7A-6D7C-3EDE-9495-629B7904ED32> /Volumes/*/GeoServices
+       0x1071e8000 -        0x10722017f  com.apple.VectorKit.axbundle (1.0 - 1.0) <77D298B9-0BAA-30BD-886F-D03401FF9B84> /Volumes/*/VectorKit
+       0x1072a0000 -        0x1072b441f  com.apple.AVKit.axbundle (1.0 - 1.0) <C5AC1369-B745-33DD-9237-CBAAD541CBE3> /Volumes/*/AVKit
+       0x1072f0000 -        0x1072f2cbf  com.apple.AVFoundation.axbundle (1.0 - 1.0) <6666E27C-1172-3F67-8C01-1D5581DDBC39> /Volumes/*/AVFoundation
+       0x107308000 -        0x10730a29f  com.apple.PrintKitUI.axbundle (1.0 - 1.0) <731C330D-EA63-31B4-8E19-E64B817F475F> /Volumes/*/PrintKitUI
+       0x10732c000 -        0x10733d8bf  com.apple.MapKitFramework.axbundle (1.0 - 1.0) <E47E82F2-C0CB-3371-85B9-B78F40DB406A> /Volumes/*/MapKitFramework
+       0x107374000 -        0x10737571f  com.apple.LocalAuthenticationPrivateUI.axbundle (1.0 - 1.0) <5E156F45-ACF6-3F6F-A5DA-94EB3D8D8D75> /Volumes/*/LocalAuthenticationPrivateUI
+       0x1073b0000 -        0x1073bf03f  com.apple.PreferencesFramework.axbundle (1.0 - 1.0) <CECA756F-AD42-3681-8023-94C05C2E12C6> /Volumes/*/PreferencesFramework
+       0x107800000 -        0x10780867f  com.apple.PencilKit.axbundle (1.0 - 1.0) <C8EBE112-05EC-3487-B97F-F77843CDC252> /Volumes/*/PencilKit
+       0x107838000 -        0x10783ca5f  com.apple.Pegasus.axbundle (1.0 - 1.0) <0FBF63D2-9902-3A7B-B6B4-F29EB5638A1A> /Volumes/*/Pegasus
+       0x107858000 -        0x10785b8ff  com.apple.AuthKitUI.axbundle (1.0 - 1.0) <B8CC0012-C435-3F5C-AAA9-B375481B9197> /Volumes/*/AuthKitUI
+       0x10787c000 -        0x10787d39f  com.apple.MapKitSwiftUI.axbundle (1.0 - 1.0) <D539F27B-D985-3AE1-929B-7B12F73A5DE5> /Volumes/*/MapKitSwiftUI
+       0x107890000 -        0x10789179f  com.apple.WebUI.axbundle (1.0 - 1.0) <9D4AC2BF-64B7-34C3-A76A-3E5EEC8B435B> /Volumes/*/WebUI
+       0x1078a4000 -        0x1078aaa5f  com.apple.CameraEditKitFramework.axbundle (1.0 - 1.0) <C3928354-A6E7-3A5B-8A3F-244277D3A975> /Volumes/*/CameraEditKitFramework
+       0x1078cc000 -        0x1078da53f  com.apple.MessageUIFramework.axbundle (1.0 - 1.0) <162F15AD-997D-3118-9693-16117C01F217> /Volumes/*/MessageUIFramework
+       0x108148000 -        0x10814cebf  com.apple.OnBoardingKit.axbundle (1.0 - 1.0) <C6EBC480-0528-3736-AE26-E5CE87EE9E24> /Volumes/*/OnBoardingKit
+       0x10816c000 -        0x10816da7f  com.apple.FrontBoard.axbundle (1.0 - 1.0) <FA25F3DC-A3E7-344D-8680-FFB8D8BBA712> /Volumes/*/FrontBoard
+       0x108184000 -        0x108189e5f  com.apple.VisionKitCore.axbundle (1.0 - 1.0) <19F94CE6-06B0-35FE-8660-251B54F1BCBC> /Volumes/*/VisionKitCore
+       0x1081a4000 -        0x1081a985f  com.apple.TelephonyUIFramework.axbundle (1.0 - 1.0) <3B6B5DA7-09A6-3441-8C4B-A04351314E29> /Volumes/*/TelephonyUIFramework
+       0x10820c000 -        0x1082117df  com.apple.LinkPresentation.axbundle (1.0 - 1.0) <7BAD0605-47F6-3470-9C28-AE38795FEC45> /Volumes/*/LinkPresentation
+       0x108234000 -        0x1082365df  com.apple.BannerKit.axbundle (1.0 - 1.0) <D218B31F-3012-30CD-8DDA-3D6931C32056> /Volumes/*/BannerKit
+       0x108248000 -        0x108249e9f  com.apple.SafariSharedUI.axbundle (1.0 - 1.0) <C7D2CBA1-9CE4-3871-B70E-AE820A7E5016> /Volumes/*/SafariSharedUI
+       0x10825c000 -        0x108262f1f  com.apple.MediaPlayerFramework.axbundle (1.0 - 1.0) <48FD27DE-8063-3AD3-A7D1-A5FBCBAA86FB> /Volumes/*/MediaPlayerFramework
+       0x108280000 -        0x108281a7f  com.apple.HelpKit.axbundle (1.0 - 1.0) <3F1536BC-DF40-3D0F-8E19-B92C404586C7> /Volumes/*/HelpKit
+       0x1082d0000 -        0x1082d65df  com.apple.WebKit.axbundle (1.0 - 1.0) <C4FEE53E-C78E-3488-8B37-729CA8C24B42> /Volumes/*/WebKit
+       0x1082f4000 -        0x1082f5f7f  com.apple.RealityFoundation.axbundle (1.0 - 1.0) <6C245B7D-6C04-31D7-9CA0-27091B29C32E> /Volumes/*/RealityFoundation
+       0x108350000 -        0x10835499f  com.apple.PhotosFramework.axbundle (1.0 - 1.0) <BB735A91-188F-3375-861E-F575CD66C934> /Volumes/*/PhotosFramework
+       0x108374000 -        0x108375e7f  com.apple.BaseBoardUI.axbundle (1.0 - 1.0) <D6F22E82-711E-320C-885E-212BA2C1CCD1> /Volumes/*/BaseBoardUI
+       0x108414000 -        0x1084176bf  com.apple.TemplateKit.axbundle (1.0 - 1.0) <C38F403D-BFC7-3536-8729-1AF2DF6907CF> /Volumes/*/TemplateKit
+       0x108438000 -        0x10843929f  com.apple.DocumentManager.axbundle (1.0 - 1.0) <58EF3BA3-E06C-3BD1-ACBE-35B08C6967F7> /Volumes/*/DocumentManager
+       0x108498000 -        0x10849935f  com.apple.iTunesStoreFramework.axbundle (1.0 - 1.0) <A993165B-1F1F-3D06-8A5E-CB11AD040BF5> /Volumes/*/iTunesStoreFramework
+       0x1084ac000 -        0x1084b229f  com.apple.SpringBoardFoundation.axbundle (1.0 - 1.0) <52B4D5A8-2690-3BC9-8673-D7A62836A1A3> /Volumes/*/SpringBoardFoundation
+       0x10851c000 -        0x10851f9ff  com.apple.RemoteUIFramework.axbundle (1.0 - 1.0) <4A54E5B6-2B65-3313-92EA-30DB28351F4D> /Volumes/*/RemoteUIFramework
+       0x108534000 -        0x10853633f  com.apple.ProxCardKit.axbundle (1.0 - 1.0) <DF7682D0-F89F-3EE7-99D4-43C15939E707> /Volumes/*/ProxCardKit
+       0x10854c000 -        0x10854d41f  com.apple.SearchFoundation.axbundle (1.0 - 1.0) <9E05692B-6173-3F48-A416-8E3DDA1F97A5> /Volumes/*/SearchFoundation
+       0x1085e0000 -        0x1085ea15f  com.apple.SpringBoardUIServices.axbundle (1.0 - 1.0) <635CC60A-E8BA-31F5-BB86-9D9BCA16CD22> /Volumes/*/SpringBoardUIServices
+       0x1086e4000 -        0x1086eef1f  com.apple.SafariServices.axbundle (1.0 - 1.0) <16932754-8F9B-3ABC-B970-DBB2542B3447> /Volumes/*/SafariServices
+       0x1087e8000 -        0x1087ecbbf  com.apple.ShareSheet.axbundle (1.0 - 1.0) <C5BE704E-C3B6-38E3-9E48-286503E9EF24> /Volumes/*/ShareSheet
+       0x10880c000 -        0x10880d87f  com.apple.AuthenticationServices.axbundle (1.0 - 1.0) <2E82650D-74C4-3A44-859A-77412F601ADF> /Volumes/*/AuthenticationServices
+       0x10886c000 -        0x10887299f  com.apple.ContactsAutocompleteUI.axbundle (1.0 - 1.0) <A3869774-602B-3DE7-A78E-A0EC18D45E48> /Volumes/*/ContactsAutocompleteUI
+       0x108890000 -        0x10889163f  com.apple.AssistantServices.axbundle (1.0 - 1.0) <F94FD084-F7CD-33CC-B320-82DC11C66675> /Volumes/*/AssistantServices
+       0x108934000 -        0x108b27d3f  com.apple.UIKit.axbundle (1.0.0 - 1.0) <D3D808D1-AB02-3566-B2DD-1B139F8E9569> /Volumes/*/UIKit
+       0x108d84000 -        0x108d9433f  com.apple.PDFKit.axbundle (1.0 - 1) <28C3836E-26BF-33E8-B314-C410734F7B1A> /Volumes/*/PDFKit
+       0x108e08000 -        0x108e108ff  com.apple.WebKitLegacy.axbundle (1.0 - 1.0) <94FD1998-F544-375C-BC46-48D0BFCD4F97> /Volumes/*/WebKitLegacy
+       0x108e2c000 -        0x108e2d43f  com.apple.IntentsUI.axbundle (1.0 - 1.0) <2CEAAC55-35DD-3814-93AD-6A5B4C7FA2DE> /Volumes/*/IntentsUI
+       0x108f0c000 -        0x108f0de9f  com.apple.PhotoLibraryServices.axbundle (1.0 - 1.0) <17CE1275-E674-3FF1-A161-10F3E2FF7831> /Volumes/*/PhotoLibraryServices
+       0x108f24000 -        0x108f40b7f  com.apple.WebCore.axbundle (1.0 - 1.0) <78ED53E5-ABCD-33B0-896D-8AC108262342> /Volumes/*/WebCore
+       0x108f98000 -        0x108f9983f  com.apple.CoverSheetKit.axbundle (1.0 - 1.0) <D09E68E1-8440-3F19-8DAC-9F4D6C7DE5BE> /Volumes/*/CoverSheetKit
+       0x1090d8000 -        0x1090e33df  com.apple.AnnotationKit.axbundle (1.0 - 1.0) <739CB7A6-0755-3D91-99CA-CD8AD88E15E2> /Volumes/*/AnnotationKit
+       0x10911c000 -        0x10913151f  com.apple.MobileSafariFramework.axbundle (1.0 - 1.0) <087386F4-446E-383D-9956-34D21B2BAFF1> /Volumes/*/MobileSafariFramework
+       0x10920c000 -        0x10922635f  com.apple.EventKitUIFramework.axbundle (1.0 - 1.0) <3384BCFE-9AA3-3224-A57A-8FBCE7CADFF1> /Volumes/*/EventKitUIFramework
+       0x1092ac000 -        0x1092c2b3f  com.apple.ContactsUI.axbundle (1.0 - 1) <FF9385C2-6D6F-3ECD-BFB3-D7270241CA3C> /Volumes/*/ContactsUI
+       0x180038000 -        0x180074943 +libobjc.A.dylib (951.7) <727C4040-5E6D-3DAE-B22C-9A337D46C34F> /Volumes/*/libobjc.A.dylib
+       0x180075000 -        0x1800a01d2 +libdyld.dylib (1378) <2B7568E6-5EEE-33E0-B471-2FDAAE4FF448> /Volumes/*/libdyld.dylib
+       0x1800a1000 -        0x1800bf01f +libsystem_trace.dylib (1861.120.4) <4138F7EF-2588-38B1-9977-1502A60E2E36> /Volumes/*/libsystem_trace.dylib
+       0x1800c0000 -        0x18010481f +libxpc.dylib (3102.120.13) <FF603B08-461E-35C4-82E6-3AD8E5D12848> /Volumes/*/libxpc.dylib
+       0x180105000 -        0x180107da8 +libsystem_blocks.dylib (96) <A5FDF1FF-B793-3574-8903-D24571EACD25> /Volumes/*/libsystem_blocks.dylib
+       0x180108000 -        0x1801842b7 +libsystem_c.dylib (1752.120.2) <05F4B01B-E685-39FA-93F3-DE10CD9B511A> /Volumes/*/libsystem_c.dylib
+       0x180185000 -        0x1801ca3bf +libdispatch.dylib (1542.100.32) <42B50931-38D5-3A5D-90EF-0FD7239C408D> /Volumes/*/libdispatch.dylib
+       0x1801cb000 -        0x18021213f +libsystem_malloc.dylib (812.100.31) <F71AEB05-0D59-37BA-B0F2-457432BB09B5> /Volumes/*/libsystem_malloc.dylib
+       0x180213000 -        0x1802bd50f +libcorecrypto.dylib (1922.122.1) <730B0835-7D7B-35A3-B73E-7FC1D2C4403E> /Volumes/*/libcorecrypto.dylib
+       0x1802be000 -        0x1802d66df +libc++abi.dylib (2100.43) <CA04D801-3E4B-3A57-AEAD-0A5EB2DB0671> /Volumes/*/libc++abi.dylib
+       0x1802d7000 -        0x1802df38b +libsystem_darwin.dylib (1752.120.2) <C063C99F-5786-3246-A3D5-1FDB58B6E724> /Volumes/*/libsystem_darwin.dylib
+       0x1802e0000 -        0x18036909f +libc++.1.dylib (2100.43) <FD646C4C-99C5-3828-8199-3A66A48FF1A1> /Volumes/*/libc++.1.dylib
+       0x18036a000 -        0x18038e713 +libsystem_info.dylib (600) <29821F88-C763-338E-A4CC-4FB7C6FB5D35> /Volumes/*/libsystem_info.dylib
+       0x18038f000 -        0x1807c04ff  com.apple.CoreFoundation (6.9 - 5026.5.4) <E74D7B62-0AAC-3013-A55B-F15135D4BD2E> /Volumes/*/CoreFoundation.framework/CoreFoundation
+       0x1807c1000 -        0x18083f74f  com.apple.SystemConfiguration (1.21 - 1.21) <374CDDD1-FAE2-39A7-B824-6F019733EB4F> /Volumes/*/SystemConfiguration.framework/SystemConfiguration
+       0x180840000 -        0x1815f8ddf  com.apple.Foundation (6.9 - 5026.5.4) <2CC9FCE0-08F9-3A0D-8A2F-6DB229462DE5> /Volumes/*/Foundation.framework/Foundation
+       0x1815f9000 -        0x1816264bb +libCRFSuite.dylib (55) <FE8035C1-8537-39AE-A899-1E34ECBA2DCB> /Volumes/*/libCRFSuite.dylib
+       0x181627000 -        0x1818626df  com.apple.CoreServices (839 - 839) <27D2320D-91DF-3974-A815-FBEE4375327A> /Volumes/*/CoreServices.framework/CoreServices
+       0x181863000 -        0x1819cac4f +libSparse.dylib (184.80.2) <31390263-73E7-304B-B2E7-E86F3889F9C7> /Volumes/*/Accelerate.framework/Frameworks/vecLib.framework/libSparse.dylib
+       0x1819cb000 -        0x181ea971f  com.apple.ImageIO (3.3.0 - 2784.5.4) <3F851F82-F2EF-3EB4-8AB8-5556EA0E05E9> /Volumes/*/ImageIO.framework/ImageIO
+       0x181eaa000 -        0x181ead09f  com.apple.ConstantClasses (1.0 - 1) <60CE0423-E7B4-3646-A945-6DFB11D6EA8C> /Volumes/*/ConstantClasses.framework/ConstantClasses
+       0x181eae000 -        0x18209ae1f  com.apple.CoreText (877.4.0.7 - 877.4.0.7) <384D2572-6E61-33B4-8CBC-FFFCB002A1D2> /Volumes/*/CoreText.framework/CoreText
+       0x18209b000 -        0x1822650ff  com.apple.Security (10.0 - 61901.120.67) <0AF8A4FB-209E-31F7-BA57-F4084C1D23AF> /Volumes/*/Security.framework/Security
+       0x182266000 -        0x182307b9f  com.apple.framework.IOKit (2.0.2 - 100231.120.3) <21AB2359-DEEC-3444-94FE-B7257E43BE34> /Volumes/*/IOKit.framework/Versions/A/IOKit
+       0x182308000 -        0x18234c3bf +libMobileGestalt.dylib (1484.120.3) <06EA7BBC-E1AB-355C-A64D-5BEBF4B405E2> /Volumes/*/libMobileGestalt.dylib
+       0x18234d000 -        0x1823a6ed3 +libprotobuf.dylib (7019) <FCC04CC2-33D7-3A5C-8D9A-469DDDE67D59> /Volumes/*/libprotobuf.dylib
+       0x1823a7000 -        0x1823b89d7 +libprotobuf-lite.dylib (7019) <57CB1D39-AB9F-3169-92EF-A8D8DCC347B8> /Volumes/*/libprotobuf-lite.dylib
+       0x1823b9000 -        0x182669089 +libicucore.A.dylib (76142.5.1) <318B67C1-A854-3B53-A06D-DBDD2EFBD54C> /Volumes/*/libicucore.A.dylib
+       0x18266a000 -        0x182699b2f  com.apple.CoreServicesInternal (505 - 505) <D9600BA2-CAA8-363E-B89E-2FD636FB3847> /Volumes/*/CoreServicesInternal.framework/CoreServicesInternal
+       0x18269a000 -        0x1826d555f  com.apple.awd (1.0 - 998) <9815983F-2217-340A-A8EC-6C0CEAF09019> /Volumes/*/WirelessDiagnostics.framework/WirelessDiagnostics
+       0x1826d6000 -        0x182706107 +libAWDSupport.dylib (998) <422DD41B-04C6-3E2D-84BE-FBF9AFD49D37> /Volumes/*/libAWDSupport.dylib
+       0x182707000 -        0x182b3fe9f  com.apple.audio.CoreAudio (5.0 - 5.0) <398A1360-D118-3052-883A-72DD43598702> /Volumes/*/CoreAudio.framework/CoreAudio
+       0x182b40000 -        0x182fdb6ff  com.apple.CoreImage (19.0.0 - 1592.120.2) <CB5D4257-A9DA-3C24-A892-4B53C6C04279> /Volumes/*/CoreImage.framework/CoreImage
