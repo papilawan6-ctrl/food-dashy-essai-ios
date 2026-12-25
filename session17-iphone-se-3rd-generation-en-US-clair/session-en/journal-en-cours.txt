@@ -13,3 +13,26 @@ Test Suite 'EssaiUITests.xctest' started at 2026-12-25 15:16:30.277.
 Test Suite 'EssaiUITests' started at 2026-12-25 15:16:30.277.
 Test Case '-[EssaiUITests.EssaiUITests testSession]' started.
     t =     0.00s Start Test at 2026-12-25 15:16:30.278
+    t =     0.67s Set Up
+    t =     0.67s Find the Application 'com.apple.springboard'
+NOTE [   1 s] SESSION : iOS 17.5 ; écran 375 x 667
+    t =     0.81s Open com.apple.mobilesafari
+    t =     0.81s     Launch com.apple.mobilesafari
+    t =     3.81s         Setting up automation session
+    t =     3.96s         Wait for com.apple.mobilesafari to idle
+    t =    10.44s Opening default application for URL https://essai.example.com/session.html?pose=1
+    t =    10.54s     Wait for com.apple.mobilesafari to idle
+    t =    19.71s Find the Application 'com.apple.mobilesafari'
+NOTE [  20 s] HEURE 1798211810.10 pose 1 : page lue (https://essai.example.com)
+    t =    19.90s Find the Application 'com.apple.mobilesafari'
+    t =    21.96s Find the Application 'com.apple.mobilesafari'
+NOTE [  22 s] HEURE 1798211812.29 menu : appui
+    t =    22.02s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
+    t =    22.02s     Wait for com.apple.mobilesafari to idle
+    t =    22.02s     Find the Application 'com.apple.mobilesafari'
+    t =    22.06s     Check for interrupting elements affecting "Safari" Application
+    t =    22.09s     Synthesize event
+    t =    22.09s         Find the Application 'com.apple.mobilesafari'
+    t =    22.12s         Find the Application 'com.apple.mobilesafari'
+    t =    22.14s         Find the Application 'com.apple.mobilesafari'
+    t =    22.63s     Wait for com.apple.mobilesafari to idle
