@@ -1,0 +1,196 @@
+Attributes: Application, 0x109859b80, pid: 47465, label: 'Safari'
+Element subtree:
+ →Application, 0x109859b80, pid: 47465, label: 'Safari'
+    Window (Main), 0x10985b980, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x1098592c0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x10985a940, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x109858c80, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x109858dc0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=47BDAFED-6233-436D-98D3-4E2E0D629855&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false'
+            Other, 0x10985a580, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x109858640, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x10985bd40, {{0.0, 0.0}, {375.0, 7.0}}
+                  Other, 0x10985a1c0, {{0.0, 0.0}, {375.0, 7.0}}
+                  Other, 0x10985b0c0, {{0.0, 0.0}, {375.0, 7.0}}
+                Other, 0x109859180, {{0.0, 0.0}, {375.0, 20.0}}
+                ScrollView, 0x10985ad00, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x10985b700, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x109859a40, {{0.0, 0.0}, {375.0, 60.0}}
+                  Other, 0x10985b840, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x10985ae40, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=77B6CAD4-D0CE-4E5E-98BF-0B8CEC196973&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=47840'
+                    WebView, 0x10985aa80, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'WebView'
+                      WebView, 0x109859540, {{0.0, 0.0}, {375.0, 667.0}}
+                        Other, 0x10985abc0, {{0.0, 0.0}, {375.0, 20.0}}
+                        Other, 0x109859cc0, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x109859f40, {{0.0, 529.0}, {375.0, 138.0}}
+                        Other, 0x10985bc00, {{0.0, 0.0}, {375.0, 667.0}}
+                        WebView, 0x109859e00, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x109858b40, {{0.0, 0.0}, {375.0, 667.0}}
+                            Other, 0x10985b340, {{0.0, 0.0}, {375.0, 667.0}}
+                              Other, 0x10985be80, {{0.0, 20.0}, {375.0, 667.0}}
+                                Other, 0x10985a080, {{0.0, 20.0}, {375.0, 958.0}}, label: 'View More ↓ «Add to Home Screen»'
+                                  Other, 0x10985b480, {{0.0, 0.0}, {0.0, 0.0}}, Disabled
+                                  Other, 0x10985af80, {{0.0, 0.0}, {0.0, 0.0}}, Disabled
+                                  Other, 0x10985a800, {{0.0, 20.0}, {375.0, 549.0}}, label: 'Instalar Food Dashy, web dialog'
+                                    Other, 0x109859400, {{27.0, 41.0}, {133.0, 27.0}}, label: 'Continúa abajo', value: 2, Focused
+                                      StaticText, 0x10985bac0, {{27.0, 43.0}, {133.0, 24.0}}, label: 'Continúa abajo', value: Continúa abajo, Focused
+                                    Button, 0x109859680, {{238.0, 33.0}, {65.0, 44.0}}, label: 'Repetir'
+                                    Button, 0x10985a440, {{312.0, 33.0}, {44.0, 44.0}}, label: 'Cerrar'
+                                    Other, 0x10985b5c0, {{126.0, 79.0}, {227.0, 182.0}}
+                                      Other, 0x10985a300, {{126.0, 85.0}, {227.0, 35.0}}
+                                        StaticText, 0x10985a6c0, {{143.0, 93.0}, {10.0, 19.0}}, label: '2', value: 2
+                                        StaticText, 0x10985b200, {{167.0, 91.0}, {43.0, 20.0}}, label: 'Share', value: Share
+                                      Other, 0x106a3b700, {{126.0, 130.0}, {227.0, 35.0}}
+                                        StaticText, 0x106a39400, {{143.0, 138.0}, {10.0, 19.0}}, label: '3', value: 3
+                                        StaticText, 0x106a3bc00, {{167.0, 135.0}, {79.0, 20.0}}, label: 'View More', value: View More
+                                      Other, 0x106a392c0, {{126.0, 175.0}, {227.0, 35.0}}
+                                        StaticText, 0x106a3bd40, {{143.0, 183.0}, {10.0, 19.0}}, label: '4', value: 4
+                                        StaticText, 0x106a3b840, {{167.0, 180.0}, {150.0, 20.0}}, label: 'Add to Home Screen', value: Add to Home Screen
+                                      Other, 0x106a3b480, {{126.0, 219.0}, {227.0, 35.0}}
+                                        StaticText, 0x106a3b980, {{143.0, 227.0}, {10.0, 19.0}}, label: '5', value: 5
+                                        StaticText, 0x106a3bac0, {{167.0, 227.0}, {31.0, 20.0}}, label: 'Add', value: Add
+                        Other, 0x10a99d040, {{0.0, 569.0}, {375.0, 98.0}}
+                        Other, 0x10a99db80, {{342.0, 20.0}, {30.0, 647.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                          Other, 0x10a99f840, {{369.0, 23.0}, {3.0, 397.5}}
+                        Other, 0x10a99f700, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                          Other, 0x10a99f5c0, {{3.0, 661.0}, {366.0, 3.0}}
+                        Other, 0x10a99de00, {{342.0, 20.0}, {30.0, 647.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                          Other, 0x10a99ef80, {{369.0, 23.0}, {3.0, 397.5}}
+                        Other, 0x10a99fe80, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                          Other, 0x10a99cdc0, {{3.0, 661.0}, {366.0, 3.0}}
+                  Other, 0x10a99ea80, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x10a99ebc0, {{-39.0, 661.0}, {36.0, 3.0}}
+            Other, 0x10a99f980, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'CapsuleViewController'
+              Other, 0x10a99e940, {{0.0, 569.0}, {375.0, 98.0}}
+                Other, 0x10a99e080, {{0.0, 569.0}, {375.0, 98.0}}
+                  Other, 0x10a99e800, {{0.0, 569.0}, {375.0, 98.0}}
+                    Other, 0x10a99ee40, {{0.0, 569.0}, {375.0, 98.0}}
+                      Other, 0x10a99f0c0, {{0.0, 569.0}, {375.0, 98.0}}
+                        Other, 0x10a9a5680, {{0.0, 569.0}, {375.0, 98.0}}
+                          Other, 0x10a9a4640, {{0.0, 569.0}, {375.0, 98.0}}
+                      Other, 0x10a9a6bc0, {{0.0, 569.0}, {375.0, 98.0}}
+                        Other, 0x10a9a75c0, {{0.0, 569.0}, {375.0, 98.0}}
+                Other, 0x10a9a6800, {{34.0, 585.0}, {48.0, 48.0}}
+                  Other, 0x10a9a66c0, {{34.0, 585.0}, {48.0, 48.0}}
+                    Button, 0x10a9a7340, {{34.0, 585.0}, {48.0, 48.0}}, identifier: 'BackButton', label: 'Back', Disabled
+                Other, 0x10a9a70c0, {{90.0, 585.0}, {195.0, 48.0}}
+                  Other, 0x10a9a6440, {{90.0, 585.0}, {195.0, 48.0}}
+                    Other, 0x10a9a5b80, {{90.0, 585.0}, {195.0, 48.0}}
+                      Other, 0x10a9a6940, {{90.0, 585.0}, {195.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x10a9a4780, {{90.0, 585.0}, {48.0, 48.0}}, identifier: 'MoreMenuButton', label: 'Page Menu'
+                          StaticText, 0x10a9a7700, {{90.0, 585.0}, {0.0, 0.0}}
+                        TextField, 0x10a9a5cc0, {{140.0, 599.0}, {101.0, 20.5}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎fooddashy.com
+                        Button, 0x10a9a7200, {{254.0, 598.0}, {18.0, 22.0}}, identifier: 'ReloadButton', label: 'refresh'
+                Other, 0x10a9a7e80, {{293.0, 585.0}, {48.0, 48.0}}
+                  Other, 0x10a9a6f80, {{293.0, 585.0}, {48.0, 48.0}}
+                    Button, 0x10a9a6d00, {{293.0, 585.0}, {48.0, 48.0}}, identifier: 'TabOverviewButton', label: 'Tabs'
+      Other, 0x10a9a5e00, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x10a9a6580, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup'
+        Popover, 0x10a9a48c0, {{9.0, 282.0}, {357.0, 376.0}}
+          Other, 0x10a9a7c00, {{9.0, 282.0}, {357.0, 376.0}}
+            Other, 0x10a9a61c0, {{9.0, 282.0}, {357.0, 376.0}}
+              Other, 0x10a9a4140, {{9.0, 282.0}, {357.0, 376.0}}
+                Other, 0x10a9a5900, {{9.0, 282.0}, {357.0, 376.0}}
+                  Other, 0x10a9a7ac0, {{9.0, 282.0}, {357.0, 376.0}}
+                    Other, 0x10a9a7840, {{9.0, 282.0}, {0.0, 0.0}}
+                      Other, 0x10a9a4500, {{9.0, 282.0}, {357.0, 376.0}}
+                        Other, 0x10a9a4c80, {{9.0, 282.0}, {357.0, 376.0}}
+                          Other, 0x10a9a5400, {{9.0, 282.0}, {357.0, 376.0}}
+                            Other, 0x10a9a4a00, {{9.0, 282.0}, {357.0, 376.0}}
+                              Other, 0x10a9a7480, {{9.0, 282.0}, {357.0, 376.0}}, identifier: 'ActivityListView'
+                                Other, 0x10a9a5540, {{9.0, 282.0}, {357.0, 376.0}}, identifier: 'ShareSheet.RemoteContainerView'
+                                  Other, 0x10a9a5a40, {{9.0, 282.0}, {357.0, 376.0}}
+                                    Other, 0x10a9a4f00, {{9.0, 282.0}, {357.0, 376.0}}
+                                      Other, 0x10a9a57c0, {{9.0, 282.0}, {357.0, 376.0}}
+                                        Other, 0x10a9a4280, {{9.0, 282.0}, {357.0, 376.0}}
+                                          Other, 0x10a9a43c0, {{9.0, 282.0}, {357.0, 376.0}}
+                                            Other, 0x10a9a4dc0, {{9.0, 282.0}, {357.0, 376.0}}
+                                              Other, 0x10a9a5040, {{9.0, 282.0}, {357.0, 376.0}}
+                                                NavigationBar, 0x113e23840, {{9.0, 282.0}, {357.0, 124.0}}, identifier: 'View More ↓ «Add to Home Screen»'
+                                                  Image, 0x113e23e80, {{32.0, 305.0}, {64.0, 64.0}}
+                                                  Other, 0x113e23d40, {{111.0, 305.0}, {232.0, 18.0}}, identifier: 'LP.CaptionBar.TopCaption', label: 'View More ↓ «Add to Home Screen»'
+                                                  Other, 0x113e23c00, {{111.0, 323.0}, {232.0, 20.0}}, identifier: 'LP.CaptionBar.BottomCaption', label: 'fooddashy.com'
+                                                  Button, 0x113e23ac0, {{111.0, 354.0}, {91.5, 36.0}}, label: 'Options '
+                                                    StaticText, 0x113e23980, {{123.0, 361.5}, {67.5, 20.5}}, label: 'Options '
+                                                Other, 0x113e23700, {{9.0, 282.0}, {357.0, 376.0}}
+                                                  Other, 0x113e235c0, {{9.0, 282.0}, {357.0, 376.0}}
+                                                    Other, 0x113e23480, {{9.0, 282.0}, {357.0, 376.0}}, identifier: 'shareSheet.activity.contentView'
+                                                      CollectionView, 0x114298000, {{9.0, 282.0}, {357.0, 376.0}}, identifier: 'activityCollectionView'
+                                                        Other, 0x114298140, {{9.0, 282.0}, {357.0, 376.0}}
+                                                          Other, 0x114298280, {{9.0, 282.0}, {357.0, 164.0}}
+                                                        Other, 0x1142983c0, {{9.0, 282.0}, {357.0, 376.0}}
+                                                          Other, 0x114298500, {{9.0, 282.0}, {357.0, 164.0}}
+                                                        ScrollView, 0x114298640, {{23.5, 406.0}, {328.0, 117.5}}
+                                                          Cell, 0x114298780, {{23.5, 406.0}, {82.0, 117.5}}, identifier: 'shareCell', label: 'News'
+                                                            Other, 0x1142988c0, {{23.5, 406.0}, {82.0, 117.5}}
+                                                              Other, 0x114298a00, {{23.5, 493.0}, {82.0, 14.5}}
+                                                                StaticText, 0x114298b40, {{23.5, 493.0}, {82.0, 14.5}}, identifier: 'cellTitleLabel', label: 'News'
+                                                                StaticText, 0x114298c80, {{23.5, 493.0}, {33.0, 30.5}}, identifier: 'cellTitleLabel', label: 'Apple Inc'
+                                                                Other, 0x114298dc0, {{23.5, 493.0}, {82.0, 14.5}}
+                                                              Image, 0x114298f00, {{33.0, 422.0}, {63.0, 63.0}}, identifier: 'activityImageView'
+                                                          Cell, 0x114299040, {{105.5, 406.0}, {82.0, 117.5}}, identifier: 'shareCell', label: 'Reminders'
+                                                            Other, 0x114299180, {{105.5, 406.0}, {82.0, 117.5}}
+                                                              Other, 0x1142992c0, {{105.5, 493.0}, {82.0, 14.5}}
+                                                                StaticText, 0x114299400, {{105.5, 493.0}, {82.0, 14.5}}, identifier: 'cellTitleLabel', label: 'Reminders'
+                                                                StaticText, 0x114299540, {{105.5, 493.0}, {33.0, 30.5}}, identifier: 'cellTitleLabel', label: 'Apple Inc'
+                                                                Other, 0x114299680, {{105.5, 493.0}, {82.0, 14.5}}
+                                                              Image, 0x1142997c0, {{115.0, 422.0}, {63.0, 63.0}}, identifier: 'activityImageView'
+                                                          Cell, 0x114299900, {{187.5, 406.0}, {82.0, 117.5}}, identifier: 'shareCell', label: 'Safari'
+                                                            Other, 0x114299a40, {{187.5, 406.0}, {82.0, 117.5}}
+                                                              Other, 0x114299b80, {{187.5, 493.0}, {82.0, 14.5}}
+                                                                StaticText, 0x114299cc0, {{187.5, 493.0}, {82.0, 14.5}}, identifier: 'cellTitleLabel', label: 'Safari'
+                                                                StaticText, 0x114299e00, {{187.5, 493.0}, {33.0, 30.5}}, identifier: 'cellTitleLabel', label: 'Apple Inc'
+                                                                Other, 0x114299f40, {{187.5, 493.0}, {82.0, 14.5}}
+                                                              Image, 0x11429a080, {{197.0, 422.0}, {63.0, 63.0}}, identifier: 'activityImageView'
+                                                          Cell, 0x11429a1c0, {{269.5, 406.0}, {82.0, 117.5}}, identifier: 'shareCell', label: 'More'
+                                                            Other, 0x11429a300, {{269.5, 406.0}, {82.0, 117.5}}
+                                                              Other, 0x11429a440, {{269.5, 493.0}, {82.0, 14.5}}
+                                                                StaticText, 0x11429a580, {{269.5, 493.0}, {82.0, 14.5}}, identifier: 'cellTitleLabel', label: 'More'
+                                                                StaticText, 0x11429a6c0, {{269.5, 493.0}, {33.0, 30.5}}, identifier: 'cellTitleLabel', label: 'Apple Inc'
+                                                                Other, 0x11429a800, {{269.5, 493.0}, {82.0, 14.5}}
+                                                              Image, 0x11429a940, {{279.0, 422.0}, {63.0, 63.0}}, identifier: 'activityImageView'
+                                                        Cell, 0x11429aa80, {{23.5, 524.5}, {82.0, 133.5}}, identifier: 'actionGroupCell', label: 'Copy'
+                                                          Other, 0x11429abc0, {{23.5, 524.5}, {82.0, 133.5}}
+                                                            Other, 0x11429ad00, {{32.0, 540.5}, {65.0, 65.0}}
+                                                            Image, 0x11429ae40, {{48.5, 554.5}, {32.0, 37.0}}, identifier: 'activityImageView', label: 'copy'
+                                                            Other, 0x11429af80, {{23.5, 611.5}, {82.0, 14.5}}
+                                                              StaticText, 0x11429b0c0, {{23.5, 611.5}, {82.0, 14.5}}, identifier: 'cellTitleLabel', label: 'Copy'
+                                                              StaticText, 0x11429b200, {{23.5, 611.5}, {33.0, 30.5}}, identifier: 'cellTitleLabel', label: 'Apple Inc'
+                                                              Other, 0x11429b340, {{23.5, 611.5}, {82.0, 14.5}}
+                                                        Other, 0x11429b480, {{32.0, 523.5}, {311.0, 1.0}}, identifier: 'collectionView.footerView'
+                                                        Cell, 0x11429b5c0, {{105.5, 524.5}, {82.0, 133.5}}, identifier: 'actionGroupCell', label: 'Add to Bookmarks'
+                                                          Other, 0x11429b700, {{105.5, 524.5}, {82.0, 133.5}}
+                                                            Other, 0x11429b840, {{114.0, 540.5}, {65.0, 65.0}}
+                                                            Image, 0x11429b980, {{130.5, 557.0}, {32.0, 32.5}}, identifier: 'activityImageView', label: 'bookmark'
+                                                            Other, 0x11429bac0, {{105.5, 611.5}, {82.0, 30.5}}
+                                                              StaticText, 0x11429bc00, {{105.5, 611.5}, {82.0, 30.5}}, identifier: 'cellTitleLabel', label: 'Add to Bookmarks'
+                                                              StaticText, 0x11429bd40, {{105.5, 611.5}, {33.0, 30.5}}, identifier: 'cellTitleLabel', label: 'Apple Inc'
+                                                              Other, 0x11429be80, {{105.5, 611.5}, {82.0, 30.5}}
+                                                        Cell, 0x114b6c000, {{187.5, 524.5}, {82.0, 133.5}}, identifier: 'actionGroupCell', label: 'Add to Reading List'
+                                                          Other, 0x114b6c140, {{187.5, 524.5}, {82.0, 133.5}}
+                                                            Other, 0x114b6c280, {{196.0, 540.5}, {65.0, 65.0}}
+                                                            Image, 0x114b6c3c0, {{212.5, 562.5}, {32.0, 21.5}}, identifier: 'activityImageView', label: 'reading list'
+                                                            Other, 0x114b6c500, {{187.5, 611.5}, {82.0, 30.5}}
+                                                              StaticText, 0x114b6c640, {{187.5, 611.5}, {82.0, 30.5}}, identifier: 'cellTitleLabel', label: 'Add to Reading List'
+                                                              StaticText, 0x114b6c780, {{187.5, 611.5}, {33.0, 30.5}}, identifier: 'cellTitleLabel', label: 'Apple Inc'
+                                                              Other, 0x114b6c8c0, {{187.5, 611.5}, {82.0, 30.5}}
+                                                        Cell, 0x114b6ca00, {{269.5, 524.5}, {82.0, 133.5}}, identifier: 'actionGroupCell', label: 'View More'
+                                                          Other, 0x114b6cb40, {{269.5, 524.5}, {82.0, 133.5}}
+                                                            Other, 0x114b6cc80, {{278.0, 540.5}, {65.0, 65.0}}
+                                                            Image, 0x114b6cdc0, {{294.5, 564.5}, {32.0, 18.0}}, identifier: 'activityImageView', label: 'go down'
+                                                            Other, 0x114b6cf00, {{269.5, 611.5}, {82.0, 14.5}}
+                                                              StaticText, 0x114b6d040, {{269.5, 611.5}, {82.0, 14.5}}, identifier: 'cellTitleLabel', label: 'View More'
+                                                              StaticText, 0x114b6d180, {{269.5, 611.5}, {33.0, 30.5}}, identifier: 'cellTitleLabel', label: 'Apple Inc'
+                                                              Other, 0x114b6d2c0, {{269.5, 611.5}, {82.0, 14.5}}
+                                                      Other, 0x114b6d400, {{32.0, 406.0}, {311.0, 1.0}}
+                                                Toolbar, 0x114b6d540, {{9.0, 282.0}, {357.0, 376.0}}, identifier: 'Toolbar', label: 'Toolbar'
+                                                  Other, 0x114b6d680, {{9.0, 282.0}, {357.0, 376.0}}
+    Window, 0x114b6d7c0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x114b6d900, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x114b6da40, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x109859b80, pid: 47465, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x114b6db80, pid: 47465, label: 'Safari'
+  }
