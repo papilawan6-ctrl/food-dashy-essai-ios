@@ -7,3 +7,21 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:8518B402-DE7B-4A03-852B-4B235F7AFD63, OS:18.6, name:essai-session18-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:8518B402-DE7B-4A03-852B-4B235F7AFD63, OS:18.6, name:essai-session18-iphone-se-3rd-generation-en-US-clair }
+2026-12-25 15:52:04.763439+0000 EssaiUITests-Runner[31611:87305] [Default] Running tests...
+2026-12-25 15:52:04.792356+0000 EssaiUITests-Runner[31611:87685] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-25 15:52:04.836162+0000 EssaiUITests-Runner[31611:87688] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 15:52:10.431.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 15:52:10.432.
+Test Suite 'EssaiUITests' started at 2026-12-25 15:52:10.432.
+Test Case '-[EssaiUITests.EssaiUITests testSession]' started.
+    t =     0.00s Start Test at 2026-12-25 15:52:10.432
+    t =     0.72s Set Up
+    t =     0.72s Find the Application 'com.apple.springboard'
+NOTE [   1 s] SESSION : iOS 18.6 ; écran 375 x 667
+    t =     0.95s Open com.apple.mobilesafari
+    t =     0.96s     Launch com.apple.mobilesafari
+    t =     1.88s         Setting up automation session
+    t =     2.21s         Wait for com.apple.mobilesafari to idle
+    t =     9.60s Opening default application for URL https://essai.example.com/session.html?pose=1
+    t =     9.75s     Wait for com.apple.mobilesafari to idle
