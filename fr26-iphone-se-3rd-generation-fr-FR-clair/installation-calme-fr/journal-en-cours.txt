@@ -7,3 +7,13 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:52D1A5E8-1783-48CC-B06E-450880998259, OS:26.5, name:essai-fr26-iphone-se-3rd-generation-fr-FR-clair }
 { platform:iOS Simulator, arch:x86_64, id:52D1A5E8-1783-48CC-B06E-450880998259, OS:26.5, name:essai-fr26-iphone-se-3rd-generation-fr-FR-clair }
+2026-12-25 14:08:46.836112+0000 EssaiUITests-Runner[38918:108709] [Default] Running tests...
+2026-12-25 14:08:46.970342+0000 EssaiUITests-Runner[38918:109177] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-25 14:08:47.015141+0000 EssaiUITests-Runner[38918:109177] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+objc[38918]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108794310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 14:08:54.399.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 14:08:54.405.
+Test Suite 'EssaiUITests' started at 2026-12-25 14:08:54.408.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-25 14:08:54.413
