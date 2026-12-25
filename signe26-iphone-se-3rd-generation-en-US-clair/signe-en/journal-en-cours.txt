@@ -1,42 +1,3 @@
-    t =   101.13s Find the Application 'com.apple.mobilesafari'
-    t =   102.19s Find the Application 'com.apple.mobilesafari'
-    t =   103.25s Find the Application 'com.apple.mobilesafari'
-    t =   104.31s Find the Application 'com.apple.mobilesafari'
-    t =   105.36s Find the Application 'com.apple.mobilesafari'
-    t =   106.44s Find the Application 'com.apple.mobilesafari'
-    t =   107.54s Find the Application 'com.apple.mobilesafari'
-    t =   108.64s Find the Application 'com.apple.mobilesafari'
-    t =   109.72s Find the Application 'com.apple.mobilesafari'
-    t =   110.81s Find the Application 'com.apple.mobilesafari'
-    t =   111.89s Find the Application 'com.apple.mobilesafari'
-    t =   112.99s Find the Application 'com.apple.mobilesafari'
-NOTE [ 114 s] page lue : non
-    t =   114.08s Find the Application 'com.apple.mobilesafari'
-NOTE [ 114 s] bulle de Safari fermée : « Close » x=324.5 y=400.0 l=26.0 h=26.0 milieu=337.5
-    t =   114.63s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   115.27s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   115.42s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (337.5, 413.0)
-    t =   115.42s     Wait for com.apple.mobilesafari to idle
-    t =   115.43s     Find the Application 'com.apple.mobilesafari'
-    t =   115.52s     Check for interrupting elements affecting "Safari" Application
-    t =   115.73s     Synthesize event
-    t =   115.74s         Find the Application 'com.apple.mobilesafari'
-    t =   115.79s         Find the Application 'com.apple.mobilesafari'
-    t =   115.84s         Find the Application 'com.apple.mobilesafari'
-    t =   116.45s     Wait for com.apple.mobilesafari to idle
-    t =   118.85s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   119.16s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   124.22s Find the Application 'com.apple.mobilesafari'
-NOTE [ 124 s] HEURE 1798183016.45 menu : appui
-    t =   124.33s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (316.5, 609.0)
-    t =   124.33s     Wait for com.apple.mobilesafari to idle
-    t =   124.35s     Find the Application 'com.apple.mobilesafari'
-    t =   124.39s     Check for interrupting elements affecting "Safari" Application
-    t =   124.52s     Synthesize event
-    t =   124.52s         Find the Application 'com.apple.mobilesafari'
-    t =   124.56s         Find the Application 'com.apple.mobilesafari'
-    t =   124.62s         Find the Application 'com.apple.mobilesafari'
-    t =   124.98s     Wait for com.apple.mobilesafari to idle
 NOTE [ 130 s] HEURE 1798183022.20 menu : ouvert
     t =   130.09s Find the Application 'com.apple.mobilesafari'
     t =   131.14s Find the Application 'com.apple.mobilesafari'
@@ -58,3 +19,42 @@ NOTE [ 132 s] partager : « Share » dans Safari id=ShareButton type=9 x=91.0 y=
     t =   138.53s Requesting snapshot of accessibility hierarchy for app with pid 49248
     t =   138.76s Find the Application 'com.apple.springboard'
     t =   140.26s Find the Application 'com.apple.mobilesafari'
+NOTE [ 147 s] HEURE 1798183039.30 feuille : ouverte
+    t =   147.17s Find the Application 'com.apple.mobilesafari'
+    t =   148.23s Find the Application 'com.apple.mobilesafari'
+    t =   148.44s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   149.17s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   150.11s Find the Application 'com.apple.mobilesafari'
+    t =   150.23s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   150.95s Requesting snapshot of accessibility hierarchy for app with pid 49248
+NOTE [ 151 s] en-voir-plus : « View More » dans Safari id=actionGroupCell type=75 x=269.5 y=525.0 l=82.0 h=133.5 milieu=310.5 ; visible sans glisser
+    t =   151.09s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (310.5, 591.8)
+    t =   151.09s     Wait for com.apple.mobilesafari to idle
+    t =   151.09s     Find the Application 'com.apple.mobilesafari'
+    t =   151.15s     Check for interrupting elements affecting "Safari" Application
+    t =   151.25s     Synthesize event
+    t =   151.26s         Find the Application 'com.apple.mobilesafari'
+    t =   151.31s         Find the Application 'com.apple.mobilesafari'
+    t =   151.39s         Find the Application 'com.apple.mobilesafari'
+    t =   151.77s     Wait for com.apple.mobilesafari to idle
+    t =   151.80s Find the Application 'com.apple.mobilesafari'
+NOTE [ 155 s] HEURE 1798183047.00 liste : ouverte
+NOTE [ 155 s] HEURE 1798183047.00 sur-ecran : avant l'appui
+    t =   154.88s Find the Application 'com.apple.mobilesafari'
+    t =   156.11s Find the Application 'com.apple.mobilesafari'
+    t =   156.56s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   159.38s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   160.55s Find the Application 'com.apple.mobilesafari'
+    t =   160.87s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   162.98s Requesting snapshot of accessibility hierarchy for app with pid 49248
+NOTE [ 163 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCell type=75 x=16.0 y=562.5 l=343.0 h=50.5 milieu=187.5 ; visible sans glisser
+    t =   163.39s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 587.8)
+    t =   163.39s     Wait for com.apple.mobilesafari to idle
+    t =   163.41s     Find the Application 'com.apple.mobilesafari'
+    t =   163.57s     Check for interrupting elements affecting "Safari" Application
+    t =   163.78s     Synthesize event
+    t =   163.80s         Find the Application 'com.apple.mobilesafari'
+    t =   163.95s         Find the Application 'com.apple.mobilesafari'
+    t =   164.20s         Find the Application 'com.apple.mobilesafari'
+    t =   164.76s     Wait for com.apple.mobilesafari to idle
+NOTE [ 165 s] HEURE 1798183057.22 sur-ecran : après l'appui
