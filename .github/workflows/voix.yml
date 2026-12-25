@@ -1,0 +1,11 @@
+# La voix française d'Apple et la jonction invisible de « collez-le » : voir voix.py.
+name: voix
+on:
+  workflow_dispatch: {}
+jobs:
+  voix:
+    runs-on: macos-26
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 voix.py
