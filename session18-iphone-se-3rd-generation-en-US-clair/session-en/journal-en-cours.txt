@@ -1,18 +1,3 @@
-    t =     1.18s Set Up
-    t =     1.18s Find the Application 'com.apple.springboard'
-NOTE [   2 s] SESSION : iOS 18.6 ; écran 375 x 667
-    t =     1.64s Open com.apple.mobilesafari
-    t =     1.64s     Launch com.apple.mobilesafari
-    t =     2.99s         Setting up automation session
-    t =     3.09s         Wait for com.apple.mobilesafari to idle
-    t =    10.25s Opening default application for URL https://localhost:8443/session.html?pose=1
-    t =    10.50s     Wait for com.apple.mobilesafari to idle
-    t =    18.77s Find the Application 'com.apple.mobilesafari'
-    t =    19.94s Find the Application 'com.apple.mobilesafari'
-    t =    21.02s Find the Application 'com.apple.mobilesafari'
-NOTE [  21 s] HEURE 1798210219.75 pose 1 : page lue (https://localhost:8443)
-    t =    21.23s Find the Application 'com.apple.mobilesafari'
-    t =    23.33s Find the Application 'com.apple.mobilesafari'
 NOTE [  24 s] HEURE 1798210222.04 menu : appui
     t =    23.42s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
     t =    23.42s     Wait for com.apple.mobilesafari to idle
@@ -58,3 +43,18 @@ NOTE [  36 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCel
     t =    36.57s         Find the Application 'com.apple.mobilesafari'
     t =    36.92s     Wait for com.apple.mobilesafari to idle
 NOTE [  37 s] HEURE 1798210235.95 sur-ecran : après l'appui
+NOTE [  62 s] HEURE 1798210260.98 fenetre : 25 secondes passées
+    t =    62.47s Requesting snapshot of accessibility hierarchy for app with pid 36153
+    t =    63.76s Requesting snapshot of accessibility hierarchy for app with pid 36153
+NOTE [  64 s] HEURE 1798210262.61 ajouter : avant l'appui
+    t =    63.99s Find the Application 'com.apple.mobilesafari'
+    t =    64.98s Find the Application 'com.apple.mobilesafari'
+    t =    65.13s Requesting snapshot of accessibility hierarchy for app with pid 36153
+    t =    66.52s Requesting snapshot of accessibility hierarchy for app with pid 36153
+NOTE [  67 s] ajouter : « Add » dans Safari id= type=9 x=327.0 y=46.0 l=40.0 h=44.0 milieu=347.0 ; visible sans glisser
+    t =    66.69s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (347.0, 68.0)
+    t =    66.69s     Wait for com.apple.mobilesafari to idle
+    t =    66.70s     Find the Application 'com.apple.mobilesafari'
+    t =    66.81s     Check for interrupting elements affecting "Safari" Application
+    t =    66.95s     Synthesize event
+    t =    66.96s         Find the Application 'com.apple.mobilesafari'
