@@ -7,3 +7,18 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:128DD4FE-A7CB-42BC-B9BC-C1F778A06EC2, OS:17.5, name:essai-session17-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:128DD4FE-A7CB-42BC-B9BC-C1F778A06EC2, OS:17.5, name:essai-session17-iphone-se-3rd-generation-en-US-clair }
+2026-12-25 14:34:16.495507+0000 EssaiUITests-Runner[30863:86070] [Default] Running tests...
+Test Suite 'Selected tests' started at 2026-12-25 14:34:19.770.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 14:34:19.771.
+Test Suite 'EssaiUITests' started at 2026-12-25 14:34:19.771.
+Test Case '-[EssaiUITests.EssaiUITests testSession]' started.
+    t =     0.00s Start Test at 2026-12-25 14:34:19.772
+    t =     0.44s Set Up
+    t =     0.44s Find the Application 'com.apple.springboard'
+NOTE [   1 s] SESSION : iOS 17.5 ; écran 375 x 667
+    t =     0.57s Open com.apple.mobilesafari
+    t =     0.57s     Launch com.apple.mobilesafari
+    t =     1.13s         Setting up automation session
+    t =     1.72s         Wait for com.apple.mobilesafari to idle
+    t =     6.88s Opening default application for URL https://localhost:8443/session.html?pose=1
+    t =     7.02s     Wait for com.apple.mobilesafari to idle
