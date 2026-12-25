@@ -65,9 +65,11 @@ for E in ${ESSAIS//,/ }; do
     champs) TEST=testChamps;;
     labo) TEST=testLabo CALMES=1; python3 -m http.server 8123 --bind 127.0.0.1 --directory labo > /dev/null 2>&1 &
           ;;
+    signe) TEST=testSigne CALMES=1;; # la page et son serveur : labo/signe.html, labo/serveur.py
     *) dit "essai inconnu : $ESSAI"; continue;;
   esac
   S=$D/$ESSAI-$APP; B=bruts/$NOM/$ESSAI-$APP; J=$B/journal.txt; mkdir -p "$S" "$B/direct"
+  [ "$ESSAI" = signe ] && { python3 labo/serveur.py labo "$PWD/$S/signes.txt" > /dev/null 2>&1 & }
   [ "$CALMES" = "$ACTUEL" ] || { regle $CALMES; eteint; demarre; calme 40 20; }
   # iOS 16.4 : une fois sur deux environ, le programme de test est lancé mais ne commence jamais (« Test runner never began executing tests »,
   # passages 35, 76 et 85), dans n'importe quelle langue. Quand il démarre, son premier relevé arrive en 17 à 81 secondes. Sans relevé après

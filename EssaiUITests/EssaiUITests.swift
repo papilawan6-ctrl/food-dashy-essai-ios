@@ -418,6 +418,47 @@ final class EssaiUITests: XCTestCase {
         fermeLaBulle(); garde("labo-haut", arbre: [safari]); safari.swipeUp(velocity: .fast); attends(2); garde("labo-bas")
     }
 
+    // ── Signe : que voit une page quand la fenêtre « Add to Home Screen » s'ouvre par-dessus elle ? (iOS 27 ne donne plus « blur »). La page
+    // labo/signe.html envoie tout à labo/serveur.py. Ici, l'heure exacte de chaque geste, pour rapprocher les deux. Deux ouvertures : la première
+    // est annulée, la deuxième va jusqu'à « Add ».
+    func heure(_ quoi: String) { note(String(format: "HEURE %.2f %@", Date().timeIntervalSince1970, quoi)) }
+    func ouvreLaFenetre(_ version: Int) -> Bool {
+        let x = version >= 27 ? 114.7 : version == 26 ? ecran.width - 58.5 : ecran.width / 2
+        let y = boutonsDuBas().min(by: { abs($0.cadre.midX - x) < abs($1.cadre.midX - x) })?.cadre.midY ?? ecran.height - 52
+        heure("menu : appui"); appuie(CGPoint(x: x, y: y), dans: safari); attends(3); heure("menu : ouvert")
+        if version >= 26 {
+            guard touche("partager", partager, .telephone) else { return false }
+            _ = cherche(voirPlus, .telephone, attente: 40); attends(6); heure("feuille : ouverte")
+            var ouverte = false
+            for _ in 1...4 where !ouverte {
+                guard touche("en-voir-plus", voirPlus, .telephone) else { return false }
+                ouverte = cherche(surEcran, .telephone, attente: 14) != nil
+            }
+            attends(2.5); heure("liste : ouverte")
+        }
+        heure("sur-ecran : avant l'appui")
+        guard touche("sur-ecran", surEcran, .telephone) else { return false }
+        heure("sur-ecran : après l'appui"); attends(25); heure("fenetre : 25 secondes passées")
+        return true
+    }
+    func testSigne() {
+        ecran = bureau.frame
+        let version = Int(UIDevice.current.systemVersion.split(separator: ".")[0]) ?? 0
+        note("SIGNE : iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height))")
+        defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
+        if safari.state != .runningForeground { safari.activate(); attends(3) }
+        XCUIDevice.shared.system.open(URL(string: "http://localhost:8123/signe.html")!); attends(10)
+        note("page lue : \(cherche(["LABO PRET"], .page, attente: 90) != nil ? "oui" : "non")")
+        fermeLaBulle(); garde("page", arbre: [safari]); attends(5)
+        guard ouvreLaFenetre(version) else { return }
+        garde("fenetre-1", arbre: [safari])
+        heure("annuler : avant l'appui"); _ = touche("annuler", ["Cancel", "Close"], .telephone, attente: 20, voisin: false); heure("annuler : après l'appui")
+        attends(8); garde("apres-annuler", arbre: [safari])
+        guard ouvreLaFenetre(version) else { return }
+        heure("ajouter : avant l'appui"); _ = touche("ajouter", ajouter, .telephone, attente: 30, voisin: false); heure("ajouter : après l'appui")
+        attends(12); garde("apres-ajouter")
+    }
+
     // ── S8 et S9 : les champs de moins de 16 points, et le téléphone couché ──
     // S8 : Safari agrandit-il la page quand on touche une liste ou un champ écrit en petit ? Mesuré sur la barre de l'app, qui est fixe : sa largeur
     // change avec l'agrandissement. S9 : téléphone couché, que cache l'encoche ? Rien n'est tapé, rien n'est envoyé.

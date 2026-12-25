@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Signe</title>
+<link rel="manifest" href="manifeste.json"><link rel="apple-touch-icon" href="icone.png"><meta name="apple-mobile-web-app-title" content="Signe">
+<style>body{font:16px/1.4 system-ui;background:#fff8f3;margin:0;padding:16px;min-height:160vh}#carre{width:40px;height:40px;background:#ea580c;animation:t 2s linear infinite}@keyframes t{50%{transform:translateX(200px)}}h2:focus{outline:0}</style>
+<h2 id="titre" tabindex="-1">Signe</h2><div id="carre"></div><p id="dit"></p><button id="fin">LABO PRET</button>
+<script>
+// Page d'essai du robot : que voit une page quand la fenêtre « Add to Home Screen » d'Apple s'ouvre par-dessus elle ? Tout est envoyé au petit
+// serveur du Mac, avec l'heure du téléphone. Aucune donnée, aucun autre site.
+let file=[],n=0;const dit=(quoi,...reste)=>{file.push(`${(Date.now()/1000).toFixed(2)} ${quoi} ${reste.join(" ")}`)};
+const envoie=()=>{if(!file.length)return;const lot=file;file=[];fetch("/note?n="+(++n),{method:"POST",body:lot.join("\n"),keepalive:true}).catch(()=>{file=lot.concat(file)})};setInterval(envoie,500);
+const vv=visualViewport,etat=()=>[`focus=${document.hasFocus()}`,`vis=${document.visibilityState}`,`actif=${document.activeElement&&(document.activeElement.id||document.activeElement.tagName)}`,`vv=${Math.round(vv.width)}x${Math.round(vv.height)}+${Math.round(vv.offsetTop)}@${vv.scale.toFixed(2)}`,`page=${innerWidth}x${innerHeight}`,`ecran=${outerWidth}x${outerHeight}`,`y=${Math.round(scrollY)}`].join(" ");
+let avant="";setInterval(()=>{const e=etat();if(e!==avant){dit("ETAT",e);avant=e}},100);
+let battement=0;setInterval(()=>{if(++battement%10===0)dit("VIE",etat())},500);
+for(const e of ["blur","focus","pagehide","pageshow","resize","orientationchange","beforeunload","online","offline","devicemotion"])if(e!=="devicemotion")addEventListener(e,x=>dit("fenetre."+e,x.persisted??""),true);
+for(const e of ["visibilitychange","freeze","resume","focusin","focusout","selectionchange","pointerdown","pointerup","pointercancel","pointerleave","touchstart","touchend","touchcancel","contextmenu","fullscreenchange"])document.addEventListener(e,x=>dit("document."+e,(x.target&&x.target.id)||""),true);
+for(const e of ["resize","scroll"])vv.addEventListener(e,()=>dit("vv."+e,`${Math.round(vv.height)}`));addEventListener("scroll",()=>dit("defile",Math.round(scrollY)),{passive:true});
+for(const q of ["(prefers-color-scheme: dark)","(display-mode: standalone)","(hover: hover)","(pointer: coarse)"])matchMedia(q).addEventListener("change",x=>dit("media",q,x.matches));
+// Trous dans l'animation et dans les minuteries : la page est-elle ralentie ou arrêtée ?
+let image=performance.now(),lentes=0;(function suite(t){const e=t-image;if(e>250)dit("TROU image",Math.round(e)+"ms");else if(e>40)lentes++;image=t;requestAnimationFrame(suite)})(image);
+let minute=performance.now();setInterval(()=>{const t=performance.now();if(t-minute>450)dit("TROU minuterie",Math.round(t-minute)+"ms");minute=t},100);setInterval(()=>{if(lentes){dit("images lentes",lentes);lentes=0}},1000);
+// L'élément qui a le focus, comme le titre de la vraie carte.
+document.getElementById("titre").addEventListener("blur",()=>dit("titre.blur"));document.getElementById("titre").focus({preventScroll:true});dit("DEBUT",navigator.userAgent);
+</script></html>
