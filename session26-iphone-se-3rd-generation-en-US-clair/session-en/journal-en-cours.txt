@@ -1,20 +1,3 @@
-    t =   110.62s     Find the Application 'com.apple.mobilesafari'
-    t =   110.65s     Check for interrupting elements affecting "Safari" Application
-    t =   110.73s     Synthesize event
-    t =   110.74s         Find the Application 'com.apple.mobilesafari'
-    t =   110.78s         Find the Application 'com.apple.mobilesafari'
-    t =   110.82s         Find the Application 'com.apple.mobilesafari'
-    t =   111.15s     Wait for com.apple.mobilesafari to idle
-    t =   113.91s Find the Application 'com.apple.mobilesafari'
-    t =   115.11s Find the Application 'com.apple.mobilesafari'
-    t =   115.22s Requesting snapshot of accessibility hierarchy for app with pid 45239
-    t =   116.06s Requesting snapshot of accessibility hierarchy for app with pid 45239
-    t =   116.64s Find the Application 'com.apple.springboard'
-    t =   117.99s Find the Application 'com.apple.mobilesafari'
-NOTE [ 124 s] HEURE 1798219307.16 feuille : ouverte
-    t =   124.12s Find the Application 'com.apple.mobilesafari'
-    t =   125.09s Find the Application 'com.apple.mobilesafari'
-    t =   125.26s Requesting snapshot of accessibility hierarchy for app with pid 45239
     t =   125.95s Requesting snapshot of accessibility hierarchy for app with pid 45239
     t =   126.89s Find the Application 'com.apple.mobilesafari'
     t =   127.06s Requesting snapshot of accessibility hierarchy for app with pid 45239
@@ -58,3 +41,20 @@ NOTE [ 165 s] HEURE 1798219348.05 ajouter : avant l'appui
     t =   166.22s Find the Application 'com.apple.mobilesafari'
     t =   166.40s Requesting snapshot of accessibility hierarchy for app with pid 45239
     t =   167.53s Requesting snapshot of accessibility hierarchy for app with pid 45239
+    t =   168.56s Find the Application 'com.apple.mobilesafari'
+NOTE [ 169 s] ajouter : « Add » dans Safari id= type=9 x=299.0 y=60.0 l=56.0 h=36.0 milieu=327.0 ; visible sans glisser
+    t =   168.75s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (327.0, 78.0)
+    t =   168.75s     Wait for com.apple.mobilesafari to idle
+    t =   168.75s     Find the Application 'com.apple.mobilesafari'
+    t =   168.88s     Check for interrupting elements affecting "Safari" Application
+    t =   169.04s     Synthesize event
+    t =   169.06s         Find the Application 'com.apple.mobilesafari'
+    t =   169.18s         Find the Application 'com.apple.mobilesafari'
+    t =   169.30s         Find the Application 'com.apple.mobilesafari'
+    t =   169.76s     Wait for com.apple.mobilesafari to idle
+NOTE [ 171 s] HEURE 1798219353.96 ajouter : après l'appui
+    t =   183.09s Open com.apple.mobilesafari
+    t =   183.09s     Activate com.apple.mobilesafari
+    t =   184.43s         Wait for com.apple.mobilesafari to idle
+    t =   187.83s Opening default application for URL https://localhost:8443/session.html?pose=2
+    t =   187.88s     Wait for com.apple.mobilesafari to idle
