@@ -7,3 +7,22 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:42A142AC-11A5-49C7-991B-CF9EA7C5AE2D, OS:17.5, name:essai-croise17-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:42A142AC-11A5-49C7-991B-CF9EA7C5AE2D, OS:17.5, name:essai-croise17-iphone-se-3rd-generation-en-US-clair }
+2026-12-25 15:27:21.109688+0000 EssaiUITests-Runner[26587:74452] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 15:27:24.974.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 15:27:24.975.
+Test Suite 'EssaiUITests' started at 2026-12-25 15:27:24.975.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-25 15:27:24.975
+    t =     0.64s Set Up
+    t =     0.64s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 17.5 ; écran 375 x 667 ; app es ; début 2026-12-25T15:27:24Z
+    t =     0.82s Open com.apple.mobilesafari
+    t =     0.82s     Launch com.apple.mobilesafari
+    t =     1.32s         Setting up automation session
+    t =     5.70s Find the Application 'com.apple.mobilesafari'
+    t =     5.84s Ignoring failure to get hierarchy for remote element in process 26983 (Error getting main window kAXErrorServerNotFound)
+    t =     6.20s Opening default application for URL https://www.fooddashy.com/es
+    t =     8.48s Find the Application 'com.apple.mobilesafari'
+    t =    10.77s Find the Application 'com.apple.mobilesafari'
