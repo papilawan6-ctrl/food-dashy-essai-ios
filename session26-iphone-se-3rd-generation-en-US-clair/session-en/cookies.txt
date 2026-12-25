@@ -1,2 +1,6 @@
 1798218880.75 https prêt, port 443
 1798218880.76 https prêt, port 8443
+1798219197.49 GET /session.html?pose=1 | lax=- strict=- sansfin=- __Host-hote=- chemin=- js=- app=- | document none | https essai.example.com | iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15
+1798219197.92 GET /session.json | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=- js=- app=- | manifest same-origin | https essai.example.com | iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15
+1798219202.28 GET /favicon.ico | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=- js=1 app=- | image same-origin | https essai.example.com | iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15
+1798219204.20 GET /etat?qui=SAFARI&quand=pose-1 | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=1 js=1 app=- | empty same-origin | https essai.example.com | iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15

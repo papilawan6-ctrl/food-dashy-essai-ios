@@ -7,3 +7,23 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:8F3A29E6-D65C-42C1-93A9-77C0EE83C197, OS:26.5, name:essai-session26-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:8F3A29E6-D65C-42C1-93A9-77C0EE83C197, OS:26.5, name:essai-session26-iphone-se-3rd-generation-en-US-clair }
+2026-12-25 17:19:37.100305+0000 EssaiUITests-Runner[44554:120889] [Default] Running tests...
+2026-12-25 17:19:37.180418+0000 EssaiUITests-Runner[44554:122407] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-25 17:19:37.225159+0000 EssaiUITests-Runner[44554:122409] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+objc[44554]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106c7c310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 17:19:43.043.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 17:19:43.043.
+Test Suite 'EssaiUITests' started at 2026-12-25 17:19:43.044.
+Test Case '-[EssaiUITests.EssaiUITests testSession]' started.
+    t =     0.00s Start Test at 2026-12-25 17:19:43.045
+    t =     0.68s Set Up
+    t =     0.68s Find the Application 'com.apple.springboard'
+NOTE [   1 s] SESSION : iOS 26.5 ; écran 375 x 667
+    t =     0.90s Open com.apple.mobilesafari
+    t =     0.90s     Launch com.apple.mobilesafari
+    t =     2.49s         Setting up automation session
+    t =     2.58s         Wait for com.apple.mobilesafari to idle
+    t =    10.73s Opening default application for URL https://essai.example.com/session.html?pose=1
+    t =    10.90s     Wait for com.apple.mobilesafari to idle
+    t =    19.11s Find the Application 'com.apple.mobilesafari'
