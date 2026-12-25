@@ -1,12 +1,3 @@
-    t =    58.58s Requesting snapshot of accessibility hierarchy for app with pid 35833
-    t =    61.07s Requesting snapshot of accessibility hierarchy for app with pid 35833
-    t =    62.42s Find the Application 'com.apple.mobilesafari'
-    t =    68.85s Requesting snapshot of accessibility hierarchy for app with pid 35833
-    t =    69.66s Requesting snapshot of accessibility hierarchy for app with pid 35833
-    t =    69.76s Find the Application 'com.apple.mobilesafari'
-    t =    70.66s Find the Application 'com.apple.mobilesafari'
-    t =    70.75s Requesting snapshot of accessibility hierarchy for app with pid 35833
-    t =    71.33s Requesting snapshot of accessibility hierarchy for app with pid 35833
     t =    72.22s Find the Application 'com.apple.mobilesafari'
     t =    72.33s Requesting snapshot of accessibility hierarchy for app with pid 35833
     t =    72.99s Requesting snapshot of accessibility hierarchy for app with pid 35833
@@ -58,3 +49,12 @@ NOTE [ 117 s] ajouter : « Ajouter » dans Safari id=AddToHomeScreenAddButton ty
     t =   117.18s         Find the Application 'com.apple.mobilesafari'
     t =   117.32s         Find the Application 'com.apple.mobilesafari'
 NOTE [ 118 s] OK MOT ajouter : l'iPhone affiche « Ajouter », le guide aussi
+    t =   125.92s Waiting 60.0s for "Food Dashy" Icon to exist
+    t =   126.97s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
+    t =   126.97s         Checking existence of `"Food Dashy" Icon`
+    t =   130.22s Find the "Food Dashy" Icon
+NOTE [ 131 s] OK S5 : icône « Food Dashy »
+    t =   130.31s Tap "Food Dashy" Icon
+    t =   130.31s     Find the "Food Dashy" Icon
+    t =   130.38s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =   130.47s     Synthesize event
