@@ -1,21 +1,3 @@
-    t =    34.73s         Find the Application 'com.apple.mobilesafari'
-    t =    36.99s Find the Application 'com.apple.mobilesafari'
-NOTE [  37 s] ÉTAPE 6 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, message Web | Touchez « Partager ». Le carré avec une flèche, tout en bas de Safari. | Barre de défilement verticale, 2 pages | Touchez « Partager » | . | Le carré avec une flèche, tout en bas de Saf
-    t =    37.12s Find the Application 'com.apple.mobilesafari'
-    t =    38.06s Find the Application 'com.apple.mobilesafari'
-NOTE [  38 s] je-le-fais : « Je le fais » dans Safari id= type=9 x=128.0 y=499.0 l=231.0 h=52.0 milieu=243.5 ; visible sans glisser
-    t =    38.19s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (243.5, 525.0)
-    t =    38.19s     Find the Application 'com.apple.mobilesafari'
-    t =    38.22s     Check for interrupting elements affecting "Safari" Application
-    t =    38.26s     Synthesize event
-    t =    38.27s         Find the Application 'com.apple.mobilesafari'
-    t =    38.31s         Find the Application 'com.apple.mobilesafari'
-    t =    38.35s         Find the Application 'com.apple.mobilesafari'
-    t =    38.69s Find the Application 'com.apple.mobilesafari'
-    t =    41.49s Requesting snapshot of accessibility hierarchy for app with pid 28628
-    t =    41.85s Requesting snapshot of accessibility hierarchy for app with pid 28628
-    t =    41.94s Find the Application 'com.apple.mobilesafari'
-NOTE [  42 s] bouton du bas : « Retour » id=BackButton x=0.0 y=623.0 l=60.0 h=44.0 milieu=30.0
 NOTE [  42 s] bouton du bas : « Menu de la page » id=PageFormatMenuButton x=22.0 y=575.0 l=50.5 h=45.0 milieu=47.2
 NOTE [  42 s] bouton du bas : « Suivant » id=ForwardButton x=79.0 y=623.0 l=60.0 h=44.0 milieu=109.0
 NOTE [  42 s] bouton du bas : « Partager » id=ShareButton x=157.5 y=623.0 l=60.0 h=44.0 milieu=187.5
@@ -58,3 +40,21 @@ NOTE [  55 s] sur-ecran : « Ajouter sur l'écran d'accueil » dans Safari id=ac
     t =    55.03s         Find the Application 'com.apple.mobilesafari'
     t =    55.09s         Find the Application 'com.apple.mobilesafari'
 NOTE [  56 s] OK MOT sur-ecran : l'iPhone affiche « Ajouter sur l'écran d'accueil », le guide aussi
+    t =    81.14s Requesting snapshot of accessibility hierarchy for app with pid 28628
+    t =    82.46s Requesting snapshot of accessibility hierarchy for app with pid 28628
+    t =    82.68s Requesting snapshot of accessibility hierarchy for app with pid 28628
+    t =    83.69s Requesting snapshot of accessibility hierarchy for app with pid 28628
+NOTE [  84 s] titre de la fenêtre : « Ajouter sur l'écran d'accueil » x=16.0 y=545.5 l=343.0 h=50.5 milieu=187.5
+    t =    83.90s Find the Application 'com.apple.mobilesafari'
+    t =    84.87s Find the Application 'com.apple.mobilesafari'
+    t =    85.03s Requesting snapshot of accessibility hierarchy for app with pid 28628
+    t =    86.43s Requesting snapshot of accessibility hierarchy for app with pid 28628
+NOTE [  87 s] ajouter : « Ajouter » dans Safari id= type=9 x=300.5 y=46.0 l=66.5 h=44.0 milieu=333.8 ; visible sans glisser
+    t =    86.64s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (333.8, 68.0)
+    t =    86.64s     Find the Application 'com.apple.mobilesafari'
+    t =    86.77s     Check for interrupting elements affecting "Safari" Application
+    t =    86.88s     Synthesize event
+    t =    86.90s         Find the Application 'com.apple.mobilesafari'
+    t =    87.02s         Find the Application 'com.apple.mobilesafari'
+    t =    87.17s         Find the Application 'com.apple.mobilesafari'
+NOTE [  88 s] OK MOT ajouter : l'iPhone affiche « Ajouter », le guide aussi
