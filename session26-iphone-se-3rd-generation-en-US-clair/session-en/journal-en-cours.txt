@@ -7,3 +7,23 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:EA96C8DB-9CB6-4E34-9B93-0C7CE15C5288, OS:26.5, name:essai-session26-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:EA96C8DB-9CB6-4E34-9B93-0C7CE15C5288, OS:26.5, name:essai-session26-iphone-se-3rd-generation-en-US-clair }
+2026-12-25 18:02:54.876586+0000 EssaiUITests-Runner[40083:111051] [Default] Running tests...
+objc[40083]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108f4c310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 18:03:02.797.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 18:03:02.798.
+Test Suite 'EssaiUITests' started at 2026-12-25 18:03:02.798.
+Test Case '-[EssaiUITests.EssaiUITests testSession]' started.
+    t =     0.00s Start Test at 2026-12-25 18:03:02.799
+    t =     0.94s Set Up
+    t =     0.94s Find the Application 'com.apple.springboard'
+NOTE [   1 s] SESSION : iOS 26.5 ; écran 375 x 667
+    t =     1.16s Open com.apple.mobilesafari
+    t =     1.16s     Launch com.apple.mobilesafari
+    t =     2.51s         Setting up automation session
+    t =     3.23s         Wait for com.apple.mobilesafari to idle
+    t =    12.33s Opening default application for URL https://essai.example.com/session.html?pose=1
+    t =    12.70s     Wait for com.apple.mobilesafari to idle
+    t =    20.88s Find the Application 'com.apple.mobilesafari'
+    t =    22.39s Find the Application 'com.apple.mobilesafari'
+    t =    23.50s Find the Application 'com.apple.mobilesafari'
