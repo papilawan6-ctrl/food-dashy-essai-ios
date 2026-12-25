@@ -1,0 +1,80 @@
+    t =   312.67s Waiting 60.0s for "Session" Icon to exist
+    t =   313.67s     Checking `Expect predicate `existsNoRetry == 1` for object "Session" Icon`
+    t =   313.67s         Checking existence of `"Session" Icon`
+NOTE [ 314 s] HEURE 1798227228.49 ouverture 1 : appui sur l'icône
+    t =   313.74s Tap "Session" Icon
+    t =   313.74s     Wait for com.apple.springboard to idle
+    t =   313.74s     Find the "Session" Icon
+    t =   313.77s     Check for interrupting elements affecting "Session" Icon
+    t =   313.81s     Synthesize event
+    t =   314.13s     Wait for com.apple.springboard to idle
+    t =   336.45s Open com.apple.mobilesafari
+    t =   336.45s     Activate com.apple.mobilesafari
+    t =   336.67s         Wait for com.apple.mobilesafari to idle
+    t =   339.69s Opening default application for URL https://essai.example.com/session.html?pose=3
+    t =   339.72s     Wait for com.apple.mobilesafari to idle
+    t =   347.82s Find the Application 'com.apple.mobilesafari'
+NOTE [ 348 s] HEURE 1798227262.63 pose 3 : page lue (https://essai.example.com)
+    t =   347.92s Pressing Home button
+    t =   351.40s Waiting 60.0s for "Session" Icon to exist
+    t =   352.44s     Checking `Expect predicate `existsNoRetry == 1` for object "Session" Icon`
+    t =   352.44s         Checking existence of `"Session" Icon`
+NOTE [ 353 s] HEURE 1798227267.23 ouverture 2 : appui sur l'icône
+    t =   352.47s Tap "Session" Icon
+    t =   352.47s     Wait for com.apple.springboard to idle
+    t =   352.47s     Find the "Session" Icon
+    t =   352.50s     Check for interrupting elements affecting "Session" Icon
+    t =   352.54s     Synthesize event
+    t =   352.87s     Wait for com.apple.springboard to idle
+NOTE [ 375 s] programme de l'app installée : état 4
+    t =   375.18s Terminate com.apple.webapp:56358
+NOTE [ 379 s] HEURE 1798227294.00 app arrêtée
+    t =   379.24s Pressing Home button
+    t =   382.73s Waiting 60.0s for "Session" Icon to exist
+    t =   383.77s     Checking `Expect predicate `existsNoRetry == 1` for object "Session" Icon`
+    t =   383.77s         Checking existence of `"Session" Icon`
+NOTE [ 384 s] HEURE 1798227298.56 ouverture 3 : appui sur l'icône
+    t =   383.81s Tap "Session" Icon
+    t =   383.81s     Wait for com.apple.springboard to idle
+    t =   383.81s     Find the "Session" Icon
+    t =   383.84s     Check for interrupting elements affecting "Session" Icon
+    t =   383.93s     Synthesize event
+    t =   383.94s         Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+    t =   383.94s         Requesting snapshot of accessibility hierarchy for app with pid 30443
+    t =   385.10s     Retrying `Tap "Session" Icon` (attempt #2)
+    t =   385.10s         Wait for com.apple.springboard to idle
+    t =   385.11s         Find the "Session" Icon
+    t =   385.14s         Check for interrupting elements affecting "Session" Icon
+    t =   385.19s         Synthesize event
+    t =   385.20s             Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+    t =   385.20s             Requesting snapshot of accessibility hierarchy for app with pid 30443
+    t =   386.29s     Retrying `Tap "Session" Icon` (attempt #3)
+    t =   386.29s         Wait for com.apple.springboard to idle
+    t =   386.30s         Find the "Session" Icon
+    t =   386.34s         Check for interrupting elements affecting "Session" Icon
+    t =   386.38s         Synthesize event
+    t =   386.39s             Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+    t =   386.39s             Requesting snapshot of accessibility hierarchy for app with pid 30443
+    t =   386.48s Requesting snapshot of accessibility hierarchy for app with pid 30443
+/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/EssaiUITests/EssaiUITests.swift:487: error: -[EssaiUITests.EssaiUITests testSession] : Failed to not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+    t =   386.86s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testSession]' failed (387.208 seconds).
+Test Suite 'EssaiUITests' failed at 2026-12-25 19:35:01.966.
+	 Executed 1 test, with 1 failure (0 unexpected) in 387.208 (387.209) seconds
+Test Suite 'EssaiUITests.xctest' failed at 2026-12-25 19:35:01.967.
+	 Executed 1 test, with 1 failure (0 unexpected) in 387.208 (387.210) seconds
+Test Suite 'Selected tests' failed at 2026-12-25 19:35:01.967.
+	 Executed 1 test, with 1 failure (0 unexpected) in 387.208 (387.211) seconds
+2026-12-25 19:35:18.724 xcodebuild[37402:101462] [MT] IDETestOperationsObserverDebug: 421.226 elapsed -- Testing started completed.
+2026-12-25 19:35:18.725 xcodebuild[37402:101462] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 19:35:18.725 xcodebuild[37402:101462] [MT] IDETestOperationsObserverDebug: 421.226 sec, +421.226 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/session26-iphone-se-3rd-generation-en-US-clair/session-en/resultat.xcresult
+
+Failing tests:
+	EssaiUITests.testSession()
+
+** TEST EXECUTE FAILED **
+
+Testing started
