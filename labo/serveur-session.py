@@ -2,7 +2,7 @@
 # https sur 443, à l'adresse https://essai.example.com (nom réservé aux essais, dirigé vers le Mac lui-même) : en iOS 17.5, rien n'est copié depuis localhost,
 # qui n'est pas un vrai nom de domaine (passage 106). 8443 et http 8123 en secours. Chaque demande est notée avec les cookies reçus.
 # « ?pose=N » : le serveur pose les cookies avec la valeur N. L'app installée (« ?app=1 ») n'en reçoit aucun nouveau, sauf « app », pour elle seule.
-import http.server, sys, time, functools, ssl, threading
+import http.server, json, sys, time, functools, ssl, threading
 from urllib.parse import urlsplit, parse_qs
 DOSSIER, NOTES, CERTIFICAT, CLE = sys.argv[1:5]
 VERROU = threading.Lock()
@@ -31,6 +31,11 @@ class Serveur(http.server.SimpleHTTPRequestHandler):
         self.note()
         if self.path.startswith("/etat"):
             corps = self.cookies().encode(); self.send_response(200); self.send_header("Content-Type", "text/plain; charset=utf-8"); self.send_header("Content-Length", str(len(corps))); self.end_headers(); self.wfile.write(corps)
+        elif self.path.startswith("/manifeste-vivant.json"):
+            # Manifeste écrit à la demande, d'après les cookies de Safari : m dans l'adresse, f après le dièse (jamais envoyé au serveur).
+            r = dict(c.split("=", 1) for c in self.cookies().split(" "))
+            corps = json.dumps({"name": "Session", "short_name": "Session", "start_url": f"/session.html?app=1&m={r['lax']}#f={r['strict']}", "display": "standalone", "icons": [{"src": "icone.png", "sizes": "192x192", "type": "image/png"}]}).encode()
+            self.send_response(200); self.send_header("Content-Type", "application/manifest+json"); self.send_header("Content-Length", str(len(corps))); self.end_headers(); self.wfile.write(corps)
         else: super().do_GET()
     def log_message(self, *a): pass
 def sers(port, sur):

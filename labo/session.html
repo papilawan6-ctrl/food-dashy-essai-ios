@@ -13,13 +13,15 @@ const cache=async v=>{if(!self.caches)return "absent";const c=await caches.open(
 const biscuit=n=>(document.cookie.split("; ").find(c=>c.startsWith(n+"="))||"").split("=")[1]||"-";
 async function releve(quand){
   let recu="?";try{recu=await (await fetch(`/etat?qui=${app?"APP":"SAFARI"}&quand=${quand}`,{cache:"no-store"})).text()}catch(e){recu="panne "+e.message}
-  const ligne=`${app?"APP":"SAFARI"} ${quand} | serveur : ${recu} | page : js=${biscuit("js")} local=${localStorage.getItem("n")??"-"} idb=${await lis()} caches=${await cache()} | standalone=${navigator.standalone} | ${location.pathname}${location.search}`;
+  const ligne=`${app?"APP":"SAFARI"} ${quand} | serveur : ${recu} | page : js=${biscuit("js")} local=${localStorage.getItem("n")??"-"} idb=${await lis()} caches=${await cache()} | standalone=${navigator.standalone} | ${location.pathname}${location.search}${location.hash}`;
   document.getElementById("vu").textContent+=ligne.replaceAll(" | ","\n")+"\n\n";
   await fetch("/note",{method:"POST",body:ligne,keepalive:true}).catch(()=>{});
 }
 (async()=>{
   if(app){localStorage.setItem("ouvertures",String(1+Number(localStorage.getItem("ouvertures")||0)));await releve("ouverture-"+localStorage.getItem("ouvertures"));document.getElementById("fin").textContent="APP PRETE"}
-  else if(pose){const s=location.protocol==="https:"?"; Secure":"";document.cookie=`js=${pose}; Path=/; Max-Age=86400; SameSite=Lax${s}`;localStorage.setItem("n",pose);await ecris(pose);await cache(pose);await releve("pose-"+pose);document.getElementById("fin").textContent="LABO PRET "+pose}
+  else if(pose){const s=location.protocol==="https:"?"; Secure":"";document.cookie=`js=${pose}; Path=/; Max-Age=86400; SameSite=Lax${s}`;localStorage.setItem("n",pose);await ecris(pose);await cache(pose);await releve("pose-"+pose);
+    // Autre chemin, sans copie de cookie : le manifeste est changé en cours de route, et son adresse de départ porte un numéro (labo/serveur-session.py).
+    document.querySelector("link[rel=manifest]").href="manifeste-vivant.json";setTimeout(()=>document.getElementById("fin").textContent="LABO PRET "+pose,1500)}
   let retours=0;document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&app)releve("retour-"+(++retours))});
 })();
 </script></html>
