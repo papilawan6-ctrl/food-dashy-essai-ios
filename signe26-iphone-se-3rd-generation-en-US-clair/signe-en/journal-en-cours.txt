@@ -1,22 +1,3 @@
-    t =   197.90s Find the Application 'com.apple.mobilesafari'
-    t =   198.23s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   201.76s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   203.06s Find the Application 'com.apple.mobilesafari'
-NOTE [ 204 s] annuler : « Close » dans Safari id=header.closeButton type=9 x=319.0 y=35.0 l=36.0 h=36.0 milieu=337.0 ; visible sans glisser
-    t =   203.43s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (337.0, 53.0)
-    t =   203.43s     Wait for com.apple.mobilesafari to idle
-    t =   203.44s     Find the Application 'com.apple.mobilesafari'
-    t =   203.78s     Check for interrupting elements affecting "Safari" Application
-    t =   204.15s     Synthesize event
-    t =   204.18s         Find the Application 'com.apple.mobilesafari'
-    t =   204.45s         Find the Application 'com.apple.mobilesafari'
-    t =   204.81s         Find the Application 'com.apple.mobilesafari'
-    t =   205.58s     Wait for com.apple.mobilesafari to idle
-NOTE [ 206 s] HEURE 1798183097.72 annuler : après l'appui
-    t =   213.79s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   217.61s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   218.15s Find the Application 'com.apple.mobilesafari'
-NOTE [ 219 s] HEURE 1798183110.72 menu : appui
     t =   218.60s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (316.5, 647.0)
     t =   218.60s     Wait for com.apple.mobilesafari to idle
     t =   218.61s     Find the Application 'com.apple.mobilesafari'
@@ -58,3 +39,22 @@ NOTE [ 266 s] lecture de l'écran ratée, essai 3 : Error getting main window kA
     t =   269.99s Find the Application 'com.apple.mobilesafari'
     t =   270.02s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
 NOTE [ 270 s] lecture de l'écran ratée, essai 1 : Error getting main window kAXErrorServerNotFound
+    t =   273.04s Find the Application 'com.apple.mobilesafari'
+    t =   273.08s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 273 s] lecture de l'écran ratée, essai 2 : Error getting main window kAXErrorServerNotFound
+    t =   276.10s Find the Application 'com.apple.mobilesafari'
+    t =   276.12s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 276 s] lecture de l'écran ratée, essai 3 : Error getting main window kAXErrorServerNotFound
+    t =   279.14s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   280.15s Find the Application 'com.apple.mobilesafari'
+    t =   280.23s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 280 s] lecture de l'écran ratée, essai 1 : Error getting main window kAXErrorServerNotFound
+    t =   283.24s Find the Application 'com.apple.mobilesafari'
+    t =   283.37s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 283 s] lecture de l'écran ratée, essai 2 : Error getting main window kAXErrorServerNotFound
+    t =   286.38s Find the Application 'com.apple.mobilesafari'
+    t =   286.41s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 287 s] lecture de l'écran ratée, essai 3 : Error getting main window kAXErrorServerNotFound
+    t =   290.43s Find the Application 'com.apple.mobilesafari'
+    t =   290.65s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 291 s] lecture de l'écran ratée, essai 1 : Error getting main window kAXErrorServerNotFound

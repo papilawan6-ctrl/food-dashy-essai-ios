@@ -1,0 +1,250 @@
+so_gencnt: 153735 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.101 sec Conn_Time: 0.044 sec bytes in/out: 4683/1624 pkts in/out: 2/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 43.781 ms rttvar: 12.750 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0x91e92bd4
+2026-12-25 07:19:22.890 Df kernel[0:25c24] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60843<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153735 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:22.899 Df kernel[0:26318] [com.apple.xnu:skywalk] SK[1]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid FF3B161F-513A-43BE-97C5-BC752A14B6E8 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:22.899 Df kernel[0:26318] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60844<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153745 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xbcffe2f6
+2026-12-25 07:19:22.945 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60844<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153745 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xbcffe2f6
+2026-12-25 07:19:23.013 Df kernel[0:26318] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60844<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153745 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.113 sec Conn_Time: 0.046 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 46.000 ms rttvar: 12.937 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xbcffe2f6
+2026-12-25 07:19:23.013 Df kernel[0:26318] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60844<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153745 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:23.020 Df kernel[0:26318] [com.apple.xnu:skywalk] SK[0]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid ED2D04BA-0FD3-47F8-91B7-7E9B90731035 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:23.020 Df kernel[0:26318] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60847<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153767 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x9b2b70f3
+2026-12-25 07:19:23.066 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60847<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153767 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x9b2b70f3
+2026-12-25 07:19:23.122 Df kernel[0:2632c] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60847<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153767 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.101 sec Conn_Time: 0.046 sec bytes in/out: 4685/1624 pkts in/out: 2/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 45.781 ms rttvar: 13.312 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0x9b2b70f3
+2026-12-25 07:19:23.122 Df kernel[0:2632c] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60847<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153767 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:23.127 Df kernel[0:26387] [com.apple.xnu:skywalk] SK[1]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 67399B91-A404-4444-8E5E-F446853DE485 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:23.127 Df kernel[0:26387] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60848<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153804 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xa9052de3
+2026-12-25 07:19:23.171 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60848<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153804 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xa9052de3
+2026-12-25 07:19:23.229 Df kernel[0:26383] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60848<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153804 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.102 sec Conn_Time: 0.044 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 44.000 ms rttvar: 12.375 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xa9052de3
+2026-12-25 07:19:23.229 Df kernel[0:26383] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60848<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153804 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:23.233 Df kernel[0:26383] [com.apple.xnu:skywalk] SK[1]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid D81585EF-E93A-4353-B78C-9B44015460EB flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:23.233 Df kernel[0:26383] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60849<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153814 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xb1f3fa54
+2026-12-25 07:19:23.277 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60849<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153814 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xb1f3fa54
+2026-12-25 07:19:23.330 Df kernel[0:26383] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60849<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153814 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.098 sec Conn_Time: 0.044 sec bytes in/out: 4684/1624 pkts in/out: 2/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 44.000 ms rttvar: 12.375 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xb1f3fa54
+2026-12-25 07:19:23.330 Df kernel[0:26383] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60849<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153814 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:23.337 Df kernel[0:263bd] [com.apple.xnu:skywalk] SK[0]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid E52B90EF-29E9-4492-A08C-40F2F848D740 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:23.337 Df kernel[0:263bd] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60850<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153824 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x81307867
+2026-12-25 07:19:23.380 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60850<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153824 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x81307867
+2026-12-25 07:19:23.451 Df kernel[0:25c24] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60850<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153824 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.115 sec Conn_Time: 0.044 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 43.781 ms rttvar: 12.750 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0x81307867
+2026-12-25 07:19:23.451 Df kernel[0:25c24] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60850<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153824 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:23.463 Df kernel[0:26979] [com.apple.xnu:skywalk] SK[2]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 788F71DE-B564-482A-A735-1B70B264A450 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:23.463 Df kernel[0:26979] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60851<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153837 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x857682be
+2026-12-25 07:19:23.486 Df kernel[0:26a61] [com.apple.xnu:skywalk] SK[1]: flow_entry_alloc               fe "0 proc kernel_task(0)git-remote-http nx_port 1 flow_uuid 769FF89D-47D4-4E42-A9FF-0C18A14F3F5B flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> 
+2026-12-25 07:19:23.486 Df kernel[0:26a61] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60852<-><IPv4-redacted>:443] interface: en0 (skipped: 5829)
+so_gencnt: 153847 t_state: SYN_SENT process: git-remote-http:58671 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 18 ms error: 0 so_error: 0 svc/tc: 0 flow: 0xb89a8040
+2026-12-25 07:19:23.505 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60852<-><IPv4-redacted>:443] interface: en0 (skipped: 5829)
+so_gencnt: 153847 t_state: ESTABLISHED process: git-remote-http:58671 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 18 ms error: 0 so_error: 0 svc/tc: 0 flow: 0xb89a8040
+2026-12-25 07:19:23.509 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60851<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153837 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x857682be
+2026-12-25 07:19:23.572 Df kernel[0:26979] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60851<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153837 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.110 sec Conn_Time: 0.047 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 47.468 ms rttvar: 14.062 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0x857682be
+2026-12-25 07:19:23.572 Df kernel[0:26979] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60851<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153837 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:23.592 Df kernel[0:26972] [com.apple.xnu:skywalk] SK[1]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 8882A6B4-D38F-4B4B-9604-BCCA4BF76EA8 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:23.592 Df kernel[0:26972] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60853<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153857 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x967dbdda
+2026-12-25 07:19:23.640 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60853<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153857 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x967dbdda
+2026-12-25 07:19:23.700 Df kernel[0:26383] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60853<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153857 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.107 sec Conn_Time: 0.047 sec bytes in/out: 4683/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 46.312 ms rttvar: 14.437 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0x967dbdda
+2026-12-25 07:19:23.700 Df kernel[0:26383] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60853<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153857 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:23.714 Df kernel[0:26977] [com.apple.xnu:skywalk] SK[2]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 1FAB6227-F640-4EB9-9200-E1FB815B7467 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:23.714 Df kernel[0:26977] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60854<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153867 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xa5407fcd
+2026-12-25 07:19:23.758 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60854<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153867 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xa5407fcd
+2026-12-25 07:19:23.830 Df kernel[0:26972] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60854<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153867 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.115 sec Conn_Time: 0.043 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 43.250 ms rttvar: 12.562 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xa5407fcd
+2026-12-25 07:19:23.830 Df kernel[0:26972] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60854<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153867 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:23.838 Df kernel[0:2635f] [com.apple.xnu:skywalk] SK[0]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid D9EFC939-ABAF-4709-A08B-752FD14C3241 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:23.838 Df kernel[0:2635f] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60855<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153877 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x83f7a5a8
+2026-12-25 07:19:23.883 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60855<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153877 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x83f7a5a8
+2026-12-25 07:19:23.948 Df kernel[0:2635f] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60855<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153877 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.109 sec Conn_Time: 0.044 sec bytes in/out: 4683/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 44.000 ms rttvar: 12.375 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0x83f7a5a8
+2026-12-25 07:19:23.948 Df kernel[0:2635f] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60855<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153877 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:23.960 Df kernel[0:26317] [com.apple.xnu:skywalk] SK[0]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 8AC61954-EF98-44AA-9B12-F5579B2081FF flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:23.960 Df kernel[0:26317] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60858<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153899 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xae3de53c
+2026-12-25 07:19:24.005 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60858<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153899 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xae3de53c
+2026-12-25 07:19:24.076 Df kernel[0:26317] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60858<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153899 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.115 sec Conn_Time: 0.044 sec bytes in/out: 4685/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 44.000 ms rttvar: 12.375 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xae3de53c
+2026-12-25 07:19:24.076 Df kernel[0:26317] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60858<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153899 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:24.083 Df kernel[0:26a55] [com.apple.xnu:skywalk] SK[0]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 1E1F6D17-FFA8-47C2-BC46-53232C15857B flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:24.083 Df kernel[0:26a55] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60859<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153932 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xab251071
+2026-12-25 07:19:24.130 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60859<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153932 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xab251071
+2026-12-25 07:19:24.187 Df kernel[0:2635f] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60859<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153932 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.103 sec Conn_Time: 0.046 sec bytes in/out: 4684/1624 pkts in/out: 2/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 46.000 ms rttvar: 12.937 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xab251071
+2026-12-25 07:19:24.187 Df kernel[0:2635f] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60859<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153932 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:24.192 Df kernel[0:2639d] [com.apple.xnu:skywalk] SK[2]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 01C967D7-D09E-43ED-B4C4-3C26489F855B flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:24.192 Df kernel[0:2639d] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60860<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153942 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x9e3c5c5c
+2026-12-25 07:19:24.238 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60860<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153942 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x9e3c5c5c
+2026-12-25 07:19:24.293 Df kernel[0:2639d] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60860<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153942 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.102 sec Conn_Time: 0.046 sec bytes in/out: 4683/1624 pkts in/out: 2/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 45.781 ms rttvar: 13.312 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0x9e3c5c5c
+2026-12-25 07:19:24.293 Df kernel[0:2639d] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60860<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153942 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:24.299 Df kernel[0:26973] [com.apple.xnu:skywalk] SK[2]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid B74B1D09-256B-439E-BE07-E82CECA5218E flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:24.299 Df kernel[0:26973] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60861<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153952 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xbd68d75c
+2026-12-25 07:19:24.343 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60861<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153952 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xbd68d75c
+2026-12-25 07:19:24.395 Df kernel[0:26973] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60861<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153952 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.096 sec Conn_Time: 0.044 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 44.000 ms rttvar: 12.375 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xbd68d75c
+2026-12-25 07:19:24.395 Df kernel[0:26973] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60861<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153952 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:24.401 Df kernel[0:26317] [com.apple.xnu:skywalk] SK[0]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 4BEE1E2B-6F23-49A8-8A8B-7E4914143750 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:24.401 Df kernel[0:26317] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60862<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153962 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x927b2ae9
+2026-12-25 07:19:24.444 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60862<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153962 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x927b2ae9
+2026-12-25 07:19:24.498 Df kernel[0:26972] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60862<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153962 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.097 sec Conn_Time: 0.044 sec bytes in/out: 4683/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 43.781 ms rttvar: 12.750 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0x927b2ae9
+2026-12-25 07:19:24.498 Df kernel[0:26972] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60862<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153962 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:24.505 Df kernel[0:263bc] [com.apple.xnu:skywalk] SK[0]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 62334243-A67B-4110-8C55-7F36B048D8FB flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:24.505 Df kernel[0:263bc] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60863<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153972 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xb70598e0
+2026-12-25 07:19:24.550 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60863<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153972 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xb70598e0
+2026-12-25 07:19:24.606 Df kernel[0:263bc] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60863<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153972 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.102 sec Conn_Time: 0.046 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 45.781 ms rttvar: 13.312 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xb70598e0
+2026-12-25 07:19:24.606 Df kernel[0:263bc] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60863<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153972 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:24.617 Df kernel[0:26973] [com.apple.xnu:skywalk] SK[2]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 17A2297F-CF6A-4572-A278-DCE9352810E7 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:24.617 Df kernel[0:26973] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60864<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153982 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x91a45033
+2026-12-25 07:19:24.664 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60864<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153982 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x91a45033
+2026-12-25 07:19:24.709 Df kernel[0:26a61] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60852<-><IPv4-redacted>:443] interface: en0 (skipped: 5829)
+so_gencnt: 153847 t_state: FIN_WAIT_1 process: git-remote-http:58671 Duration: 1.224 sec Conn_Time: 0.019 sec bytes in/out: 10076/7428 pkts in/out: 6/12 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 23.281 ms rttvar: 10.687 ms base rtt: 18 ms so_error: 0 svc/tc: 0 flow: 0xb89a8040
+2026-12-25 07:19:24.709 Df kernel[0:26a61] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60852<-><IPv4-redacted>:443] interface: en0 (skipped: 5829)
+so_gencnt: 153847 t_state: FIN_WAIT_1 process: git-remote-http:58671 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:24.744 Df kernel[0:26973] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60864<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153982 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.126 sec Conn_Time: 0.046 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 46.000 ms rttvar: 12.937 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0x91a45033
+2026-12-25 07:19:24.744 Df kernel[0:26973] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60864<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153982 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:24.751 Df kernel[0:26399] [com.apple.xnu:skywalk] SK[2]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid CBC99740-C8A8-4E93-805F-E4D45FC08EF0 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:24.751 Df kernel[0:26399] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60865<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153994 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xaaf2b2ea
+2026-12-25 07:19:24.797 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60865<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153994 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xaaf2b2ea
+2026-12-25 07:19:24.819 Df log[58680:26a9c] [com.apple.log:] log run noninteractively, parent: 58677 (bash), args: 'log' 'show' '--last' '4m' '--style' 'compact' '--predicate' 'process == "kernel" OR process == "WindowServer" OR process == "watchdogd" OR event
+2026-12-25 07:19:24.854 Df kernel[0:26325] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60865<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153994 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.103 sec Conn_Time: 0.046 sec bytes in/out: 4685/1624 pkts in/out: 2/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 46.000 ms rttvar: 12.937 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xaaf2b2ea
+2026-12-25 07:19:24.854 Df kernel[0:26325] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60865<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 153994 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:24.861 Df kernel[0:2661f] [com.apple.xnu:skywalk] SK[1]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 464C2807-BCC8-4513-BC8F-59884FE8E2F1 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:24.861 Df kernel[0:2661f] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60866<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154005 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xab08e8e8
+2026-12-25 07:19:24.905 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60866<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154005 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xab08e8e8
+2026-12-25 07:19:24.966 Df kernel[0:2661f] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60866<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154005 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.106 sec Conn_Time: 0.044 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 44.000 ms rttvar: 12.375 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xab08e8e8
+2026-12-25 07:19:24.967 Df kernel[0:2661f] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60866<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154005 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:24.973 Df kernel[0:2661f] [com.apple.xnu:skywalk] SK[1]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 07DFBF52-8A0D-4674-AC97-FF7DF73273C5 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:24.973 Df kernel[0:2661f] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60869<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154027 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xbd6600ba
+2026-12-25 07:19:25.017 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60869<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154027 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xbd6600ba
+2026-12-25 07:19:25.085 Df kernel[0:26399] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60869<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154027 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.112 sec Conn_Time: 0.045 sec bytes in/out: 4685/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 45.000 ms rttvar: 12.687 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xbd6600ba
+2026-12-25 07:19:25.085 Df kernel[0:26399] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60869<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154027 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:25.100 Df kernel[0:26399] [com.apple.xnu:skywalk] SK[1]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid BB87AC80-9040-44FF-ABAB-2E8D91E06C03 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:25.100 Df kernel[0:26399] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60870<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154037 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xb691f4fe
+2026-12-25 07:19:25.145 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60870<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154037 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xb691f4fe
+2026-12-25 07:19:25.206 Df kernel[0:26399] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60870<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154037 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.106 sec Conn_Time: 0.045 sec bytes in/out: 4684/1624 pkts in/out: 2/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 44.781 ms rttvar: 13.062 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xb691f4fe
+2026-12-25 07:19:25.206 Df kernel[0:26399] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60870<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154037 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:25.221 Df kernel[0:26972] [com.apple.xnu:skywalk] SK[0]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid A87AAB75-DAEA-45BA-A07E-2A3527570428 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:25.221 Df kernel[0:26972] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60871<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154071 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xbb014431
+2026-12-25 07:19:25.266 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60871<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154071 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xbb014431
+2026-12-25 07:19:25.324 Df kernel[0:26972] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60871<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154071 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.104 sec Conn_Time: 0.046 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 45.781 ms rttvar: 13.312 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xbb014431
+2026-12-25 07:19:25.324 Df kernel[0:26972] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60871<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154071 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:25.331 Df kernel[0:26a69] [com.apple.xnu:skywalk] SK[1]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 7A9379B4-1D79-4D3A-8F7D-933A970CE980 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:25.331 Df kernel[0:26a69] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60872<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154081 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x99d34e7f
+2026-12-25 07:19:25.377 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60872<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154081 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0x99d34e7f
+2026-12-25 07:19:25.451 Df kernel[0:263bc] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60872<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154081 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.120 sec Conn_Time: 0.045 sec bytes in/out: 4684/1624 pkts in/out: 1/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 45.468 ms rttvar: 13.500 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0x99d34e7f
+2026-12-25 07:19:25.451 Df kernel[0:263bc] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60872<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154081 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:25.460 Df kernel[0:2697d] [com.apple.xnu:skywalk] SK[0]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 60B8CB18-F2A4-4A60-A8EC-69D472E82520 flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:25.460 Df kernel[0:2697d] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60873<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154091 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xa2d5243c
+2026-12-25 07:19:25.504 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60873<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154091 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xa2d5243c
+2026-12-25 07:19:25.573 Df kernel[0:2697d] [com.apple.xnu.net.tcp:] tcp_connection_summary (tcp_usrclosed:3249)[<IPv4-redacted>:60873<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154091 t_state: FIN_WAIT_1 process: apsd:39374 Duration: 0.113 sec Conn_Time: 0.044 sec bytes in/out: 4685/1624 pkts in/out: 2/4 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 43.781 ms rttvar: 12.750 ms base rtt: 43 ms so_error: 0 svc/tc: 300 flow: 0xa2d5243c
+2026-12-25 07:19:25.573 Df kernel[0:2697d] [com.apple.xnu.net.tcp:] tcp_connection_summary [<IPv4-redacted>:60873<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154091 t_state: FIN_WAIT_1 process: apsd:39374 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 0/0 RST in/out: 0/0 AccECN (client/server): Disabled/Disabled
+2026-12-25 07:19:25.577 Df kernel[0:2697d] [com.apple.xnu:skywalk] SK[0]: flow_entry_alloc               fe "0 proc kernel_task(0)apsd nx_port 1 flow_uuid 7924E616-405E-41A6-AD6F-C5F70FD5951E flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src
+2026-12-25 07:19:25.577 Df kernel[0:2697d] [com.apple.xnu.net.tcp:] tcp connect outgoing: [<IPv4-redacted>:60874<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154101 t_state: SYN_SENT process: apsd:39374 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xa0e9463d
+2026-12-25 07:19:25.622 Df kernel[0:59e] [com.apple.xnu.net.tcp:] tcp connected: [<IPv4-redacted>:60874<-><IPv4-redacted>:5223] interface: en0 (skipped: 5829)
+so_gencnt: 154101 t_state: ESTABLISHED process: apsd:39374 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 43 ms error: 0 so_error: 0 svc/tc: 300 flow: 0xa0e9463d
