@@ -1,30 +1,3 @@
-Test Case '-[EssaiUITests.EssaiUITests testSession]' started.
-    t =     0.00s Start Test at 2026-12-25 18:03:02.799
-    t =     0.94s Set Up
-    t =     0.94s Find the Application 'com.apple.springboard'
-NOTE [   1 s] SESSION : iOS 26.5 ; écran 375 x 667
-    t =     1.16s Open com.apple.mobilesafari
-    t =     1.16s     Launch com.apple.mobilesafari
-    t =     2.51s         Setting up automation session
-    t =     3.23s         Wait for com.apple.mobilesafari to idle
-    t =    12.33s Opening default application for URL https://essai.example.com/session.html?pose=1
-    t =    12.70s     Wait for com.apple.mobilesafari to idle
-    t =    20.88s Find the Application 'com.apple.mobilesafari'
-    t =    22.39s Find the Application 'com.apple.mobilesafari'
-    t =    23.50s Find the Application 'com.apple.mobilesafari'
-    t =    24.57s Find the Application 'com.apple.mobilesafari'
-    t =    25.64s Find the Application 'com.apple.mobilesafari'
-    t =    26.70s Find the Application 'com.apple.mobilesafari'
-    t =    27.79s Find the Application 'com.apple.mobilesafari'
-    t =    28.86s Find the Application 'com.apple.mobilesafari'
-    t =    29.93s Find the Application 'com.apple.mobilesafari'
-    t =    31.00s Find the Application 'com.apple.mobilesafari'
-    t =    32.08s Find the Application 'com.apple.mobilesafari'
-    t =    33.15s Find the Application 'com.apple.mobilesafari'
-    t =    34.22s Find the Application 'com.apple.mobilesafari'
-    t =    35.30s Find the Application 'com.apple.mobilesafari'
-    t =    36.38s Find the Application 'com.apple.mobilesafari'
-    t =    37.45s Find the Application 'com.apple.mobilesafari'
     t =    38.50s Find the Application 'com.apple.mobilesafari'
     t =    39.58s Find the Application 'com.apple.mobilesafari'
     t =    40.66s Find the Application 'com.apple.mobilesafari'
@@ -58,3 +31,30 @@ NOTE [   1 s] SESSION : iOS 26.5 ; écran 375 x 667
     t =    70.40s Find the Application 'com.apple.mobilesafari'
     t =    71.45s Find the Application 'com.apple.mobilesafari'
     t =    72.52s Find the Application 'com.apple.mobilesafari'
+    t =    73.58s Find the Application 'com.apple.mobilesafari'
+    t =    74.64s Find the Application 'com.apple.mobilesafari'
+    t =    75.69s Find the Application 'com.apple.mobilesafari'
+    t =    76.76s Find the Application 'com.apple.mobilesafari'
+    t =    77.83s Find the Application 'com.apple.mobilesafari'
+    t =    78.91s Find the Application 'com.apple.mobilesafari'
+    t =    79.97s Find the Application 'com.apple.mobilesafari'
+    t =    81.05s Find the Application 'com.apple.mobilesafari'
+    t =    82.13s Find the Application 'com.apple.mobilesafari'
+    t =    83.21s Find the Application 'com.apple.mobilesafari'
+    t =    84.29s Find the Application 'com.apple.mobilesafari'
+    t =    85.37s Find the Application 'com.apple.mobilesafari'
+    t =    86.46s Find the Application 'com.apple.mobilesafari'
+    t =    87.55s Find the Application 'com.apple.mobilesafari'
+    t =    88.60s Find the Application 'com.apple.mobilesafari'
+    t =    89.74s Find the Application 'com.apple.mobilesafari'
+    t =    90.81s Find the Application 'com.apple.mobilesafari'
+NOTE [  92 s] HEURE 1798221874.69 pose 1 : PAGE ABSENTE (https://essai.example.com)
+    t =    92.25s Requesting snapshot of accessibility hierarchy for app with pid 40519
+    t =    93.33s Requesting snapshot of accessibility hierarchy for app with pid 40519
+NOTE [  94 s] https://essai.example.com refusé : essai avec https://localhost:8443
+    t =    93.43s Opening default application for URL https://localhost:8443/session.html?pose=1
+    t =    93.84s     Wait for com.apple.mobilesafari to idle
+    t =   103.22s Find the Application 'com.apple.mobilesafari'
+    t =   104.34s Find the Application 'com.apple.mobilesafari'
+NOTE [ 105 s] HEURE 1798221887.20 pose 1 : page lue (https://localhost:8443)
+    t =   104.48s Find the Application 'com.apple.mobilesafari'
