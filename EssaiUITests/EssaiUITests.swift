@@ -476,7 +476,7 @@ final class EssaiUITests: XCTestCase {
         func pose(_ n: Int) -> Bool {
             if safari.state != .runningForeground { safari.activate(); attends(3) }
             XCUIDevice.shared.system.open(URL(string: "\(base)/session.html?pose=\(n)")!); attends(8)
-            let lue = cherche(["LABO PRET \(n)"], .page, attente: 70) != nil
+            let lue = cherche(["LABO PRET \(n)"], .page, attente: 200) != nil
             heure("pose \(n) : \(lue ? "page lue" : "PAGE ABSENTE") (\(base))"); garde("safari-\(n)", arbre: lue ? [] : [safari])
             return lue
         }
@@ -487,7 +487,8 @@ final class EssaiUITests: XCTestCase {
             heure("ouverture \(n) : appui sur l'icône"); icone.tap(); attends(22); garde("app-\(n)")
             return true
         }
-        for secours in ["https://localhost:8443", "http://localhost:8123", ""] {
+        // Jamais localhost : l'iPhone n'y copie aucun cookie, et un Mac lent faisait croire que rien n'était copié (passages 139 et 140).
+        for secours in ["https://essai.example.com", ""] {
             if pose(1) { break }
             guard !secours.isEmpty else { return }
             note("\(base) refusé : essai avec \(secours)"); base = secours
