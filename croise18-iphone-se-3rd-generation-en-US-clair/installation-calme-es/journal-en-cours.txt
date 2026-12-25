@@ -7,3 +7,20 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:B695587E-5D05-44C3-A159-2A3DBB4268C9, OS:18.6, name:essai-croise18-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:B695587E-5D05-44C3-A159-2A3DBB4268C9, OS:18.6, name:essai-croise18-iphone-se-3rd-generation-en-US-clair }
+2026-12-25 14:51:19.406780+0000 EssaiUITests-Runner[27994:76164] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 14:51:26.109.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 14:51:26.110.
+Test Suite 'EssaiUITests' started at 2026-12-25 14:51:26.110.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-25 14:51:26.110
+    t =     0.73s Set Up
+    t =     0.73s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 18.6 ; écran 375 x 667 ; app es ; début 2026-12-25T14:51:25Z
+    t =     1.03s Open com.apple.mobilesafari
+    t =     1.04s     Launch com.apple.mobilesafari
+    t =     2.25s         Setting up automation session
+    t =     6.50s Find the Application 'com.apple.mobilesafari'
+    t =     6.68s Opening default application for URL https://www.fooddashy.com/es
+    t =     9.04s Find the Application 'com.apple.mobilesafari'
