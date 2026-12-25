@@ -1,60 +1,10 @@
- 17   -[XcodebuildPreIDEHandler loadXcode3ProjectSupportAndRunXcode3CommandLineBuildToolWithArguments:] (in xcodebuild)
- 18   -[XcodebuildPreIDEHandler runWithArguments:] (in xcodebuild)
- 19   main (in xcodebuild)
- 20   start (in dyld)
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=F0F723B8-F863-49AF-85CF-6A7D68DAE3BF" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
 
-<IDERunOperation: 0x138bf7e00; state = aReF!c> created at:
-  0   -[DVTOperation init] (in DVTFoundation)
-  1   -[IDERunOperation initWithWorker:] (in IDEFoundation)
-  2   +[IDETestRunnerLaunchOperationFactory testRunOperationWithLaunchParameters:testRunSpecification:testConfiguration:executionEnvironment:schemeActionRecord:runDestination:localDeviceRunDestination:error:] (in IDEFoundation)
-  3   __110+[IDETestRunnerLaunchOperationFactory makeLaunchOperationProviderWithExecutionEnvironment:schemeActionRecord:]_block_invoke (in IDEFoundation)
-  4   thunk for @escaping @callee_unowned @convention(block) (@unowned XCTHRunDestination, @unowned XCTHTestRunSpecification, @unowned XCTestConfiguration, @unowned XCTHLaunchParameters, @unowned AutoreleasingUnsafeMutablePointer<NSError?>?) -> (@autoreleased (NSOperation & XCTHRunOperation)?) (in X
-  5   thunk for @escaping @callee_guaranteed (@guaranteed XCTHRunDestination, @guaranteed XCTHTestRunSpecification, @guaranteed XCTestConfiguration, @guaranteed XCTHLaunchParameters, @unowned AutoreleasingUnsafeMutablePointer<NSError?>?) -> (@owned (NSOperation & XCTHRunOperation)?) (in XCTHarness)
-  6   -[XCTHTestRunner _testRunOperationWithError:] (in XCTHarness)
-  7   -[XCTHTestRunner _addTestRunOperation:] (in XCTHarness)
-  8   -[XCTHTestRunner testOperationWithError:] (in XCTHarness)
-  9   -[XCTHTestTargetRunner workerWasProvided:] (in XCTHarness)
- 10   __40-[XCTHTestTargetRunner requestNewWorker]_block_invoke (in XCTHarness)
- 11   __45-[XCTHFuture observeFinishOnQueue:withBlock:]_block_invoke_2 (in XCTHarness)
- 12   __XCTHAsyncPerformBlockOnMainRunLoop_block_invoke (in XCTHarness)
- 13   __CFRUNLOOP_IS_CALLING_OUT_TO_A_BLOCK__ (in CoreFoundation)
- 14   __CFRunLoopDoBlocks (in CoreFoundation)
- 15   __CFRunLoopRun (in CoreFoundation)
- 16   CFRunLoopRunSpecific (in CoreFoundation)
- 17   CFRunLoopRun (in CoreFoundation)
- 18   -[Xcode3CommandLineBuildTool waitForBuildWithBuildLog:buildActionTimingSection:executionEnvironment:title:operationToEnqueue:error:] (in Xcode3Core)
- 19   -[Xcode3CommandLineBuildTool doBuildForBuildAction:timingSection:colorize:colorizeFailure:error:] (in Xcode3Core)
- 20   -[Xcode3CommandLineBuildTool _buildWithTimingSection:] (in Xcode3Core)
- 21   -[Xcode3CommandLineBuildTool run] (in Xcode3Core)
- 22   XcodeBuildMain (in libxcodebuildLoader.dylib)
- 23   -[XcodebuildPreIDEHandler loadXcode3ProjectSupportAndRunXcode3CommandLineBuildToolWithArguments:] (in xcodebuild)
- 24   -[XcodebuildPreIDEHandler runWithArguments:] (in xcodebuild)
- 25   main (in xcodebuild)
- 26   start (in dyld)
-
-<_IDETestingFinalizeLogsOperation: 0x1598494b0; name = 'Finalize test log', state = aref!c> created at:
-  0   -[DVTOperation init] (in DVTFoundation)
-  1   +[DVTOperation(DVTConveniences) operationWithBlock:] (in DVTFoundation)
-  2   -[IDETestSchemeAction _finalizeLogOperationWithRecorder:launchLogsSectionRecorder:] (in IDEFoundation)
-  3   -[IDETestSchemeAction testOperationWithSchemeOperationParameters:testManager:buildOperation:buildParameters:schemeCommand:actionRecord:testPlanRunSpecifications:deviceAvailableChecker:outError:actionCallbackBlock:] (in IDEFoundation)
-  4   -[IDEScheme(TestSchemeAction) executionOperationForTestSchemeActionWithOperationParameters:command:buildOperationVariantSpecifiers:buildOperationGroup:schemeActionResult:buildParameters:shouldOnlyBuild:runDestination:orderedOperations:schemeActionRecord:deviceAvailableChecker:actionCallbackBlo
-  5   -[IDEScheme _executionOperationForSchemeOperationParameters:build:onlyBuild:buildParameters:title:buildLog:dontActuallyRunCommands:restorePersistedBuildResults:deviceAvailableChecker:error:actionCallbackBlock:] (in IDEFoundation)
-  6   -[IDEScheme(TestSchemeAction) schemeTestActionOperationForSchemeOperationParameters:onlyBuild:buildLog:deviceAvailableChecker:buildParameters:shouldBuild:restorePersistedBuildResults:error:completionBlock:] (in IDEFoundation)
-  7   -[IDEScheme buildAndActionTaskForSchemeOperationParameters:shouldBuild:onlyBuild:buildParameters:buildLog:deviceAvailableChecker:restorePersistedBuildResults:dontActuallyRunCommands:error:completionBlock:] (in IDEFoundation)
-  8   -[IDEScheme schemeOperationForSchemeOperationParameters:buildLog:overridingProperties:overridingBuildConfiguration:dontActuallyRunCommands:restorePersistedBuildResults:deviceAvailableChecker:error:completionBlock:] (in IDEFoundation)
-  9   -[IDEScheme schemeOperationForSchemeOperationParameters:buildLog:overridingProperties:overridingBuildConfiguration:dontActuallyRunCommands:restorePersistedBuildResults:error:completionBlock:] (in IDEFoundation)
- 10   -[Xcode3CommandLineBuildTool(TestSchemeAction) buildForTestSchemeCommandWantsSkip:buildAction:isProjectBuild:title:buildLog:isMoreDestinationsPending:runDestinations:runDestination:schemeCommand:executionEnvironment:restorePersistedBuildResults:operationToEnqueue:error:] (in Xcode3Core)
- 11   -[Xcode3CommandLineBuildTool doSchemeBuildWithRunDestinations:runDestinationIdx:wantsSkip:buildActionTimingSection:timingSection:buildAction:isMoreDesinationsPending:actionResultBlock:title:buildLog:executionEnvironment:restorePersistedBuildResults:operationToEnqueue:error:] (in Xcode3Core)
- 12   -[Xcode3CommandLineBuildTool do
-
-*** If you believe this error represents a bug, please attach the result bundle at /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/croise16-iphone-se-3rd-generation-en-US-clair/installation-calme-es/resultat.xcresult
-
-2026-12-25 15:35:42.093 xcodebuild[19896:56551] [MT] IDETestOperationsObserverDebug: 143.786 elapsed -- Testing started completed.
-2026-12-25 15:35:42.093 xcodebuild[19896:56551] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
-2026-12-25 15:35:42.093 xcodebuild[19896:56551] [MT] IDETestOperationsObserverDebug: 143.786 sec, +143.786 sec -- end
-
-Test session results, code coverage, and logs:
+Writing result bundle at path:
 	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/croise16-iphone-se-3rd-generation-en-US-clair/installation-calme-es/resultat.xcresult
 
-** TEST EXECUTE INTERRUPTED **
-
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:F0F723B8-F863-49AF-85CF-6A7D68DAE3BF, OS:16.4, name:essai-croise16-iphone-se-3rd-generation-en-US-clair }
+{ platform:iOS Simulator, arch:x86_64, id:F0F723B8-F863-49AF-85CF-6A7D68DAE3BF, OS:16.4, name:essai-croise16-iphone-se-3rd-generation-en-US-clair }
+2026-12-25 15:37:46.159234+0000 EssaiUITests-Runner[33415:89556] [Default] Running tests...
