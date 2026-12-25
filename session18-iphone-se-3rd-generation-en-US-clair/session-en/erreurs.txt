@@ -1,0 +1,11 @@
+11:2026-12-25 15:52:04.792356+0000 EssaiUITests-Runner[31611:87685] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+12:2026-12-25 15:52:04.836162+0000 EssaiUITests-Runner[31611:87688] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+142:    t =   160.23s         Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+149:    t =   161.65s             Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+156:    t =   162.89s             Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+159:/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/EssaiUITests/EssaiUITests.swift:487: error: -[EssaiUITests.EssaiUITests testSession] : Failed to not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+161:Test Case '-[EssaiUITests.EssaiUITests testSession]' failed (163.925 seconds).
+162:Test Suite 'EssaiUITests' failed at 2026-12-25 15:54:54.357.
+164:Test Suite 'EssaiUITests.xctest' failed at 2026-12-25 15:54:54.358.
+166:Test Suite 'Selected tests' failed at 2026-12-25 15:54:54.358.
+178:** TEST EXECUTE FAILED **
