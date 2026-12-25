@@ -1,16 +1,3 @@
-    t =   125.95s Requesting snapshot of accessibility hierarchy for app with pid 45239
-    t =   126.89s Find the Application 'com.apple.mobilesafari'
-    t =   127.06s Requesting snapshot of accessibility hierarchy for app with pid 45239
-    t =   127.69s Requesting snapshot of accessibility hierarchy for app with pid 45239
-NOTE [ 128 s] en-voir-plus : « View More » dans Safari id=actionGroupCell type=75 x=269.5 y=525.0 l=82.0 h=133.5 milieu=310.5 ; visible sans glisser
-    t =   127.82s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (310.5, 591.8)
-    t =   127.82s     Wait for com.apple.mobilesafari to idle
-    t =   127.82s     Find the Application 'com.apple.mobilesafari'
-    t =   127.92s     Check for interrupting elements affecting "Safari" Application
-    t =   128.05s     Synthesize event
-    t =   128.07s         Find the Application 'com.apple.mobilesafari'
-    t =   128.14s         Find the Application 'com.apple.mobilesafari'
-    t =   128.23s         Find the Application 'com.apple.mobilesafari'
     t =   128.60s     Wait for com.apple.mobilesafari to idle
     t =   128.64s Find the Application 'com.apple.mobilesafari'
 NOTE [ 132 s] HEURE 1798219314.78 liste : ouverte
@@ -58,3 +45,16 @@ NOTE [ 171 s] HEURE 1798219353.96 ajouter : après l'appui
     t =   184.43s         Wait for com.apple.mobilesafari to idle
     t =   187.83s Opening default application for URL https://localhost:8443/session.html?pose=2
     t =   187.88s     Wait for com.apple.mobilesafari to idle
+    t =   196.30s Find the Application 'com.apple.mobilesafari'
+NOTE [ 196 s] HEURE 1798219379.42 pose 2 : page lue (https://localhost:8443)
+    t =   196.44s Pressing Home button
+    t =   199.94s Waiting 60.0s for "Session" Icon to exist
+    t =   200.96s     Checking `Expect predicate `existsNoRetry == 1` for object "Session" Icon`
+    t =   200.96s         Checking existence of `"Session" Icon`
+NOTE [ 201 s] HEURE 1798219384.09 ouverture 1 : appui sur l'icône
+    t =   201.05s Tap "Session" Icon
+    t =   201.05s     Wait for com.apple.springboard to idle
+    t =   201.05s     Find the "Session" Icon
+    t =   201.11s     Check for interrupting elements affecting "Session" Icon
+    t =   201.17s     Synthesize event
+    t =   201.71s     Wait for com.apple.springboard to idle
