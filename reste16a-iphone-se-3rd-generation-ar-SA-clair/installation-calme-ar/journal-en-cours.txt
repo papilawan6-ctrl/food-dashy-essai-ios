@@ -7,3 +7,23 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:50FA8F47-08FF-4FE2-895C-A978D999CDE4, OS:16.4, name:essai-reste16a-iphone-se-3rd-generation-ar-SA-clair }
 { platform:iOS Simulator, arch:x86_64, id:50FA8F47-08FF-4FE2-895C-A978D999CDE4, OS:16.4, name:essai-reste16a-iphone-se-3rd-generation-ar-SA-clair }
+2026-12-25 00:38:15.672442+0000 EssaiUITests-Runner[86920:221988] [Default] Running tests...
+Test Suite 'Selected tests' started at ١٤٤٨-٠٧-١٦ ٠٠:٣٨:٢٣.٠٣٦.
+Test Suite 'EssaiUITests.xctest' started at ١٤٤٨-٠٧-١٦ ٠٠:٣٨:٢٣.٠٣٧.
+Test Suite 'EssaiUITests' started at ١٤٤٨-٠٧-١٦ ٠٠:٣٨:٢٣.٠٣٧.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at ١٤٤٨-٠٧-١٦ ٠٠:٣٨:٢٣.٠٣٧
+    t =     0.27s Set Up
+    t =     0.31s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 16.4 ; écran 375 x 667 ; app ar ; début 2026-12-25T00:38:22Z
+    t =     0.59s Open com.apple.mobilesafari
+    t =     0.62s     Launch com.apple.mobilesafari
+    t =     0.78s         Setting up automation session
+    t =     6.37s Find the Application 'com.apple.mobilesafari'
+    t =     6.64s Ignoring failure to get hierarchy for remote element in process 87491 (Error getting main window kAXErrorServerNotFound)
+    t =     6.80s Opening default application for URL https://www.fooddashy.com/ar
+    t =     9.38s Find the Application 'com.apple.mobilesafari'
+    t =    11.95s Find the Application 'com.apple.mobilesafari'
+    t =    14.44s Find the Application 'com.apple.mobilesafari'
+    t =    14.65s Requesting snapshot of accessibility hierarchy for app with pid 87289
