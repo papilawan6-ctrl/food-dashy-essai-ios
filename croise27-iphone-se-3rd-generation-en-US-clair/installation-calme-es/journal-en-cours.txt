@@ -1,21 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_27.2.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=91BE3723-2E9E-408B-88F8-9765689DA7FC" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/croise27-iphone-se-3rd-generation-en-US-clair/installation-calme-es/resultat.xcresult
-
-2026-12-25 16:08:12.243927+0000 EssaiUITests-Runner[46999:124053] [Default] Running tests...
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-25 16:08:30.192.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-25 16:08:30.194.
-Test Suite 'EssaiUITests' started at 2026-12-25 16:08:30.194.
-Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
-    t =     0.03s Start Test at 2026-12-25 16:08:30.227
-    t =     1.25s Set Up
-    t =     1.25s Find the Application 'com.apple.springboard'
-objc[46999]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.4cegtF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Access
-NOTE [   2 s] attente des animations retirée : oui
-NOTE [   2 s] iOS 27.2 ; écran 375 x 667 ; app es ; début 2026-12-25T16:08:29Z
-    t =     2.17s Open com.apple.mobilesafari
-    t =     2.17s     Launch com.apple.mobilesafari
-    t =     3.40s         Setting up automation session
+    t =    66.85s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    66.95s Find the Application 'com.apple.mobilesafari'
+    t =    67.85s Find the Application 'com.apple.mobilesafari'
+    t =    67.95s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    70.90s Requesting snapshot of accessibility hierarchy for app with pid 47465
+NOTE [  71 s] partager : « Share » dans Safari id=ShareButton type=9 x=90.0 y=186.0 l=250.0 h=42.0 milieu=215.0 ; visible sans glisser
+    t =    70.99s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (215.0, 207.0)
+    t =    71.00s     Find the Application 'com.apple.mobilesafari'
+    t =    71.12s     Check for interrupting elements affecting "Safari" Application
+    t =    71.29s     Synthesize event
+    t =    71.32s         Find the Application 'com.apple.mobilesafari'
+    t =    71.42s         Find the Application 'com.apple.mobilesafari'
+    t =    71.51s         Find the Application 'com.apple.mobilesafari'
+NOTE [  72 s] OK MOT partager : l'iPhone affiche « Share », le guide aussi
+    t =    72.05s Find the Application 'com.apple.mobilesafari'
+    t =    75.65s Find the Application 'com.apple.mobilesafari'
+    t =    75.73s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    76.78s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    78.09s Find the Application 'com.apple.mobilesafari'
+    t =    79.18s Find the Application 'com.apple.mobilesafari'
+    t =    79.32s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    81.26s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    82.78s Find the Application 'com.apple.mobilesafari'
+    t =    89.36s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    90.83s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    91.04s Find the Application 'com.apple.mobilesafari'
+    t =    91.98s Find the Application 'com.apple.mobilesafari'
+    t =    92.17s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    93.28s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    94.23s Find the Application 'com.apple.mobilesafari'
+    t =    94.39s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =    95.33s Requesting snapshot of accessibility hierarchy for app with pid 47465
+NOTE [  96 s] en-voir-plus : « View More » dans Safari id=actionGroupCell type=75 x=269.5 y=524.5 l=82.0 h=133.5 milieu=310.5 ; visible sans glisser
+    t =    95.51s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (310.5, 591.2)
+    t =    95.51s     Find the Application 'com.apple.mobilesafari'
+    t =    95.60s     Check for interrupting elements affecting "Safari" Application
+    t =    95.73s     Synthesize event
+    t =    95.75s         Find the Application 'com.apple.mobilesafari'
+    t =    95.85s         Find the Application 'com.apple.mobilesafari'
+    t =    95.94s         Find the Application 'com.apple.mobilesafari'
+NOTE [  97 s] OK MOT en-voir-plus : l'iPhone affiche « View More », le guide aussi
+    t =    96.34s Find the Application 'com.apple.mobilesafari'
+    t =    99.81s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =   101.50s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =   101.68s Find the Application 'com.apple.mobilesafari'
+    t =   102.69s Find the Application 'com.apple.mobilesafari'
+    t =   102.92s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =   104.19s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =   105.23s Find the Application 'com.apple.mobilesafari'
+    t =   105.49s Requesting snapshot of accessibility hierarchy for app with pid 47465
+    t =   107.00s Requesting snapshot of accessibility hierarchy for app with pid 47465
+NOTE [ 108 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCell type=75 x=16.0 y=562.0 l=343.0 h=50.5 milieu=187.5 ; visible sans glisser
+    t =   107.26s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 587.2)
+    t =   107.27s     Find the Application 'com.apple.mobilesafari'
+    t =   107.37s     Check for interrupting elements affecting "Safari" Application
+    t =   107.50s     Synthesize event
+    t =   107.52s         Find the Application 'com.apple.mobilesafari'
+    t =   107.62s         Find the Application 'com.apple.mobilesafari'
+    t =   107.71s         Find the Application 'com.apple.mobilesafari'
+NOTE [ 108 s] OK MOT sur-ecran : l'iPhone affiche « Add to Home Screen », le guide aussi
