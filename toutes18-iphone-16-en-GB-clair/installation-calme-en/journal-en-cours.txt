@@ -7,3 +7,41 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:61620643-2909-4B41-8432-C4924153A8EC, OS:18.6, name:essai-toutes18-iphone-16-en-GB-clair }
 { platform:iOS Simulator, arch:x86_64, id:61620643-2909-4B41-8432-C4924153A8EC, OS:18.6, name:essai-toutes18-iphone-16-en-GB-clair }
+2026-12-25 00:33:52.404792+0000 EssaiUITests-Runner[12139:746962] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 00:33:58.403.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 00:33:58.405.
+Test Suite 'EssaiUITests' started at 2026-12-25 00:33:58.406.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.00s Start Test at 2026-12-25 00:33:58.406
+    t =     0.62s Set Up
+    t =     0.62s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 18.6 ; écran 393 x 852 ; app en ; début 2026-12-25T00:33:58Z
+    t =     0.97s Open com.apple.mobilesafari
+    t =     0.97s     Launch com.apple.mobilesafari
+    t =     3.74s         Setting up automation session
+    t =     9.86s Find the Application 'com.apple.mobilesafari'
+    t =     9.99s Opening default application for URL https://www.fooddashy.com/en
+    t =    12.31s Find the Application 'com.apple.mobilesafari'
+    t =    16.86s Find the Application 'com.apple.mobilesafari'
+    t =    17.27s Requesting snapshot of accessibility hierarchy for app with pid 13077
+    t =    18.26s Requesting snapshot of accessibility hierarchy for app with pid 13077
+    t =    18.35s Find the Application 'com.apple.mobilesafari'
+NOTE [  19 s] barre de Safari : « Tabs » id=TabOverviewButton x=333.0 y=774.0 l=60.0 h=44.0 milieu=363.0
+NOTE [  19 s] barre de Safari : « Show Bookmarks » id=SidebarButton x=249.3 y=774.0 l=61.0 h=44.0 milieu=279.8
+NOTE [  19 s] barre de Safari : « Share » id=ShareButton x=166.7 y=774.0 l=60.0 h=44.0 milieu=196.7
+NOTE [  19 s] barre de Safari : « Forward » id=ForwardButton x=83.3 y=774.0 l=60.0 h=44.0 milieu=113.3
+NOTE [  19 s] barre de Safari : « Back » id=BackButton x=0.0 y=774.0 l=60.0 h=44.0 milieu=30.0
+NOTE [  19 s] barre de Safari : « refresh » id=ReloadButton x=334.3 y=738.3 l=17.3 h=20.3 milieu=343.0
+NOTE [  19 s] barre de Safari : « Address » id=TabBarItemTitle x=138.3 y=738.3 l=116.3 h=20.3 milieu=196.5
+NOTE [  19 s] barre de Safari : « Page Menu » id=PageFormatMenuButton x=28.0 y=726.0 l=50.3 h=45.0 milieu=53.2
+NOTE [  19 s] barre de l'app : « History » id= x=306.0 y=822.0 l=50.0 h=18.0 milieu=331.0
+NOTE [  19 s] barre de l'app : « Favorites » id= x=195.0 y=822.0 l=64.0 h=18.0 milieu=227.0
+NOTE [  19 s] barre de l'app : « Shopping list » id= x=59.0 y=822.0 l=89.0 h=18.0 milieu=103.5
+NOTE [  19 s] barre de l'app : « Juice & Desserts Fresh juice and tasty desserts » id= x=16.0 y=748.0 l=361.0 h=44.0 milieu=196.5
+NOTE [  19 s] barre de l'app : « Confirm » id= x=16.0 y=679.0 l=361.0 h=48.0 milieu=196.5
+NOTE [  19 s] page : x=0.0 y=0.0 l=393.0 h=852.0 milieu=196.5
+NOTE [  19 s] page : x=0.0 y=0.0 l=393.0 h=852.0 milieu=196.5
+NOTE [  19 s] page : x=0.0 y=0.0 l=393.0 h=852.0 milieu=196.5
+    t =    18.52s Find the Application 'com.apple.mobilesafari'
