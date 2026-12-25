@@ -23,3 +23,5 @@
 1798234780.47 GET /etat?qui=SAFARI&quand=pose-3 | lax=3 strict=3 sansfin=3 __Host-hote=3 chemin=3 js=3 app=- | empty same-origin | https essai.example.com | iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit/605.1.15
 1798234780.52 GET /session.json | lax=3 strict=3 sansfin=3 __Host-hote=3 chemin=- js=3 app=- | manifest same-origin | https essai.example.com | iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit/605.1.15
 1798234780.56 NOTE SAFARI pose-3 | serveur : lax=3 strict=3 sansfin=3 __Host-hote=3 chemin=3 js=3 app=- | page : js=3 local=3 idb=3 caches=3 | standalone=false | /session.html?pose=3
+1798234793.43 GET /etat?qui=APP&quand=retour-1 | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=1 js=1 app=oui | empty same-origin | https essai.example.com | iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit/605.1.15
+1798234793.53 NOTE APP retour-1 | serveur : lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=1 js=1 app=oui | page : js=1 local=- idb=- caches=- | standalone=true | /session.html?app=1

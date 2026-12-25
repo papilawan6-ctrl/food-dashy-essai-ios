@@ -1,13 +1,3 @@
-    t =    27.78s     Wait for com.apple.mobilesafari to idle
-    t =    29.30s Find the Application 'com.apple.mobilesafari'
-    t =    29.42s Requesting snapshot of accessibility hierarchy for app with pid 39008
-    t =    30.01s Requesting snapshot of accessibility hierarchy for app with pid 39008
-NOTE [  30 s] sur-ecran : « Add to Home Screen » dans Safari id= type=75 x=16.0 y=545.5 l=343.0 h=50.5 milieu=187.5 ; visible après 1 glissade(s)
-    t =    30.12s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 570.8)
-    t =    30.12s     Wait for com.apple.mobilesafari to idle
-    t =    30.12s     Find the Application 'com.apple.mobilesafari'
-    t =    30.23s     Check for interrupting elements affecting "Safari" Application
-    t =    30.29s     Synthesize event
     t =    30.30s         Find the Application 'com.apple.mobilesafari'
     t =    30.35s         Find the Application 'com.apple.mobilesafari'
     t =    30.41s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +48,13 @@ NOTE [  90 s] HEURE 1798234753.94 ouverture 1 : appui sur l'icône
     t =   124.04s Find the Application 'com.apple.mobilesafari'
 NOTE [ 124 s] HEURE 1798234788.25 pose 3 : page lue (https://essai.example.com)
     t =   124.17s Pressing Home button
+    t =   127.64s Waiting 60.0s for "Session" Icon to exist
+    t =   128.65s     Checking `Expect predicate `existsNoRetry == 1` for object "Session" Icon`
+    t =   128.65s         Checking existence of `"Session" Icon`
+NOTE [ 129 s] HEURE 1798234792.89 ouverture 2 : appui sur l'icône
+    t =   128.76s Tap "Session" Icon
+    t =   128.76s     Wait for com.apple.springboard to idle
+    t =   128.77s     Find the "Session" Icon
+    t =   128.85s     Check for interrupting elements affecting "Session" Icon
+    t =   128.88s     Synthesize event
+    t =   129.24s     Wait for com.apple.springboard to idle
