@@ -1,12 +1,3 @@
-    t =    30.73s Find the Application 'com.apple.mobilesafari'
-NOTE [  31 s] ÉTAPE 5 DU GUIDE : Food Dashy — What should I eat? | Install Food Dashy, web dialogue | banner | Step 1 of 4 | Step 2 of 4 | Step 3 of 4 | Step 4 of 4 | Done | Vertical scroll bar, 2 pages | Tap “Share” | . | It's the square with an arrow, at the bottom of the screen. | Choose language
-    t =    30.91s Find the Application 'com.apple.mobilesafari'
-    t =    31.04s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 526.0)
-    t =    31.04s     Find the Application 'com.apple.mobilesafari'
-    t =    31.08s     Check for interrupting elements affecting "Safari" Application
-    t =    31.13s     Synthesize event
-    t =    31.17s         Find the Application 'com.apple.mobilesafari'
-    t =    31.22s         Find the Application 'com.apple.mobilesafari'
     t =    31.26s         Find the Application 'com.apple.mobilesafari'
     t =    33.38s Find the Application 'com.apple.mobilesafari'
 NOTE [  34 s] ÉTAPE 6 DU GUIDE : Food Dashy — What should I eat? | Install Food Dashy, web dialogue | banner | Step 1 of 4 | Step 2 of 4 | Step 3 of 4 | Step 4 of 4 | Done | Vertical scroll bar, 2 pages | Tap “Share” | . | It's the square with an arrow, at the bottom of the screen. | Choose language
@@ -58,3 +49,12 @@ NOTE [  39 s] OK S3 : flèche à x=187.5, bouton « Share » à x=187.5, écart 
     t =    47.03s Find the Application 'com.apple.mobilesafari'
     t =    47.17s Requesting snapshot of accessibility hierarchy for app with pid 86197
     t =    47.76s Requesting snapshot of accessibility hierarchy for app with pid 86197
+NOTE [  48 s] sur-ecran : « Add to Home Screen » dans Safari id= type=75 x=16.0 y=542.5 l=343.0 h=50.5 milieu=187.5 ; visible après 1 glissade(s)
+    t =    47.92s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 567.8)
+    t =    47.92s     Find the Application 'com.apple.mobilesafari'
+    t =    47.99s     Check for interrupting elements affecting "Safari" Application
+    t =    48.06s     Synthesize event
+    t =    48.16s         Find the Application 'com.apple.mobilesafari'
+    t =    48.21s         Find the Application 'com.apple.mobilesafari'
+    t =    48.28s         Find the Application 'com.apple.mobilesafari'
+NOTE [  49 s] OK MOT sur-ecran : l'iPhone affiche « Add to Home Screen », le guide aussi
