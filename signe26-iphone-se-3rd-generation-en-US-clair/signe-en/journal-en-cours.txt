@@ -1,32 +1,3 @@
-    t =   151.31s         Find the Application 'com.apple.mobilesafari'
-    t =   151.39s         Find the Application 'com.apple.mobilesafari'
-    t =   151.77s     Wait for com.apple.mobilesafari to idle
-    t =   151.80s Find the Application 'com.apple.mobilesafari'
-NOTE [ 155 s] HEURE 1798183047.00 liste : ouverte
-NOTE [ 155 s] HEURE 1798183047.00 sur-ecran : avant l'appui
-    t =   154.88s Find the Application 'com.apple.mobilesafari'
-    t =   156.11s Find the Application 'com.apple.mobilesafari'
-    t =   156.56s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   159.38s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   160.55s Find the Application 'com.apple.mobilesafari'
-    t =   160.87s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   162.98s Requesting snapshot of accessibility hierarchy for app with pid 49248
-NOTE [ 163 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCell type=75 x=16.0 y=562.5 l=343.0 h=50.5 milieu=187.5 ; visible sans glisser
-    t =   163.39s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 587.8)
-    t =   163.39s     Wait for com.apple.mobilesafari to idle
-    t =   163.41s     Find the Application 'com.apple.mobilesafari'
-    t =   163.57s     Check for interrupting elements affecting "Safari" Application
-    t =   163.78s     Synthesize event
-    t =   163.80s         Find the Application 'com.apple.mobilesafari'
-    t =   163.95s         Find the Application 'com.apple.mobilesafari'
-    t =   164.20s         Find the Application 'com.apple.mobilesafari'
-    t =   164.76s     Wait for com.apple.mobilesafari to idle
-NOTE [ 165 s] HEURE 1798183057.22 sur-ecran : après l'appui
-NOTE [ 190 s] HEURE 1798183082.51 fenetre : 25 secondes passées
-    t =   190.60s Requesting snapshot of accessibility hierarchy for app with pid 49248
-    t =   195.93s Requesting snapshot of accessibility hierarchy for app with pid 49248
-NOTE [ 197 s] HEURE 1798183088.55 annuler : avant l'appui
-    t =   196.43s Find the Application 'com.apple.mobilesafari'
     t =   197.90s Find the Application 'com.apple.mobilesafari'
     t =   198.23s Requesting snapshot of accessibility hierarchy for app with pid 49248
     t =   201.76s Requesting snapshot of accessibility hierarchy for app with pid 49248
@@ -58,3 +29,32 @@ NOTE [ 219 s] HEURE 1798183110.72 menu : appui
 NOTE [ 224 s] HEURE 1798183116.09 menu : ouvert
     t =   223.97s Find the Application 'com.apple.mobilesafari'
     t =   225.79s Find the Application 'com.apple.mobilesafari'
+    t =   251.09s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+    t =   251.20s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   251.32s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   251.35s Find the Application 'com.apple.springboard'
+    t =   252.68s Find the Application 'com.apple.mobilesafari'
+    t =   252.72s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+    t =   253.78s Find the Application 'com.apple.mobilesafari'
+    t =   253.80s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+    t =   253.82s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   253.92s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   254.95s Find the Application 'com.apple.mobilesafari'
+    t =   255.00s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+    t =   256.04s Find the Application 'com.apple.mobilesafari'
+    t =   256.08s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+    t =   256.14s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   256.28s Requesting snapshot of accessibility hierarchy for app with pid 49248
+    t =   256.42s Find the Application 'com.apple.springboard'
+    t =   257.51s Find the Application 'com.apple.mobilesafari'
+    t =   257.67s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 258 s] lecture de l'écran ratée, essai 1 : Error getting main window kAXErrorServerNotFound
+    t =   260.72s Find the Application 'com.apple.mobilesafari'
+    t =   260.99s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 261 s] lecture de l'écran ratée, essai 2 : Error getting main window kAXErrorServerNotFound
+    t =   264.00s Find the Application 'com.apple.mobilesafari'
+    t =   265.97s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 266 s] lecture de l'écran ratée, essai 3 : Error getting main window kAXErrorServerNotFound
+    t =   269.99s Find the Application 'com.apple.mobilesafari'
+    t =   270.02s Ignoring failure to get hierarchy for remote element in process 49262 (Error getting main window kAXErrorServerNotFound)
+NOTE [ 270 s] lecture de l'écran ratée, essai 1 : Error getting main window kAXErrorServerNotFound
