@@ -1,16 +1,3 @@
-    t =    89.89s     Check for interrupting elements affecting "Session" Icon
-    t =    89.94s     Synthesize event
-    t =    90.25s     Wait for com.apple.springboard to idle
-    t =   112.55s Open com.apple.mobilesafari
-    t =   112.55s     Activate com.apple.mobilesafari
-    t =   112.87s         Wait for com.apple.mobilesafari to idle
-    t =   115.89s Opening default application for URL https://essai.example.com/session.html?pose=3
-    t =   115.95s     Wait for com.apple.mobilesafari to idle
-    t =   124.04s Find the Application 'com.apple.mobilesafari'
-NOTE [ 124 s] HEURE 1798234788.25 pose 3 : page lue (https://essai.example.com)
-    t =   124.17s Pressing Home button
-    t =   127.64s Waiting 60.0s for "Session" Icon to exist
-    t =   128.65s     Checking `Expect predicate `existsNoRetry == 1` for object "Session" Icon`
     t =   128.65s         Checking existence of `"Session" Icon`
 NOTE [ 129 s] HEURE 1798234792.89 ouverture 2 : appui sur l'icône
     t =   128.76s Tap "Session" Icon
@@ -58,3 +45,16 @@ Test Suite 'EssaiUITests.xctest' failed at 2026-12-25 21:40:27.651.
 	 Executed 1 test, with 1 failure (0 unexpected) in 163.524 (163.526) seconds
 Test Suite 'Selected tests' failed at 2026-12-25 21:40:27.651.
 	 Executed 1 test, with 1 failure (0 unexpected) in 163.524 (163.528) seconds
+2026-12-25 21:41:01.345 xcodebuild[37802:100681] [MT] IDETestOperationsObserverDebug: 220.435 elapsed -- Testing started completed.
+2026-12-25 21:41:01.345 xcodebuild[37802:100681] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 21:41:01.345 xcodebuild[37802:100681] [MT] IDETestOperationsObserverDebug: 220.435 sec, +220.435 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/session172-iphone-se-3rd-generation-en-US-clair/session-en/resultat.xcresult
+
+Failing tests:
+	EssaiUITests.testSession()
+
+** TEST EXECUTE FAILED **
+
+Testing started
