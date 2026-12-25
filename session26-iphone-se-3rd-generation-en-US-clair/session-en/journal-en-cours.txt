@@ -1,38 +1,3 @@
-    t =    31.72s Find the Application 'com.apple.mobilesafari'
-    t =    32.84s Find the Application 'com.apple.mobilesafari'
-    t =    33.95s Find the Application 'com.apple.mobilesafari'
-    t =    35.03s Find the Application 'com.apple.mobilesafari'
-    t =    36.10s Find the Application 'com.apple.mobilesafari'
-    t =    37.16s Find the Application 'com.apple.mobilesafari'
-    t =    38.22s Find the Application 'com.apple.mobilesafari'
-    t =    39.28s Find the Application 'com.apple.mobilesafari'
-    t =    40.35s Find the Application 'com.apple.mobilesafari'
-    t =    41.45s Find the Application 'com.apple.mobilesafari'
-    t =    42.53s Find the Application 'com.apple.mobilesafari'
-    t =    43.60s Find the Application 'com.apple.mobilesafari'
-    t =    44.68s Find the Application 'com.apple.mobilesafari'
-    t =    45.75s Find the Application 'com.apple.mobilesafari'
-    t =    46.82s Find the Application 'com.apple.mobilesafari'
-    t =    47.87s Find the Application 'com.apple.mobilesafari'
-    t =    48.97s Find the Application 'com.apple.mobilesafari'
-    t =    50.05s Find the Application 'com.apple.mobilesafari'
-    t =    51.11s Find the Application 'com.apple.mobilesafari'
-    t =    52.18s Find the Application 'com.apple.mobilesafari'
-    t =    53.23s Find the Application 'com.apple.mobilesafari'
-    t =    54.31s Find the Application 'com.apple.mobilesafari'
-    t =    55.36s Find the Application 'com.apple.mobilesafari'
-    t =    56.41s Find the Application 'com.apple.mobilesafari'
-    t =    57.45s Find the Application 'com.apple.mobilesafari'
-    t =    58.50s Find the Application 'com.apple.mobilesafari'
-    t =    59.55s Find the Application 'com.apple.mobilesafari'
-    t =    60.62s Find the Application 'com.apple.mobilesafari'
-    t =    61.71s Find the Application 'com.apple.mobilesafari'
-    t =    62.78s Find the Application 'com.apple.mobilesafari'
-    t =    63.85s Find the Application 'com.apple.mobilesafari'
-    t =    64.91s Find the Application 'com.apple.mobilesafari'
-    t =    66.00s Find the Application 'com.apple.mobilesafari'
-    t =    67.06s Find the Application 'com.apple.mobilesafari'
-    t =    68.13s Find the Application 'com.apple.mobilesafari'
     t =    69.18s Find the Application 'com.apple.mobilesafari'
     t =    70.25s Find the Application 'com.apple.mobilesafari'
     t =    71.31s Find the Application 'com.apple.mobilesafari'
@@ -58,3 +23,38 @@ NOTE [  90 s] HEURE 1798219272.71 pose 1 : PAGE ABSENTE (https://essai.example.c
 NOTE [  91 s] https://essai.example.com refusé : essai avec https://localhost:8443
     t =    90.78s Opening default application for URL https://localhost:8443/session.html?pose=1
     t =    91.17s     Wait for com.apple.mobilesafari to idle
+    t =   100.65s Find the Application 'com.apple.mobilesafari'
+NOTE [ 101 s] HEURE 1798219283.86 pose 1 : page lue (https://localhost:8443)
+    t =   100.94s Find the Application 'com.apple.mobilesafari'
+    t =   103.01s Find the Application 'com.apple.mobilesafari'
+NOTE [ 103 s] HEURE 1798219286.18 menu : appui
+    t =   103.15s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (316.5, 609.0)
+    t =   103.15s     Wait for com.apple.mobilesafari to idle
+    t =   103.16s     Find the Application 'com.apple.mobilesafari'
+    t =   103.20s     Check for interrupting elements affecting "Safari" Application
+    t =   103.29s     Synthesize event
+    t =   103.29s         Find the Application 'com.apple.mobilesafari'
+    t =   103.33s         Find the Application 'com.apple.mobilesafari'
+    t =   103.39s         Find the Application 'com.apple.mobilesafari'
+    t =   103.93s     Wait for com.apple.mobilesafari to idle
+NOTE [ 109 s] HEURE 1798219292.02 menu : ouvert
+    t =   108.98s Find the Application 'com.apple.mobilesafari'
+    t =   109.97s Find the Application 'com.apple.mobilesafari'
+    t =   110.02s Requesting snapshot of accessibility hierarchy for app with pid 45239
+    t =   110.54s Requesting snapshot of accessibility hierarchy for app with pid 45239
+NOTE [ 111 s] partager : « Share » dans Safari id=ShareButton type=9 x=91.0 y=314.0 l=250.0 h=42.0 milieu=216.0 ; visible sans glisser
+    t =   110.62s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (216.0, 335.0)
+    t =   110.62s     Wait for com.apple.mobilesafari to idle
+    t =   110.62s     Find the Application 'com.apple.mobilesafari'
+    t =   110.65s     Check for interrupting elements affecting "Safari" Application
+    t =   110.73s     Synthesize event
+    t =   110.74s         Find the Application 'com.apple.mobilesafari'
+    t =   110.78s         Find the Application 'com.apple.mobilesafari'
+    t =   110.82s         Find the Application 'com.apple.mobilesafari'
+    t =   111.15s     Wait for com.apple.mobilesafari to idle
+    t =   113.91s Find the Application 'com.apple.mobilesafari'
+    t =   115.11s Find the Application 'com.apple.mobilesafari'
+    t =   115.22s Requesting snapshot of accessibility hierarchy for app with pid 45239
+    t =   116.06s Requesting snapshot of accessibility hierarchy for app with pid 45239
+    t =   116.64s Find the Application 'com.apple.springboard'
+    t =   117.99s Find the Application 'com.apple.mobilesafari'
