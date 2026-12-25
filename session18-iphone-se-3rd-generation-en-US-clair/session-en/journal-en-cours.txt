@@ -1,22 +1,3 @@
-Test Suite 'Selected tests' started at 2026-12-25 15:52:10.431.
-Test Suite 'EssaiUITests.xctest' started at 2026-12-25 15:52:10.432.
-Test Suite 'EssaiUITests' started at 2026-12-25 15:52:10.432.
-Test Case '-[EssaiUITests.EssaiUITests testSession]' started.
-    t =     0.00s Start Test at 2026-12-25 15:52:10.432
-    t =     0.72s Set Up
-    t =     0.72s Find the Application 'com.apple.springboard'
-NOTE [   1 s] SESSION : iOS 18.6 ; écran 375 x 667
-    t =     0.95s Open com.apple.mobilesafari
-    t =     0.96s     Launch com.apple.mobilesafari
-    t =     1.88s         Setting up automation session
-    t =     2.21s         Wait for com.apple.mobilesafari to idle
-    t =     9.60s Opening default application for URL https://essai.example.com/session.html?pose=1
-    t =     9.75s     Wait for com.apple.mobilesafari to idle
-    t =    17.82s Find the Application 'com.apple.mobilesafari'
-NOTE [  18 s] HEURE 1798213948.43 pose 1 : page lue (https://essai.example.com)
-    t =    18.10s Find the Application 'com.apple.mobilesafari'
-    t =    20.16s Find the Application 'com.apple.mobilesafari'
-NOTE [  20 s] HEURE 1798213950.66 menu : appui
     t =    20.24s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
     t =    20.24s     Wait for com.apple.mobilesafari to idle
     t =    20.24s     Find the Application 'com.apple.mobilesafari'
@@ -58,3 +39,22 @@ NOTE [  30 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCel
     t =    30.02s         Find the Application 'com.apple.mobilesafari'
     t =    30.36s     Wait for com.apple.mobilesafari to idle
 NOTE [  31 s] HEURE 1798213961.16 sur-ecran : après l'appui
+NOTE [  56 s] HEURE 1798213986.17 fenetre : 25 secondes passées
+    t =    55.84s Requesting snapshot of accessibility hierarchy for app with pid 32148
+    t =    56.90s Requesting snapshot of accessibility hierarchy for app with pid 32148
+NOTE [  57 s] HEURE 1798213987.52 ajouter : avant l'appui
+    t =    57.09s Find the Application 'com.apple.mobilesafari'
+    t =    58.07s Find the Application 'com.apple.mobilesafari'
+    t =    58.22s Requesting snapshot of accessibility hierarchy for app with pid 32148
+    t =    58.96s Requesting snapshot of accessibility hierarchy for app with pid 32148
+NOTE [  59 s] ajouter : « Add » dans Safari id= type=9 x=327.0 y=46.0 l=40.0 h=44.0 milieu=347.0 ; visible sans glisser
+    t =    59.14s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (347.0, 68.0)
+    t =    59.14s     Wait for com.apple.mobilesafari to idle
+    t =    59.14s     Find the Application 'com.apple.mobilesafari'
+    t =    59.24s     Check for interrupting elements affecting "Safari" Application
+    t =    59.35s     Synthesize event
+    t =    59.38s         Find the Application 'com.apple.mobilesafari'
+    t =    59.47s         Find the Application 'com.apple.mobilesafari'
+    t =    59.57s         Find the Application 'com.apple.mobilesafari'
+    t =    59.96s     Wait for com.apple.mobilesafari to idle
+NOTE [  60 s] HEURE 1798213990.55 ajouter : après l'appui
