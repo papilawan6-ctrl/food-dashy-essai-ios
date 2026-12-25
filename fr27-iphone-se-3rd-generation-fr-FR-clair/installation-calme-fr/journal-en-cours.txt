@@ -1,7 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_27.2.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=02CB704F-C33C-47AB-9DE4-F4190592F82B" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/fr27-iphone-se-3rd-generation-fr-FR-clair/installation-calme-fr/resultat.xcresult
 
 2026-12-25 01:18:38.062793+0000 EssaiUITests-Runner[36289:101478] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 01:18:48.247.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-25 01:18:48.248.
+Test Suite 'EssaiUITests' started at 2026-12-25 01:18:48.248.
+Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
+    t =     0.01s Start Test at 2026-12-25 01:18:48.258
+objc[36289]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.T1PUxy/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Access
+    t =     0.49s Set Up
+    t =     0.50s Find the Application 'com.apple.springboard'
+NOTE [   1 s] attente des animations retirée : oui
+NOTE [   1 s] iOS 27.2 ; écran 375 x 667 ; app fr ; début 2026-12-25T01:18:48Z
+    t =     0.83s Open com.apple.mobilesafari
+    t =     0.83s     Launch com.apple.mobilesafari
+    t =     1.13s         Setting up automation session
+    t =     8.34s Find the Application 'com.apple.mobilesafari'
+    t =     8.63s Opening default application for URL https://www.fooddashy.com/fr
+    t =    10.89s Find the Application 'com.apple.mobilesafari'
+    t =    11.02s Ignoring failure to get hierarchy for remote element in process 37375 (Error getting main window kAXErrorServerNotFound)
+    t =    13.13s Find the Application 'com.apple.mobilesafari'
+    t =    16.37s Find the Application 'com.apple.mobilesafari'
+    t =    16.53s Requesting snapshot of accessibility hierarchy for app with pid 37007
+    t =    17.12s Requesting snapshot of accessibility hierarchy for app with pid 37007
+    t =    17.18s Find the Application 'com.apple.mobilesafari'
+NOTE [  17 s] barre de Safari : « Onglets » id=TabOverviewButton x=293.0 y=585.0 l=48.0 h=48.0 milieu=317.0
+NOTE [  17 s] barre de Safari : « actualiser » id=ReloadButton x=254.0 y=598.0 l=18.0 h=22.0 milieu=263.0
+NOTE [  17 s] barre de Safari : « Adresse » id=TabBarItemTitle x=140.0 y=599.0 l=101.0 h=20.5 milieu=190.5
+NOTE [  17 s] barre de Safari : « Menu de la page » id=MoreMenuButton x=90.0 y=585.0 l=48.0 h=48.0 milieu=114.0
+NOTE [  17 s] barre de Safari : « Revenir en arrière » id=BackButton x=34.0 y=585.0 l=48.0 h=48.0 milieu=58.0
+NOTE [  17 s] barre de l'app : « Saisissez votre ville ou pays » id= x=16.0 y=598.0 l=343.0 h=51.0 milieu=187.5
+NOTE [  17 s] barre de l'app : « Surprends-moi » id= x=213.0 y=542.0 l=137.0 h=39.0 milieu=281.5
+NOTE [  17 s] barre de l'app : « Un plat précis » id= x=104.0 y=542.0 l=103.0 h=39.0 milieu=155.5
+NOTE [  17 s] barre de l'app : « Par pays » id= x=25.0 y=542.0 l=72.0 h=39.0 milieu=61.0
+NOTE [  17 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  17 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  17 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    17.26s Find the Application 'com.apple.mobilesafari'
+    t =    18.15s Find the Application 'com.apple.mobilesafari'
+NOTE [  18 s] installer : « Installer » dans Safari id= type=9 x=33.0 y=169.0 l=309.0 h=37.0 milieu=187.5 ; visible sans glisser
+    t =    18.25s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 187.5)
+    t =    18.25s     Find the Application 'com.apple.mobilesafari'
+    t =    18.30s     Check for interrupting elements affecting "Safari" Application
+    t =    18.39s     Synthesize event
+    t =    18.39s         Find the Application 'com.apple.mobilesafari'
+    t =    18.42s         Find the Application 'com.apple.mobilesafari'
+    t =    18.45s         Find the Application 'com.apple.mobilesafari'
+    t =    18.90s Find the Application 'com.apple.mobilesafari'
+    t =    19.19s Requesting snapshot of accessibility hierarchy for app with pid 37007
+    t =    19.55s Requesting snapshot of accessibility hierarchy for app with pid 37007
+    t =    19.60s Find the Application 'com.apple.mobilesafari'
+NOTE [  20 s] ÉTAPE 1 DU GUIDE : Food Dashy — Qu'est-ce que je vais manger ? | Installer Food Dashy, boîte de dialogue web | Touchez (≡). En bas, juste à gauche de l'adresse. | Barre de défilement verticale, 2 pages | Étape 1 sur 5 | Étape 2 sur 5 | Étape 3 sur 5 | Étape 4 sur 5 | Étape 5 sur 5 | Te
+    t =    19.66s Find the Application 'com.apple.mobilesafari'
+    t =    19.73s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (93.0, 527.0)
+    t =    19.73s     Find the Application 'com.apple.mobilesafari'
+    t =    19.76s     Check for interrupting elements affecting "Safari" Application
+    t =    19.78s     Synthesize event
+    t =    19.79s         Find the Application 'com.apple.mobilesafari'
+    t =    19.81s         Find the Application 'com.apple.mobilesafari'
+    t =    19.84s         Find the Application 'com.apple.mobilesafari'
