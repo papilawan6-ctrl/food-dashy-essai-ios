@@ -472,7 +472,7 @@ final class EssaiUITests: XCTestCase {
         let version = Int(UIDevice.current.systemVersion.split(separator: ".")[0]) ?? 0
         note("SESSION : iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height))")
         defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
-        var base = "https://localhost:8443"
+        var base = "https://essai.example.com"
         func pose(_ n: Int) -> Bool {
             if safari.state != .runningForeground { safari.activate(); attends(3) }
             XCUIDevice.shared.system.open(URL(string: "\(base)/session.html?pose=\(n)")!); attends(8)
@@ -487,9 +487,10 @@ final class EssaiUITests: XCTestCase {
             heure("ouverture \(n) : appui sur l'icône"); icone.tap(); attends(22); garde("app-\(n)")
             return true
         }
-        if !pose(1) {
-            base = "http://localhost:8123"; note("https refusé : essai en http, sans « Secure »")
-            guard pose(1) else { return }
+        for secours in ["https://localhost:8443", "http://localhost:8123", ""] {
+            if pose(1) { break }
+            guard !secours.isEmpty else { return }
+            note("\(base) refusé : essai avec \(secours)"); base = secours
         }
         fermeLaBulle(); attends(2)
         guard ouvreLaFenetre(version) else { return }

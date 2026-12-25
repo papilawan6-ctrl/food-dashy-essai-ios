@@ -73,7 +73,8 @@ for E in ${ESSAIS//,/ }; do
   [ "$ESSAI" = signe ] && { python3 labo/serveur.py labo "$PWD/$S/signes.txt" > /dev/null 2>&1 & }
   [ "$ESSAI" = session ] && {
     C="$PWD/bruts/certificat"; bash labo/certificat.sh "$C" 2>&1 | tee -a "$D/machine.txt"
-    python3 labo/serveur-session.py labo "$PWD/$S/cookies.txt" "$C/chaine.pem" "$C/feuille.key" > "$S/serveur.txt" 2>&1 &
+    grep -q essai.example.com /etc/hosts || echo "127.0.0.1 essai.example.com" | sudo -n tee -a /etc/hosts > /dev/null
+    sudo -n python3 labo/serveur-session.py labo "$PWD/$S/cookies.txt" "$C/chaine.pem" "$C/feuille.key" > "$S/serveur.txt" 2>&1 &
   }
   [ "$CALMES" = "$ACTUEL" ] || { regle $CALMES; eteint; demarre; calme 40 20; }
   [ "$ESSAI" = session ] && { xcrun simctl keychain "$UDID" add-root-cert "$PWD/bruts/certificat/racine.pem" 2>&1 | tee -a "$D/machine.txt"; dit "certificat d'essai ajouté au simulateur"; }

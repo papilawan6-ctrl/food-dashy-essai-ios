@@ -1,5 +1,6 @@
 # serveur-session.py <dossier servi> <fichier de notes> <certificat> <clé> : page d'essai de la copie des cookies vers l'app installée.
-# https sur 8443 (comme un vrai site, cookies « Secure »), http sur 8123 en secours. Chaque demande est notée avec les cookies reçus.
+# https sur 443, à l'adresse https://essai.example.com (nom réservé aux essais, dirigé vers le Mac lui-même) : en iOS 17.5, rien n'est copié depuis localhost,
+# qui n'est pas un vrai nom de domaine (passage 106). 8443 et http 8123 en secours. Chaque demande est notée avec les cookies reçus.
 # « ?pose=N » : le serveur pose les cookies avec la valeur N. L'app installée (« ?app=1 ») n'en reçoit aucun nouveau, sauf « app », pour elle seule.
 import http.server, sys, time, functools, ssl, threading
 from urllib.parse import urlsplit, parse_qs
@@ -11,7 +12,7 @@ class Serveur(http.server.SimpleHTTPRequestHandler):
     def cookies(self):
         recus = dict(c.strip().split("=", 1) for c in (self.headers.get("Cookie") or "").split(";") if "=" in c)
         return " ".join(f"{n}={recus.get(n, '-')}" for n in ("lax", "strict", "sansfin", "__Host-hote", "chemin", "js", "app"))
-    def note(self): ecris(f"{self.command} {self.path} | {self.cookies()} | {self.headers.get('Sec-Fetch-Dest', '')} {self.headers.get('Sec-Fetch-Site', '')} | {'https' if self.server.sur else 'http'} | {self.headers.get('User-Agent', '')[13:75]}")
+    def note(self): ecris(f"{self.command} {self.path} | {self.cookies()} | {self.headers.get('Sec-Fetch-Dest', '')} {self.headers.get('Sec-Fetch-Site', '')} | {'https' if self.server.sur else 'http'} {self.headers.get('Host', '')} | {self.headers.get('User-Agent', '')[13:75]}")
     def end_headers(self):
         q = parse_qs(urlsplit(self.path).query); s = "; Secure" if self.server.sur else ""
         self.send_header("Cache-Control", "no-store")
@@ -39,6 +40,7 @@ def sers(port, sur):
         s.socket = c.wrap_socket(s.socket, server_side=True, do_handshake_on_connect=False) # poignée de main dans le fil de la demande, jamais dans la boucle
     threading.Thread(target=s.serve_forever, daemon=True).start()
 sers(8123, False)
-try: sers(8443, True); ecris("serveurs prêts, https compris")
-except Exception as e: ecris(f"https impossible : {e}")
+for port in (443, 8443):
+    try: sers(port, True); ecris(f"https prêt, port {port}")
+    except Exception as e: ecris(f"https impossible, port {port} : {e}")
 while True: time.sleep(60)
