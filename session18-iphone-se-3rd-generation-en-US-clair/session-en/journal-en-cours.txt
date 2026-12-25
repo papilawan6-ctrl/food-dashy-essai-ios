@@ -1,11 +1,3 @@
-    t =    32.82s     Find the Application 'com.apple.mobilesafari'
-    t =    32.88s     Check for interrupting elements affecting "Safari" Application
-    t =    32.96s     Synthesize event
-    t =    32.97s         Find the Application 'com.apple.mobilesafari'
-    t =    33.03s         Find the Application 'com.apple.mobilesafari'
-    t =    33.09s         Find the Application 'com.apple.mobilesafari'
-    t =    33.15s         Find the Application 'com.apple.mobilesafari'
-    t =    33.23s         Find the Application 'com.apple.mobilesafari'
     t =    33.94s     Wait for com.apple.mobilesafari to idle
     t =    35.46s Find the Application 'com.apple.mobilesafari'
     t =    35.62s Requesting snapshot of accessibility hierarchy for app with pid 36153
@@ -58,3 +50,11 @@ NOTE [  99 s] HEURE 1798210297.02 ouverture 1 : appui sur l'icône
     t =    98.47s     Check for interrupting elements affecting "Session" Icon
     t =    98.52s     Synthesize event
     t =    98.86s     Wait for com.apple.springboard to idle
+    t =   121.22s Open com.apple.mobilesafari
+    t =   121.22s     Activate com.apple.mobilesafari
+    t =   122.38s         Wait for com.apple.mobilesafari to idle
+    t =   125.39s Opening default application for URL https://localhost:8443/session.html?pose=3
+    t =   125.48s     Wait for com.apple.mobilesafari to idle
+    t =   133.67s Find the Application 'com.apple.mobilesafari'
+NOTE [ 134 s] HEURE 1798210332.41 pose 3 : page lue (https://localhost:8443)
+    t =   133.87s Pressing Home button
