@@ -1,0 +1,12 @@
+11:2026-12-25 17:19:37.180418+0000 EssaiUITests-Runner[44554:122407] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+12:2026-12-25 17:19:37.225159+0000 EssaiUITests-Runner[44554:122409] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+13:objc[44554]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106c7c31
+242:    t =   274.66s         Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+249:    t =   275.92s             Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+256:    t =   277.13s             Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+259:/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/EssaiUITests/EssaiUITests.swift:487: error: -[EssaiUITests.EssaiUITests testSession] : Failed to not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+261:Test Case '-[EssaiUITests.EssaiUITests testSession]' failed (278.330 seconds).
+262:Test Suite 'EssaiUITests' failed at 2026-12-25 17:24:21.376.
+264:Test Suite 'EssaiUITests.xctest' failed at 2026-12-25 17:24:21.377.
+266:Test Suite 'Selected tests' failed at 2026-12-25 17:24:21.377.
+278:** TEST EXECUTE FAILED **
