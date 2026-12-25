@@ -53,3 +53,16 @@
   2.9  0.2 Ss   /sbin/launchd
   2.3  0.2 Rs   /usr/libexec/storagekitd
   2.1  0.3 Ss   /usr/libexec/diskimagesiod
+14:45:22 charge 65.34 0.00M  échange 0.00M   libre 47%
+ %CPU %MEM STAT COMM
+ 83.8  0.5 Rs   SIM /usr/libexec/diagnosticd
+ 61.2  0.1 Ss   /usr/libexec/diagnosticd
+ 40.5  0.9 Ss   SIM /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+ 15.7  0.1 Rs   SIM /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/AccountSubscriber.xpc/AccountSubscriber
+  3.9  0.8 Rs   SIM /usr/libexec/trustd
+  2.5  1.0 Ss   SIM /usr/libexec/securityd
+  1.7  0.5 Ss   SIM /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/WatchEnrollmentSubscriber.xpc/WatchEnrollmentSubscriber
+  1.6  0.5 Ss   SIM /usr/libexec/logd
+  1.6  1.2 Ss   SIM /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/identityservicesd
+  1.2  0.0 R<   ps
+  1.1  0.1 S    /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/C
