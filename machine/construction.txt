@@ -1,0 +1,45 @@
+/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/Essai.xcodeproj: EssaiUITests: ld: warning: building for iOS-simulator-16.4, but linking with dylib '@rpath/libXCTestSwiftSupport.dylib' which was built for newer version 17.0
+/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/Essai.xcodeproj: EssaiUITests: ld: warning: building for iOS-simulator-16.4, but linking with dylib '@rpath/XCTest.framework/XCTest' which was built for newer version 17.0
+/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/Essai.xcodeproj: EssaiUITests: ld: warning: building for iOS-simulator-16.4, but linking with dylib '@rpath/XCUIAutomation.framework/XCUIAutomation' which was built for newer version 17.0
+2026-12-25 00:56:21.849 appintentsmetadataprocessor[2562:11371] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+2026-12-25 00:56:22.726 appintentsmetadataprocessor[2576:11414] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+CopyAndPreserveArchs /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/EssaiUITests-Runner (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_27.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/EssaiUITests-Runner -extract arm64 -extract x86_64
+
+Copy /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PkgInfo /Applications/Xcode_27.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_27.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app
+
+CodeSign /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest
+
+CodeSign /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app
+/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app: replacing existing signature
+
+RegisterExecutionPolicyException /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest
+
+Touch /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest (in target 'EssaiUITests' from project 'Essai')
+    cd /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios
+    /usr/bin/touch -c /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Products/Debug-iphonesimulator/EssaiUITests-Runner.app/PlugIns/EssaiUITests.xctest
+
+PruneExplicitPrecompiledModules /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/construit/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+** TEST BUILD SUCCEEDED **
+
