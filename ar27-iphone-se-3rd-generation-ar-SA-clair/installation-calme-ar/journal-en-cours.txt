@@ -1,21 +1,60 @@
-Command line invocation:
-    /Applications/Xcode_27.2.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=03BA4C36-CF36-4072-868B-3D340E1BAF76" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/ar27-iphone-se-3rd-generation-ar-SA-clair/installation-calme-ar/resultat.xcresult
-
-2026-12-25 01:33:07.955335+0000 EssaiUITests-Runner[39739:111507] [Default] Running tests...
-    t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at ١٤٤٨-٠٧-١٦ ٠١:٣٣:١٧.٤٣٩.
-Test Suite 'EssaiUITests.xctest' started at ١٤٤٨-٠٧-١٦ ٠١:٣٣:١٧.٤٤٢.
-Test Suite 'EssaiUITests' started at ١٤٤٨-٠٧-١٦ ٠١:٣٣:١٧.٤٤٢.
-Test Case '-[EssaiUITests.EssaiUITests testInstallation]' started.
-    t =     0.03s Start Test at ١٤٤٨-٠٧-١٦ ٠١:٣٣:١٧.٤٧٥
-objc[39739]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.iiAzeM/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Access
-    t =     0.97s Set Up
-    t =     0.99s Find the Application 'com.apple.springboard'
-NOTE [   2 s] attente des animations retirée : oui
-NOTE [   2 s] iOS 27.2 ; écran 375 x 667 ; app ar ; début 2026-12-25T01:33:17Z
-    t =     1.48s Open com.apple.mobilesafari
-    t =     1.48s     Launch com.apple.mobilesafari
-    t =     2.42s         Setting up automation session
+NOTE [  28 s] barre de Safari : « تحديث » id=ReloadButton x=103.0 y=598.0 l=18.0 h=22.0 milieu=112.0
+NOTE [  28 s] barre de Safari : « العنوان » id=TabBarItemTitle x=134.0 y=598.0 l=101.0 h=22.5 milieu=184.5
+NOTE [  28 s] barre de Safari : « قائمة الصفحة » id=MoreMenuButton x=237.0 y=585.0 l=48.0 h=48.0 milieu=261.0
+NOTE [  28 s] barre de Safari : « رجوع » id=BackButton x=293.0 y=585.0 l=48.0 h=48.0 milieu=317.0
+NOTE [  28 s] barre de l'app : « تأكيد » id= x=16.0 y=628.0 l=343.0 h=49.0 milieu=187.5
+NOTE [  28 s] barre de l'app : « أدخل مدينتك أو بلدك » id= x=16.0 y=566.0 l=343.0 h=51.0 milieu=187.5
+NOTE [  28 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  28 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+NOTE [  28 s] page : x=0.0 y=0.0 l=375.0 h=667.0 milieu=187.5
+    t =    27.84s Find the Application 'com.apple.mobilesafari'
+    t =    28.75s Find the Application 'com.apple.mobilesafari'
+NOTE [  29 s] installer : « تثبيت » dans Safari id= type=9 x=33.0 y=158.0 l=309.0 h=36.0 milieu=187.5 ; visible sans glisser
+    t =    28.85s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 176.0)
+    t =    28.85s     Find the Application 'com.apple.mobilesafari'
+    t =    28.88s     Check for interrupting elements affecting "سفاري" Application
+    t =    28.95s     Synthesize event
+    t =    28.96s         Find the Application 'com.apple.mobilesafari'
+    t =    29.00s         Find the Application 'com.apple.mobilesafari'
+    t =    29.04s         Find the Application 'com.apple.mobilesafari'
+    t =    29.54s Find the Application 'com.apple.mobilesafari'
+    t =    30.12s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =    30.63s Requesting snapshot of accessibility hierarchy for app with pid 40457
+    t =    30.71s Find the Application 'com.apple.mobilesafari'
+NOTE [  31 s] ÉTAPE 1 DU GUIDE : يُفتح Food Dashy بملء الشاشة، مثل تطبيق حقيقي. | اترك «فتح كتطبيق ويب» مفعّلًا.
+تمّ التثبيت! يُفتح Food Dashy بملء الشاشة، مثل تطبيق حقيقي. | السطر الذي يحمل علامة +.
+اضغط على «إضافة». اترك «فتح كتطبيق ويب» مفعّلًا.
+تمّ التثبيت! يُفتح F | الزر الدائري الذي فيه سهم.
+اضغط على «إضافة إلى الصفحة الرئيسية». السطر الذي يحمل علامة +.
+ | في القائمة التي فُتحت الآن.
+اضغط على «عرض المزيد». الزر الدائري الذي فيه سهم.
+اضغط على «إضا | في أسفل الشاشة، بجانب العنوان.
+اضغط على «مشاركة». في القائمة التي فُتحت الآن.
+اضغط على «عرض | شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | اضغط على (≡). في أسفل الشاشة، بجانب العنوان. | تمّ | الخطوة 5 من 5 | الخطوة 4 من 5 | الخطوة 3 من 5 | الخطوة 2 من 5 | الخطوة 1 من 5 | اضغط على «مشاركة». في القائمة التي فُتحت الآن. | إغلاق | Food D
+    t =    30.84s Find the Application 'com.apple.mobilesafari'
+    t =    30.92s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 527.0)
+    t =    30.92s     Find the Application 'com.apple.mobilesafari'
+    t =    30.95s     Check for interrupting elements affecting "سفاري" Application
+    t =    30.99s     Synthesize event
+    t =    30.99s         Find the Application 'com.apple.mobilesafari'
+    t =    31.03s         Find the Application 'com.apple.mobilesafari'
+    t =    31.07s         Find the Application 'com.apple.mobilesafari'
+    t =    33.27s Find the Application 'com.apple.mobilesafari'
+NOTE [  34 s] ÉTAPE 2 DU GUIDE : يُفتح Food Dashy بملء الشاشة، مثل تطبيق حقيقي. | اترك «فتح كتطبيق ويب» مفعّلًا.
+تمّ التثبيت! يُفتح Food Dashy بملء الشاشة، مثل تطبيق حقيقي. | السطر الذي يحمل علامة +.
+اضغط على «إضافة». اترك «فتح كتطبيق ويب» مفعّلًا.
+تمّ التثبيت! يُفتح F | الزر الدائري الذي فيه سهم.
+اضغط على «إضافة إلى الصفحة الرئيسية». السطر الذي يحمل علامة +.
+ | في القائمة التي فُتحت الآن.
+اضغط على «عرض المزيد». الزر الدائري الذي فيه سهم.
+اضغط على «إضا | في أسفل الشاشة، بجانب العنوان.
+اضغط على «مشاركة». في القائمة التي فُتحت الآن.
+اضغط على «عرض | » | شريط تمرير رأسي, صفحتان | Food Dashy — ماذا سآكل؟ | تثبيت Food Dashy, مربع حوار الويب | اضغط على (≡). في أسفل الشاشة، بجانب العنوان. | تمّ | الخطوة 5 من 5 | الخطوة 4 من 5 | الخطوة 3 من 5 | الخطوة 2 من 5 | الخطوة 1 من 5 | اضغط على «مشاركة». في القائمة التي فُتحت الآن. | إغلاق | Fo
+    t =    33.38s Find the Application 'com.apple.mobilesafari'
+    t =    33.47s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (287.0, 527.0)
+    t =    33.47s     Find the Application 'com.apple.mobilesafari'
+    t =    33.50s     Check for interrupting elements affecting "سفاري" Application
+    t =    33.54s     Synthesize event
+    t =    33.54s         Find the Application 'com.apple.mobilesafari'
+    t =    33.57s         Find the Application 'com.apple.mobilesafari'
+    t =    33.61s         Find the Application 'com.apple.mobilesafari'
