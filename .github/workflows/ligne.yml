@@ -7,8 +7,11 @@ on:
         description: "adresses séparées par des espaces, sans le nom du site"
         required: true
       preuve:
-        description: "texte à chercher dans les fichiers chargés par /fr : prouve la version servie (facultatif)"
+        description: "texte à chercher dans les fichiers chargés par la page : prouve la version servie (facultatif)"
         default: ""
+      page:
+        description: "page dont on lit les fichiers pour la preuve"
+        default: "/fr"
 jobs:
   ligne:
     runs-on: ubuntu-latest
@@ -29,6 +32,7 @@ jobs:
       - if: inputs.preuve != ''
         env:
           PREUVE: ${{ inputs.preuve }}
+          PAGE: ${{ inputs.page }}
         run: |
-          curl -sS --max-time 30 "https://www.fooddashy.com/fr" -o page.html; n=0
-          for f in $(grep -oE '/_next/static/[^"\\ ]+\.js[^"\\ ]*' page.html | sort -u); do n=$((n+1)); curl -sS --max-time 30 "https://www.fooddashy.com$f" -o f.js; grep -qF -- "$PREUVE" f.js && echo "TROUVÉ « $PREUVE » dans $f"; done; echo "$n fichiers lus"
+          curl -sS --max-time 30 "https://www.fooddashy.com$PAGE" -o page.html; n=0; t=0
+          for f in $(grep -oE '/_next/static/[^"\\ ]+\.js[^"\\ ]*' page.html | sort -u); do n=$((n+1)); curl -sS --max-time 30 "https://www.fooddashy.com$f" -o f.js; grep -qF -- "$PREUVE" f.js && { echo "TROUVÉ « $PREUVE » dans $f"; t=$((t+1)); }; done; echo "$PAGE : $n fichiers lus, texte trouvé dans $t"
