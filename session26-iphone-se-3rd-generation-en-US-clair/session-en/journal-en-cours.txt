@@ -1,12 +1,3 @@
-    t =   237.95s Find the Application 'com.apple.mobilesafari'
-NOTE [ 244 s] HEURE 1798227159.02 feuille : ouverte
-    t =   244.27s Find the Application 'com.apple.mobilesafari'
-    t =   245.15s Find the Application 'com.apple.mobilesafari'
-    t =   245.23s Requesting snapshot of accessibility hierarchy for app with pid 38601
-    t =   245.58s Requesting snapshot of accessibility hierarchy for app with pid 38601
-    t =   246.46s Find the Application 'com.apple.mobilesafari'
-    t =   246.54s Requesting snapshot of accessibility hierarchy for app with pid 38601
-    t =   246.89s Requesting snapshot of accessibility hierarchy for app with pid 38601
 NOTE [ 247 s] en-voir-plus : « View More » dans Safari id=actionGroupCell type=75 x=269.5 y=525.0 l=82.0 h=133.5 milieu=310.5 ; visible sans glisser
     t =   246.97s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (310.5, 591.8)
     t =   246.97s     Wait for com.apple.mobilesafari to idle
@@ -58,3 +49,12 @@ NOTE [ 284 s] ajouter : « Add » dans Safari id= type=9 x=299.0 y=60.0 l=56.0 h
     t =   284.39s         Find the Application 'com.apple.mobilesafari'
     t =   285.08s     Wait for com.apple.mobilesafari to idle
 NOTE [ 286 s] HEURE 1798227200.25 ajouter : après l'appui
+    t =   297.57s Open com.apple.mobilesafari
+    t =   297.57s     Activate com.apple.mobilesafari
+    t =   297.86s         Wait for com.apple.mobilesafari to idle
+    t =   300.87s Opening default application for URL https://essai.example.com/session.html?pose=2
+    t =   300.89s     Wait for com.apple.mobilesafari to idle
+    t =   309.09s Find the Application 'com.apple.mobilesafari'
+NOTE [ 309 s] HEURE 1798227223.90 pose 2 : page lue (https://essai.example.com)
+    t =   309.19s Pressing Home button
+    t =   312.67s Waiting 60.0s for "Session" Icon to exist
