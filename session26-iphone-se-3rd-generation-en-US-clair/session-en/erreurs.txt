@@ -1,0 +1,10 @@
+11:objc[40083]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108f4c31
+243:    t =   280.82s         Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+250:    t =   282.18s             Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+257:    t =   283.50s             Failed: Not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+260:/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/EssaiUITests/EssaiUITests.swift:487: error: -[EssaiUITests.EssaiUITests testSession] : Failed to not hittable: Icon, {{0.0, 0.0}, {0.0, 0.0}}, identifier: 'Session', label: 'Session'
+262:Test Case '-[EssaiUITests.EssaiUITests testSession]' failed (285.286 seconds).
+263:Test Suite 'EssaiUITests' failed at 2026-12-25 18:07:48.085.
+265:Test Suite 'EssaiUITests.xctest' failed at 2026-12-25 18:07:48.086.
+267:Test Suite 'Selected tests' failed at 2026-12-25 18:07:48.087.
+279:** TEST EXECUTE FAILED **
