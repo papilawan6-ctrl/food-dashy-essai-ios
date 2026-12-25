@@ -1,17 +1,3 @@
-Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=8F3A29E6-D65C-42C1-93A9-77C0EE83C197" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/session26-iphone-se-3rd-generation-en-US-clair/session-en/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:8F3A29E6-D65C-42C1-93A9-77C0EE83C197, OS:26.5, name:essai-session26-iphone-se-3rd-generation-en-US-clair }
-{ platform:iOS Simulator, arch:x86_64, id:8F3A29E6-D65C-42C1-93A9-77C0EE83C197, OS:26.5, name:essai-session26-iphone-se-3rd-generation-en-US-clair }
-2026-12-25 17:19:37.100305+0000 EssaiUITests-Runner[44554:120889] [Default] Running tests...
-2026-12-25 17:19:37.180418+0000 EssaiUITests-Runner[44554:122407] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
-2026-12-25 17:19:37.225159+0000 EssaiUITests-Runner[44554:122409] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
-objc[44554]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106c7c310) 
-    t =      nans Interface orientation changed to Portrait
 Test Suite 'Selected tests' started at 2026-12-25 17:19:43.043.
 Test Suite 'EssaiUITests.xctest' started at 2026-12-25 17:19:43.043.
 Test Suite 'EssaiUITests' started at 2026-12-25 17:19:43.044.
@@ -50,3 +36,25 @@ NOTE [   1 s] SESSION : iOS 26.5 ; écran 375 x 667
     t =    43.60s Find the Application 'com.apple.mobilesafari'
     t =    44.68s Find the Application 'com.apple.mobilesafari'
     t =    45.75s Find the Application 'com.apple.mobilesafari'
+    t =    46.82s Find the Application 'com.apple.mobilesafari'
+    t =    47.87s Find the Application 'com.apple.mobilesafari'
+    t =    48.97s Find the Application 'com.apple.mobilesafari'
+    t =    50.05s Find the Application 'com.apple.mobilesafari'
+    t =    51.11s Find the Application 'com.apple.mobilesafari'
+    t =    52.18s Find the Application 'com.apple.mobilesafari'
+    t =    53.23s Find the Application 'com.apple.mobilesafari'
+    t =    54.31s Find the Application 'com.apple.mobilesafari'
+    t =    55.36s Find the Application 'com.apple.mobilesafari'
+    t =    56.41s Find the Application 'com.apple.mobilesafari'
+    t =    57.45s Find the Application 'com.apple.mobilesafari'
+    t =    58.50s Find the Application 'com.apple.mobilesafari'
+    t =    59.55s Find the Application 'com.apple.mobilesafari'
+    t =    60.62s Find the Application 'com.apple.mobilesafari'
+    t =    61.71s Find the Application 'com.apple.mobilesafari'
+    t =    62.78s Find the Application 'com.apple.mobilesafari'
+    t =    63.85s Find the Application 'com.apple.mobilesafari'
+    t =    64.91s Find the Application 'com.apple.mobilesafari'
+    t =    66.00s Find the Application 'com.apple.mobilesafari'
+    t =    67.06s Find the Application 'com.apple.mobilesafari'
+    t =    68.13s Find the Application 'com.apple.mobilesafari'
+    t =    69.18s Find the Application 'com.apple.mobilesafari'
