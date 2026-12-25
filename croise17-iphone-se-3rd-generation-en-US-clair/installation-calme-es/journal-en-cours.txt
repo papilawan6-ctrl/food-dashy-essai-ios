@@ -1,9 +1,3 @@
-NOTE [  34 s] bouton du bas : « Show Bookmarks » id=SidebarButton x=236.0 y=623.0 l=61.0 h=44.0 milieu=266.5
-NOTE [  34 s] bouton du bas : « refresh » id=ReloadButton x=322.0 y=587.5 l=18.0 h=20.0 milieu=331.0
-NOTE [  34 s] bouton du bas : « Tabs » id=TabOverviewButton x=315.0 y=623.0 l=60.0 h=44.0 milieu=345.0
-NOTE [  34 s] OK S3 : flèche à x=187.5, bouton « Share » à x=187.5, écart 0.0 points (6 au plus)
-    t =    34.33s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
-    t =    34.33s     Find the Application 'com.apple.mobilesafari'
     t =    34.35s     Check for interrupting elements affecting "Safari" Application
     t =    34.39s     Synthesize event
     t =    34.39s         Find the Application 'com.apple.mobilesafari'
@@ -58,3 +52,9 @@ NOTE [  73 s] OK MOT ajouter : l'iPhone affiche « Add », le guide aussi
     t =    81.22s Waiting 60.0s for "Food Dashy" Icon to exist
     t =    82.24s     Checking `Expect predicate `existsNoRetry == 1` for object "Food Dashy" Icon`
     t =    82.24s         Checking existence of `"Food Dashy" Icon`
+    t =    85.39s Find the "Food Dashy" Icon
+NOTE [  86 s] OK S5 : icône « Food Dashy »
+    t =    85.46s Tap "Food Dashy" Icon
+    t =    85.46s     Find the "Food Dashy" Icon
+    t =    85.55s     Check for interrupting elements affecting "Food Dashy" Icon
+    t =    85.58s     Synthesize event
