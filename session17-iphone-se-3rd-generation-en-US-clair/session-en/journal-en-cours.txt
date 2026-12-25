@@ -1,13 +1,3 @@
-Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=128DD4FE-A7CB-42BC-B9BC-C1F778A06EC2" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/session17-iphone-se-3rd-generation-en-US-clair/session-en/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:128DD4FE-A7CB-42BC-B9BC-C1F778A06EC2, OS:17.5, name:essai-session17-iphone-se-3rd-generation-en-US-clair }
-{ platform:iOS Simulator, arch:x86_64, id:128DD4FE-A7CB-42BC-B9BC-C1F778A06EC2, OS:17.5, name:essai-session17-iphone-se-3rd-generation-en-US-clair }
-2026-12-25 14:34:16.495507+0000 EssaiUITests-Runner[30863:86070] [Default] Running tests...
 Test Suite 'Selected tests' started at 2026-12-25 14:34:19.770.
 Test Suite 'EssaiUITests.xctest' started at 2026-12-25 14:34:19.771.
 Test Suite 'EssaiUITests' started at 2026-12-25 14:34:19.771.
@@ -22,3 +12,49 @@ NOTE [   1 s] SESSION : iOS 17.5 ; écran 375 x 667
     t =     1.72s         Wait for com.apple.mobilesafari to idle
     t =     6.88s Opening default application for URL https://localhost:8443/session.html?pose=1
     t =     7.02s     Wait for com.apple.mobilesafari to idle
+    t =    15.55s Find the Application 'com.apple.mobilesafari'
+NOTE [  16 s] HEURE 1798209275.47 pose 1 : page lue (https://localhost:8443)
+    t =    15.75s Find the Application 'com.apple.mobilesafari'
+    t =    17.81s Find the Application 'com.apple.mobilesafari'
+NOTE [  18 s] HEURE 1798209277.65 menu : appui
+    t =    17.88s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
+    t =    17.88s     Wait for com.apple.mobilesafari to idle
+    t =    17.89s     Find the Application 'com.apple.mobilesafari'
+    t =    17.90s     Check for interrupting elements affecting "Safari" Application
+    t =    17.94s     Synthesize event
+    t =    17.94s         Find the Application 'com.apple.mobilesafari'
+    t =    17.95s         Find the Application 'com.apple.mobilesafari'
+    t =    17.97s         Find the Application 'com.apple.mobilesafari'
+    t =    18.39s     Wait for com.apple.mobilesafari to idle
+NOTE [  22 s] HEURE 1798209281.70 menu : ouvert
+    t =    21.93s Find the Application 'com.apple.mobilesafari'
+NOTE [  22 s] HEURE 1798209281.82 sur-ecran : avant l'appui
+    t =    22.05s Find the Application 'com.apple.mobilesafari'
+    t =    22.95s Find the Application 'com.apple.mobilesafari'
+    t =    23.06s Requesting snapshot of accessibility hierarchy for app with pid 31044
+    t =    23.42s Requesting snapshot of accessibility hierarchy for app with pid 31044
+    t =    23.51s Press Application 'com.apple.mobilesafari'[0.50, 0.85] for 0.1 seconds, then drag to Application 'com.apple.mobilesafari'[0.50, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    23.51s     Wait for com.apple.mobilesafari to idle
+    t =    23.51s     Find the Application 'com.apple.mobilesafari'
+    t =    23.57s     Check for interrupting elements affecting "Safari" Application
+    t =    23.62s     Synthesize event
+    t =    23.63s         Find the Application 'com.apple.mobilesafari'
+    t =    23.67s         Find the Application 'com.apple.mobilesafari'
+    t =    23.72s         Find the Application 'com.apple.mobilesafari'
+    t =    23.77s         Find the Application 'com.apple.mobilesafari'
+    t =    23.82s         Find the Application 'com.apple.mobilesafari'
+    t =    24.51s     Wait for com.apple.mobilesafari to idle
+    t =    26.02s Find the Application 'com.apple.mobilesafari'
+    t =    26.14s Requesting snapshot of accessibility hierarchy for app with pid 31044
+    t =    26.77s Requesting snapshot of accessibility hierarchy for app with pid 31044
+NOTE [  27 s] sur-ecran : « Add to Home Screen » dans Safari id= type=75 x=16.0 y=545.5 l=343.0 h=50.5 milieu=187.5 ; visible après 1 glissade(s)
+    t =    26.91s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 570.8)
+    t =    26.91s     Wait for com.apple.mobilesafari to idle
+    t =    26.91s     Find the Application 'com.apple.mobilesafari'
+    t =    26.96s     Check for interrupting elements affecting "Safari" Application
+    t =    27.01s     Synthesize event
+    t =    27.02s         Find the Application 'com.apple.mobilesafari'
+    t =    27.06s         Find the Application 'com.apple.mobilesafari'
+    t =    27.12s         Find the Application 'com.apple.mobilesafari'
+    t =    27.50s     Wait for com.apple.mobilesafari to idle
+NOTE [  28 s] HEURE 1798209287.65 sur-ecran : après l'appui
