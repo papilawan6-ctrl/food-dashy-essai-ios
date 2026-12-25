@@ -1,16 +1,3 @@
-Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=8518B402-DE7B-4A03-852B-4B235F7AFD63" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/session18-iphone-se-3rd-generation-en-US-clair/session-en/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:8518B402-DE7B-4A03-852B-4B235F7AFD63, OS:18.6, name:essai-session18-iphone-se-3rd-generation-en-US-clair }
-{ platform:iOS Simulator, arch:x86_64, id:8518B402-DE7B-4A03-852B-4B235F7AFD63, OS:18.6, name:essai-session18-iphone-se-3rd-generation-en-US-clair }
-2026-12-25 15:52:04.763439+0000 EssaiUITests-Runner[31611:87305] [Default] Running tests...
-2026-12-25 15:52:04.792356+0000 EssaiUITests-Runner[31611:87685] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
-2026-12-25 15:52:04.836162+0000 EssaiUITests-Runner[31611:87688] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
-    t =      nans Interface orientation changed to Portrait
 Test Suite 'Selected tests' started at 2026-12-25 15:52:10.431.
 Test Suite 'EssaiUITests.xctest' started at 2026-12-25 15:52:10.432.
 Test Suite 'EssaiUITests' started at 2026-12-25 15:52:10.432.
@@ -25,3 +12,49 @@ NOTE [   1 s] SESSION : iOS 18.6 ; écran 375 x 667
     t =     2.21s         Wait for com.apple.mobilesafari to idle
     t =     9.60s Opening default application for URL https://essai.example.com/session.html?pose=1
     t =     9.75s     Wait for com.apple.mobilesafari to idle
+    t =    17.82s Find the Application 'com.apple.mobilesafari'
+NOTE [  18 s] HEURE 1798213948.43 pose 1 : page lue (https://essai.example.com)
+    t =    18.10s Find the Application 'com.apple.mobilesafari'
+    t =    20.16s Find the Application 'com.apple.mobilesafari'
+NOTE [  20 s] HEURE 1798213950.66 menu : appui
+    t =    20.24s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 645.0)
+    t =    20.24s     Wait for com.apple.mobilesafari to idle
+    t =    20.24s     Find the Application 'com.apple.mobilesafari'
+    t =    20.27s     Check for interrupting elements affecting "Safari" Application
+    t =    20.31s     Synthesize event
+    t =    20.31s         Find the Application 'com.apple.mobilesafari'
+    t =    20.33s         Find the Application 'com.apple.mobilesafari'
+    t =    20.36s         Find the Application 'com.apple.mobilesafari'
+    t =    20.84s     Wait for com.apple.mobilesafari to idle
+NOTE [  24 s] HEURE 1798213954.70 menu : ouvert
+    t =    24.26s Find the Application 'com.apple.mobilesafari'
+NOTE [  25 s] HEURE 1798213954.93 sur-ecran : avant l'appui
+    t =    24.50s Find the Application 'com.apple.mobilesafari'
+    t =    25.46s Find the Application 'com.apple.mobilesafari'
+    t =    25.58s Requesting snapshot of accessibility hierarchy for app with pid 32148
+    t =    26.23s Requesting snapshot of accessibility hierarchy for app with pid 32148
+    t =    26.36s Press Application 'com.apple.mobilesafari'[0.50, 0.85] for 0.1 seconds, then drag to Application 'com.apple.mobilesafari'[0.50, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    26.36s     Wait for com.apple.mobilesafari to idle
+    t =    26.36s     Find the Application 'com.apple.mobilesafari'
+    t =    26.43s     Check for interrupting elements affecting "Safari" Application
+    t =    26.54s     Synthesize event
+    t =    26.55s         Find the Application 'com.apple.mobilesafari'
+    t =    26.60s         Find the Application 'com.apple.mobilesafari'
+    t =    26.65s         Find the Application 'com.apple.mobilesafari'
+    t =    26.71s         Find the Application 'com.apple.mobilesafari'
+    t =    26.79s         Find the Application 'com.apple.mobilesafari'
+    t =    27.51s     Wait for com.apple.mobilesafari to idle
+    t =    29.03s Find the Application 'com.apple.mobilesafari'
+    t =    29.16s Requesting snapshot of accessibility hierarchy for app with pid 32148
+    t =    29.64s Requesting snapshot of accessibility hierarchy for app with pid 32148
+NOTE [  30 s] sur-ecran : « Add to Home Screen » dans Safari id=actionGroupCell type=75 x=16.0 y=545.5 l=343.0 h=50.5 milieu=187.5 ; visible après 1 glissade(s)
+    t =    29.77s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 570.8)
+    t =    29.77s     Wait for com.apple.mobilesafari to idle
+    t =    29.77s     Find the Application 'com.apple.mobilesafari'
+    t =    29.83s     Check for interrupting elements affecting "Safari" Application
+    t =    29.91s     Synthesize event
+    t =    29.92s         Find the Application 'com.apple.mobilesafari'
+    t =    29.97s         Find the Application 'com.apple.mobilesafari'
+    t =    30.02s         Find the Application 'com.apple.mobilesafari'
+    t =    30.36s     Wait for com.apple.mobilesafari to idle
+NOTE [  31 s] HEURE 1798213961.16 sur-ecran : après l'appui
