@@ -11,3 +11,11 @@
 1798211814.49 GET /icone.png | lax=- strict=- sansfin=- __Host-hote=- chemin=- js=- app=- |   | https essai.example.com | ension/8618.2.12.10.9 CFNetwork/1496.0.7 Darwin/24.6.0
 1798211823.10 GET /icone.png | lax=- strict=- sansfin=- __Host-hote=- chemin=- js=- app=- |   | https essai.example.com | vice/8618.2.12.10.9 CFNetwork/1496.0.7 Darwin/24.6.0
 1798211823.15 GET /icone.png | lax=- strict=- sansfin=- __Host-hote=- chemin=- js=- app=- |   | https essai.example.com | vice/8618.2.12.10.9 CFNetwork/1496.0.7 Darwin/24.6.0
+1798211867.92 GET /session.html?pose=2 | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=- js=1 app=- | document none | https essai.example.com | iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15
+1798211868.04 GET /etat?qui=SAFARI&quand=pose-2 | lax=2 strict=2 sansfin=2 __Host-hote=2 chemin=2 js=2 app=- | empty same-origin | https essai.example.com | iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15
+1798211868.04 GET /session.json | lax=2 strict=2 sansfin=2 __Host-hote=2 chemin=- js=1 app=- | manifest same-origin | https essai.example.com | iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15
+1798211868.12 NOTE SAFARI pose-2 | serveur : lax=2 strict=2 sansfin=2 __Host-hote=2 chemin=2 js=2 app=- | page : js=2 local=2 idb=2 caches=2 | standalone=false | /session.html?pose=2
+1798211882.44 GET /session.html?app=1 | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=- js=1 app=- | document none | https essai.example.com | iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15
+1798211883.37 GET /session.json | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=- js=1 app=- | manifest same-origin | https essai.example.com | iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15
+1798211883.40 GET /etat?qui=APP&quand=ouverture-1 | lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=1 js=1 app=- | empty same-origin | https essai.example.com | iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15
+1798211883.70 NOTE APP ouverture-1 | serveur : lax=1 strict=1 sansfin=1 __Host-hote=1 chemin=1 js=1 app=- | page : js=1 local=- idb=- caches=- | standalone=true | /session.html?app=1
