@@ -1,31 +1,3 @@
-    t =    14.92s     Wait for com.apple.mobilesafari to idle
-    t =    27.14s Find the Application 'com.apple.mobilesafari'
-NOTE [  28 s] bulle de Safari fermée : « Close » x=324.5 y=400.0 l=26.0 h=26.0 milieu=337.5
-    t =    27.90s Requesting snapshot of accessibility hierarchy for app with pid 53797
-    t =    28.61s Requesting snapshot of accessibility hierarchy for app with pid 53797
-    t =    28.74s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (337.5, 413.0)
-    t =    28.74s     Wait for com.apple.mobilesafari to idle
-    t =    28.74s     Find the Application 'com.apple.mobilesafari'
-    t =    28.80s     Check for interrupting elements affecting "Safari" Application
-    t =    28.89s     Synthesize event
-    t =    28.90s         Find the Application 'com.apple.mobilesafari'
-    t =    28.95s         Find the Application 'com.apple.mobilesafari'
-    t =    29.00s         Find the Application 'com.apple.mobilesafari'
-    t =    29.52s     Wait for com.apple.mobilesafari to idle
-    t =    31.26s Opening default application for URL http://localhost:8123/labo.html?cas=a
-    t =    31.36s     Wait for com.apple.mobilesafari to idle
-    t =    56.02s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
-    t =    56.03s     Wait for com.apple.mobilesafari to idle
-    t =    56.03s     Find the Application 'com.apple.mobilesafari'
-    t =    56.18s     Check for interrupting elements affecting "Safari" Application
-    t =    56.25s     Synthesize event
-    t =    56.27s         Find the Application 'com.apple.mobilesafari'
-    t =    56.33s         Find the Application 'com.apple.mobilesafari'
-    t =    56.39s         Find the Application 'com.apple.mobilesafari'
-    t =    56.76s     Wait for com.apple.mobilesafari to idle
-    t =    59.96s Opening default application for URL http://localhost:8123/labo.html?cas=a2
-    t =    60.08s     Wait for com.apple.mobilesafari to idle
-    t =    84.77s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
     t =    84.77s     Wait for com.apple.mobilesafari to idle
     t =    84.81s     Find the Application 'com.apple.mobilesafari'
     t =    84.98s     Check for interrupting elements affecting "Safari" Application
@@ -58,3 +30,31 @@ NOTE [  28 s] bulle de Safari fermée : « Close » x=324.5 y=400.0 l=26.0 h=26.
     t =   142.73s     Wait for com.apple.mobilesafari to idle
     t =   145.91s Opening default application for URL http://localhost:8123/labo.html?cas=d
     t =   146.10s     Wait for com.apple.mobilesafari to idle
+    t =   170.78s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
+    t =   170.78s     Wait for com.apple.mobilesafari to idle
+    t =   170.79s     Find the Application 'com.apple.mobilesafari'
+    t =   170.92s     Check for interrupting elements affecting "Safari" Application
+    t =   171.02s     Synthesize event
+    t =   171.03s         Find the Application 'com.apple.mobilesafari'
+    t =   171.08s         Find the Application 'com.apple.mobilesafari'
+    t =   171.14s         Find the Application 'com.apple.mobilesafari'
+    t =   171.48s     Wait for com.apple.mobilesafari to idle
+NOTE [ 175 s] fin 2026-12-26T19:11:18Z
+    t =   174.68s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testLabo]' passed (175.209 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-26 19:11:19.218.
+	 Executed 1 test, with 0 failures (0 unexpected) in 175.209 (175.212) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-26 19:11:19.219.
+	 Executed 1 test, with 0 failures (0 unexpected) in 175.209 (175.214) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 19:11:19.220.
+	 Executed 1 test, with 0 failures (0 unexpected) in 175.209 (175.216) seconds
+2026-12-26 19:11:21.088 xcodebuild[51209:138811] [MT] IDETestOperationsObserverDebug: 217.189 elapsed -- Testing started completed.
+2026-12-26 19:11:21.088 xcodebuild[51209:138811] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 19:11:21.088 xcodebuild[51209:138811] [MT] IDETestOperationsObserverDebug: 217.189 sec, +217.189 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/labo26-iphone-se-3rd-generation-en-US-clair/labo-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
