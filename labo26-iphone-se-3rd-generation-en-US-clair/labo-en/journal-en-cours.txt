@@ -7,3 +7,6 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:6A471BDA-316D-4547-BA4F-DEE3CDA93732, OS:26.5, name:essai-labo26-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:6A471BDA-316D-4547-BA4F-DEE3CDA93732, OS:26.5, name:essai-labo26-iphone-se-3rd-generation-en-US-clair }
+2026-12-26 19:08:15.034620+0000 EssaiUITests-Runner[53095:143525] [Default] Running tests...
+objc[53095]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10b170310) 
+    t =      nans Interface orientation changed to Portrait
