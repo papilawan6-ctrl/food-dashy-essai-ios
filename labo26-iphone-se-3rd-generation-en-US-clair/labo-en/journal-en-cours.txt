@@ -26,3 +26,18 @@ NOTE [   1 s] LABO : iOS 26.5 ; écran 375 x 667
     t =     3.62s         Wait for com.apple.mobilesafari to idle
     t =    11.98s Opening default application for URL http://localhost:8123/labo.html?cas=rien
     t =    12.22s     Wait for com.apple.mobilesafari to idle
+    t =    24.35s Find the Application 'com.apple.mobilesafari'
+NOTE [  25 s] bulle de Safari fermée : « Close » x=324.5 y=400.0 l=26.0 h=26.0 milieu=337.5
+    t =    24.87s Requesting snapshot of accessibility hierarchy for app with pid 46238
+    t =    25.50s Requesting snapshot of accessibility hierarchy for app with pid 46238
+    t =    25.62s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (337.5, 413.0)
+    t =    25.62s     Wait for com.apple.mobilesafari to idle
+    t =    25.62s     Find the Application 'com.apple.mobilesafari'
+    t =    25.66s     Check for interrupting elements affecting "Safari" Application
+    t =    25.73s     Synthesize event
+    t =    25.73s         Find the Application 'com.apple.mobilesafari'
+    t =    25.78s         Find the Application 'com.apple.mobilesafari'
+    t =    25.92s         Find the Application 'com.apple.mobilesafari'
+    t =    26.44s     Wait for com.apple.mobilesafari to idle
+    t =    28.56s Opening default application for URL http://localhost:8123/labo.html?cas=a
+    t =    28.69s     Wait for com.apple.mobilesafari to idle
