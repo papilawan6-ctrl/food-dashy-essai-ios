@@ -7,3 +7,7 @@ Writing result bundle at path:
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS Simulator, arch:arm64, id:94E2F440-DA0B-4055-9859-60CC66BDE171, OS:26.5, name:essai-labo26-iphone-se-3rd-generation-en-US-clair }
 { platform:iOS Simulator, arch:x86_64, id:94E2F440-DA0B-4055-9859-60CC66BDE171, OS:26.5, name:essai-labo26-iphone-se-3rd-generation-en-US-clair }
+2026-12-26 17:05:43.895931+0000 EssaiUITests-Runner[45502:121846] [Default] Running tests...
+2026-12-26 17:05:44.012232+0000 EssaiUITests-Runner[45502:122443] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-26 17:05:44.057903+0000 EssaiUITests-Runner[45502:122442] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+objc[45502]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x109bd8310) 
