@@ -1,4 +1,3 @@
-Command line invocation:
     /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=A7174E1C-C4F9-4A27-83C8-7BDCEB3CC324" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
 
 Writing result bundle at path:
@@ -50,3 +49,12 @@ NOTE [  24 s] bulle de Safari fermée : « Close » x=324.5 y=400.0 l=26.0 h=26.
     t =    52.54s     Wait for com.apple.mobilesafari to idle
     t =    55.64s Opening default application for URL http://localhost:8123/labo.html?cas=a2
     t =    55.74s     Wait for com.apple.mobilesafari to idle
+    t =    80.15s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
+    t =    80.15s     Wait for com.apple.mobilesafari to idle
+    t =    80.16s     Find the Application 'com.apple.mobilesafari'
+    t =    80.23s     Check for interrupting elements affecting "Safari" Application
+    t =    80.29s     Synthesize event
+    t =    80.31s         Find the Application 'com.apple.mobilesafari'
+    t =    80.37s         Find the Application 'com.apple.mobilesafari'
+    t =    80.40s         Find the Application 'com.apple.mobilesafari'
+    t =    80.73s     Wait for com.apple.mobilesafari to idle
