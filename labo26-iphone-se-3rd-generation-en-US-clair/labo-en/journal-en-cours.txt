@@ -1,12 +1,3 @@
-Writing result bundle at path:
-	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/labo26-iphone-se-3rd-generation-en-US-clair/labo-en/resultat.xcresult
-
---- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:6A471BDA-316D-4547-BA4F-DEE3CDA93732, OS:26.5, name:essai-labo26-iphone-se-3rd-generation-en-US-clair }
-{ platform:iOS Simulator, arch:x86_64, id:6A471BDA-316D-4547-BA4F-DEE3CDA93732, OS:26.5, name:essai-labo26-iphone-se-3rd-generation-en-US-clair }
-2026-12-26 19:08:15.034620+0000 EssaiUITests-Runner[53095:143525] [Default] Running tests...
-objc[53095]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10b170310) 
-    t =      nans Interface orientation changed to Portrait
 Test Suite 'Selected tests' started at 2026-12-26 19:08:24.003.
 Test Suite 'EssaiUITests.xctest' started at 2026-12-26 19:08:24.006.
 Test Suite 'EssaiUITests' started at 2026-12-26 19:08:24.006.
@@ -58,3 +49,12 @@ NOTE [  28 s] bulle de Safari fermée : « Close » x=324.5 y=400.0 l=26.0 h=26.
     t =    85.61s     Wait for com.apple.mobilesafari to idle
     t =    88.76s Opening default application for URL http://localhost:8123/labo.html?cas=b
     t =    88.90s     Wait for com.apple.mobilesafari to idle
+    t =   113.51s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
+    t =   113.51s     Wait for com.apple.mobilesafari to idle
+    t =   113.52s     Find the Application 'com.apple.mobilesafari'
+    t =   113.63s     Check for interrupting elements affecting "Safari" Application
+    t =   113.70s     Synthesize event
+    t =   113.71s         Find the Application 'com.apple.mobilesafari'
+    t =   113.76s         Find the Application 'com.apple.mobilesafari'
+    t =   113.82s         Find the Application 'com.apple.mobilesafari'
+    t =   114.14s     Wait for com.apple.mobilesafari to idle
