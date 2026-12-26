@@ -1,0 +1,55 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=65AB675A-802D-4D9D-83CF-A4B900B31E21" -destination-timeout 900 -parallel-testing-enabled NO "-only-testing:EssaiUITests/EssaiUITests/testLabo" -resultBundlePath bruts/labo18-iphone-se-3rd-generation-en-US-clair/labo-en/resultat.xcresult
+
+Writing result bundle at path:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/labo18-iphone-se-3rd-generation-en-US-clair/labo-en/resultat.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:65AB675A-802D-4D9D-83CF-A4B900B31E21, OS:18.6, name:essai-labo18-iphone-se-3rd-generation-en-US-clair }
+{ platform:iOS Simulator, arch:x86_64, id:65AB675A-802D-4D9D-83CF-A4B900B31E21, OS:18.6, name:essai-labo18-iphone-se-3rd-generation-en-US-clair }
+2026-12-26 15:47:04.560766+0000 EssaiUITests-Runner[27587:76548] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-26 15:47:09.149.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-26 15:47:09.151.
+Test Suite 'EssaiUITests' started at 2026-12-26 15:47:09.151.
+Test Case '-[EssaiUITests.EssaiUITests testLabo]' started.
+    t =     0.00s Start Test at 2026-12-26 15:47:09.152
+    t =     0.55s Set Up
+    t =     0.55s Find the Application 'com.apple.springboard'
+NOTE [   1 s] LABO : iOS 18.6 ; écran 375 x 667
+    t =     0.75s Open com.apple.mobilesafari
+    t =     0.75s     Launch com.apple.mobilesafari
+    t =     1.41s         Setting up automation session
+    t =     1.64s         Wait for com.apple.mobilesafari to idle
+    t =     7.57s Opening default application for URL http://localhost:8123/labo.html
+    t =     7.68s     Wait for com.apple.mobilesafari to idle
+    t =    18.26s Find the Application 'com.apple.mobilesafari'
+NOTE [  19 s] page lue : oui
+    t =    18.43s Find the Application 'com.apple.mobilesafari'
+    t =    18.57s Requesting snapshot of accessibility hierarchy for app with pid 28074
+    t =    18.93s Requesting snapshot of accessibility hierarchy for app with pid 28074
+    t =    19.05s Swipe up Application 'com.apple.mobilesafari'
+    t =    19.05s     Wait for com.apple.mobilesafari to idle
+    t =    19.05s     Find the Application 'com.apple.mobilesafari'
+    t =    19.08s     Check for interrupting elements affecting "Safari" Application
+    t =    19.13s     Synthesize event
+    t =    19.65s     Wait for com.apple.mobilesafari to idle
+NOTE [  24 s] fin 2026-12-26T15:47:33Z
+    t =    23.92s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testLabo]' passed (24.161 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-26 15:47:33.312.
+	 Executed 1 test, with 0 failures (0 unexpected) in 24.161 (24.161) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-26 15:47:33.313.
+	 Executed 1 test, with 0 failures (0 unexpected) in 24.161 (24.162) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 15:47:33.313.
+	 Executed 1 test, with 0 failures (0 unexpected) in 24.161 (24.164) seconds
+2026-12-26 15:47:33.942 xcodebuild[26931:74651] [MT] IDETestOperationsObserverDebug: 48.340 elapsed -- Testing started completed.
+2026-12-26 15:47:33.943 xcodebuild[26931:74651] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 15:47:33.943 xcodebuild[26931:74651] [MT] IDETestOperationsObserverDebug: 48.340 sec, +48.340 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/labo18-iphone-se-3rd-generation-en-US-clair/labo-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
