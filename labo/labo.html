@@ -1,16 +1,28 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Labo</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#ea6535"><title>Labo retour</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0} body{font-family:system-ui,sans-serif;background:#fff8f3;color:#1c1917;padding:10px 16px 80px}
-b.n{display:block;font:600 11px/1 system-ui;color:#c2410c;margin:12px 0 3px} h2{font:600 26px/1.22 system-ui;letter-spacing:-.01em;margin:0} p{font-size:16px;line-height:1.3;color:#57534e}
-.chip{display:inline-grid;place-items:center;vertical-align:-.28em;width:1.42em;height:1.42em;border-radius:.4em;background:#fff;border:1px solid #ddd;margin-inline:.08em}
-.a h2,.b h2,.e h2{text-wrap:balance}.d h2{text-wrap:pretty}
-.f h2:not(:has(.nb,.chip)){text-wrap:balance}
-.a .nb,.c .nb,.d .nb,.f .nb{display:inline-block}.b .nb,.e .nb{white-space:nowrap}.e h2{text-wrap:balance}
+*{box-sizing:border-box;margin:0;padding:0}html{background:#fff8f3}body{display:flex;flex-direction:column;min-height:100svh;font-family:system-ui,sans-serif;background:#fff8f3;color:#1c1917}
+header{position:sticky;top:0;z-index:40;height:65px;border-bottom:1px solid #e7e5e4;background:rgba(255,248,243,.95);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);display:flex;align-items:center;padding:0 16px;font:700 24px system-ui;color:#c2410c}
+main{padding:24px 16px 120px}.forme{height:640px;border:2px dashed #fdba74;border-radius:16px;padding:16px;font-size:20px}
+.carte{margin-top:20px;border:1px solid #ddd;border-radius:24px;overflow:hidden;background:#fff}.carte canvas{display:block;width:100%;height:auto}.carte p{padding:12px 16px;font-size:16px}
+li{padding:14px 0 14px 8px;margin-left:28px;font-size:17px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:50;height:96px;border-top:1px solid #e7e5e4;background:rgba(255,248,243,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);padding:8px 12px;font:13px/1.25 ui-monospace,monospace;white-space:pre-wrap}
 </style>
+<body><header>En-tete</header><div id=page></div><nav id=nav>...</nav>
 <script>
-const V={a:"A actuel : balance + bloc",b:"B balance + insécable",c:"C sans balance + bloc",d:"D pretty + bloc"};
-const T=["Tap <span class=nb>“Share”</span> <span class=chip>↑</span>","Touchez <span class=nb>« Ajouter »</span>","Touchez <span class=nb>« Ajouter sur l’écran d’accueil »</span>"];
-document.write(`<div class=f><b class=n>F retenu : équilibré seulement sans bloc</b>`+["Tap <span class=nb>“Share” <span class=chip>↑</span></span>","Touchez <span class=nb>« Ajouter »</span>","Toca «Añadir a pantalla de inicio»","Touchez « Ajouter sur l’écran d’accueil »","Faites glisser vers le haut"].map(t=>`<h2>${t}</h2>`).join("")+`<h2 dir=rtl>اضغط على «إضافة إلى الصفحة الرئيسية»</h2></div>`);
-for(const k in V){document.write(`<div class=${k}><b class=n>${V[k]}</b>`+T.map(t=>`<h2>${t}</h2>`).join("")+`</div>`)}
-document.write(`<div class=a><b class=n>P1 point dehors, bloc</b><p>Keep going until you see <span class=nb>“Add to Home Screen”</span>.</p></div><div class=a><b class=n>P2 point dedans, bloc</b><p>Keep going until you see <span class=nb>“Add to Home Screen”.</span></p></div><div class=b><b class=n>P3 point dedans, insécable</b><p>Keep going until you see <span class=nb>“Add to Home Screen”.</span></p></div>`);
-</script><button id=fin>LABO PRET</button></html>
+// Labo « retour » : une page courte, puis longue 130 ms apres le retour en arriere. L'ecran se redessine-t-il ?
+const page=document.getElementById('page'),nav=document.getElementById('nav'),journal=[];
+const dessin=i=>{const c=document.createElement('canvas');c.width=1024;c.height=768;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,1024,768);g.addColorStop(0,`hsl(${i*70},70%,55%)`);g.addColorStop(1,`hsl(${i*70+60},70%,35%)`);x.fillStyle=g;x.fillRect(0,0,1024,768);x.fillStyle='#fff';x.font='bold 200px system-ui';x.fillText('Plat '+i,180,450);return c};
+const forme=()=>{const m=document.createElement('main');m.innerHTML='<div class=forme>ACCUEIL : formulaire</div>';return m};
+const cartes=m=>{for(let i=1;i<5;i++){const d=document.createElement('div');d.className='carte';d.append(dessin(i));d.insertAdjacentHTML('beforeend','<p>Plat '+i+'</p><p>Ingredient</p><p>Ingredient</p><p>Ingredient</p>');m.append(d)}m.insertAdjacentHTML('beforeend','<button>LABO PRET</button>')};
+const recette=()=>{const m=document.createElement('div');m.style.padding='24px 16px 120px';m.innerHTML='<h1>RECETTE</h1><ol>'+Array.from({length:40},(_,i)=>'<li>Etape '+(i+1)+' : melangez et laissez chauffer.</li>').join('')+'</ol>';return m};
+const note=t=>{journal.push(Math.round(performance.now()/100)/10+' '+t);if(journal.length>3)journal.shift()};
+const etat=()=>`y=${Math.round(scrollY)} doc=${document.documentElement.scrollHeight} vv=${Math.round(visualViewport.pageTop)}/${Math.round(visualViewport.height)} ent=${Math.round(document.querySelector('header').getBoundingClientRect().top)}`;
+(function boucle(){nav.textContent=etat()+'\n'+journal.join('\n');requestAnimationFrame(boucle)})();
+const accueil=(delai)=>{const m=forme();page.replaceChildren(m);if(delai===null)cartes(m);else setTimeout(()=>{cartes(m);note('plats remis');setTimeout(()=>history.replaceState({},'','#accueil'),60)},delai)};
+history.replaceState({},'','#accueil');accueil(null);
+addEventListener('popstate',()=>{note('retour');setTimeout(()=>{accueil(130);note('accueil court')},45)});
+setTimeout(()=>{scrollTo(0,1100);note('defile')},1500);
+setTimeout(()=>{history.pushState({},'','#recette');page.replaceChildren(recette());scrollTo(0,0);note('recette')},3000);
+setTimeout(()=>scrollTo(0,1500),4000);setTimeout(()=>scrollTo(0,0),5000);
+setTimeout(()=>history.back(),6500);
+</script></html>
