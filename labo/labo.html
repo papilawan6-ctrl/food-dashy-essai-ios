@@ -10,6 +10,7 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:50;height:96px;border-top:1px
 <body><header>En-tete</header><div id=page></div><nav id=nav>...</nav>
 <script>
 // Labo « retour » : au retour en arriere, la page redevient courte puis longue (cas a, a2), ou longue d'un coup (b : page quittee longue, c : page quittee courte). d : comme a, puis position redemandee.
+// Comme React : la page est changee PENDANT popstate, avant que le navigateur remette la position.
 // Rien n'est redessine apres la derniere etape : l'ecran montre ce que Safari a peint seul. Le doigt affiche le releve.
 const cas=new URLSearchParams(location.search).get('cas')||'rien',page=document.getElementById('page'),nav=document.getElementById('nav'),journal=[];
 const dessin=i=>{const c=document.createElement('canvas');c.width=1024;c.height=768;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,1024,768);g.addColorStop(0,`hsl(${i*70},70%,55%)`);g.addColorStop(1,`hsl(${i*70+60},70%,35%)`);x.fillStyle=g;x.fillRect(0,0,1024,768);x.fillStyle='#fff';x.font='bold 200px system-ui';x.fillText('Plat '+i,180,450);return c.toDataURL('image/jpeg',.8)};
@@ -23,7 +24,7 @@ const complet=()=>{const m=forme();cartes(m);page.replaceChildren(m)};
 const court=ms=>{const m=forme();page.replaceChildren(m);note('court');setTimeout(()=>{cartes(m);note('long')},ms)};
 if(cas==='rien'){const m=forme();page.replaceChildren(m)}else{
 history.replaceState({},'','?cas='+cas+'#accueil');complet();
-addEventListener('popstate',()=>{note('retour');setTimeout(()=>{cas==='a'?court(130):cas==='a2'?court(40):cas==='d'?(court(130),setTimeout(()=>{scrollTo(0,1);requestAnimationFrame(()=>{scrollTo(0,0);note('recale')})},230)):(complet(),note('complet'));setTimeout(()=>note('fin'),3000)},45)});
+addEventListener('popstate',()=>{note('retour');if(cas==='a')court(40);else if(cas==='a2')court(130);else if(cas==='d'){court(130);setTimeout(()=>{scrollTo(0,1);requestAnimationFrame(()=>{scrollTo(0,0);note('recale')})},230)}else{complet();note('complet')}setTimeout(()=>note('fin'),3000)});
 setTimeout(()=>{scrollTo(0,1500);note('defile')},2000);
 setTimeout(()=>{history.pushState({},'','?cas='+cas+'#recette');page.replaceChildren(recette(cas==='c'?14:40));scrollTo(0,0);note('recette')},4000);
 setTimeout(()=>history.back(),6500);
