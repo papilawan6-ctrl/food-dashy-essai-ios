@@ -1,6 +1,3 @@
-Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Essai.xcodeproj -scheme Essai -derivedDataPath construit -destination "platform=iOS Simulator,id=6A471BDA-316D-4547-BA4F-DEE3CDA93732" -destination-timeout 900 -parallel-testing-enabled NO "-only-te
-
 Writing result bundle at path:
 	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/labo26-iphone-se-3rd-generation-en-US-clair/labo-en/resultat.xcresult
 
@@ -50,3 +47,14 @@ NOTE [  28 s] bulle de Safari fermée : « Close » x=324.5 y=400.0 l=26.0 h=26.
     t =    56.76s     Wait for com.apple.mobilesafari to idle
     t =    59.96s Opening default application for URL http://localhost:8123/labo.html?cas=a2
     t =    60.08s     Wait for com.apple.mobilesafari to idle
+    t =    84.77s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
+    t =    84.77s     Wait for com.apple.mobilesafari to idle
+    t =    84.81s     Find the Application 'com.apple.mobilesafari'
+    t =    84.98s     Check for interrupting elements affecting "Safari" Application
+    t =    85.06s     Synthesize event
+    t =    85.07s         Find the Application 'com.apple.mobilesafari'
+    t =    85.15s         Find the Application 'com.apple.mobilesafari'
+    t =    85.25s         Find the Application 'com.apple.mobilesafari'
+    t =    85.61s     Wait for com.apple.mobilesafari to idle
+    t =    88.76s Opening default application for URL http://localhost:8123/labo.html?cas=b
+    t =    88.90s     Wait for com.apple.mobilesafari to idle
