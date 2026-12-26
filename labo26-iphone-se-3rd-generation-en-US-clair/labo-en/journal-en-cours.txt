@@ -1,12 +1,3 @@
-Test Suite 'EssaiUITests' started at 2026-12-26 17:05:51.119.
-Test Case '-[EssaiUITests.EssaiUITests testLabo]' started.
-    t =     0.00s Start Test at 2026-12-26 17:05:51.120
-    t =     0.98s Set Up
-    t =     0.98s Find the Application 'com.apple.springboard'
-NOTE [   1 s] LABO : iOS 26.5 ; écran 375 x 667
-    t =     1.30s Open com.apple.mobilesafari
-    t =     1.31s     Launch com.apple.mobilesafari
-    t =     3.57s         Setting up automation session
     t =     3.62s         Wait for com.apple.mobilesafari to idle
     t =    11.98s Opening default application for URL http://localhost:8123/labo.html?cas=rien
     t =    12.22s     Wait for com.apple.mobilesafari to idle
@@ -58,3 +49,12 @@ NOTE [  25 s] bulle de Safari fermée : « Close » x=324.5 y=400.0 l=26.0 h=26.
     t =   110.70s     Wait for com.apple.mobilesafari to idle
     t =   113.83s Opening default application for URL http://localhost:8123/labo.html?cas=c
     t =   113.93s     Wait for com.apple.mobilesafari to idle
+    t =   138.42s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
+    t =   138.42s     Wait for com.apple.mobilesafari to idle
+    t =   138.42s     Find the Application 'com.apple.mobilesafari'
+    t =   138.52s     Check for interrupting elements affecting "Safari" Application
+    t =   138.58s     Synthesize event
+    t =   138.58s         Find the Application 'com.apple.mobilesafari'
+    t =   138.61s         Find the Application 'com.apple.mobilesafari'
+    t =   138.65s         Find the Application 'com.apple.mobilesafari'
+    t =   138.97s     Wait for com.apple.mobilesafari to idle
