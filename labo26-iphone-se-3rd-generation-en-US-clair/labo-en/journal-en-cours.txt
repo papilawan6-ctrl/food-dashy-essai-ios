@@ -11,3 +11,18 @@ Writing result bundle at path:
 2026-12-26 17:05:44.012232+0000 EssaiUITests-Runner[45502:122443] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
 2026-12-26 17:05:44.057903+0000 EssaiUITests-Runner[45502:122442] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
 objc[45502]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x109bd8310) 
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-26 17:05:51.118.
+Test Suite 'EssaiUITests.xctest' started at 2026-12-26 17:05:51.118.
+Test Suite 'EssaiUITests' started at 2026-12-26 17:05:51.119.
+Test Case '-[EssaiUITests.EssaiUITests testLabo]' started.
+    t =     0.00s Start Test at 2026-12-26 17:05:51.120
+    t =     0.98s Set Up
+    t =     0.98s Find the Application 'com.apple.springboard'
+NOTE [   1 s] LABO : iOS 26.5 ; écran 375 x 667
+    t =     1.30s Open com.apple.mobilesafari
+    t =     1.31s     Launch com.apple.mobilesafari
+    t =     3.57s         Setting up automation session
+    t =     3.62s         Wait for com.apple.mobilesafari to idle
+    t =    11.98s Opening default application for URL http://localhost:8123/labo.html?cas=rien
+    t =    12.22s     Wait for com.apple.mobilesafari to idle
