@@ -413,9 +413,12 @@ final class EssaiUITests: XCTestCase {
         note("LABO : iOS \(UIDevice.current.systemVersion) ; écran \(Int(ecran.width)) x \(Int(ecran.height))")
         defer { note("fin \(ISO8601DateFormatter().string(from: Date()))"); ecris() }
         if safari.state != .runningForeground { safari.activate(); attends(3) }
-        XCUIDevice.shared.system.open(URL(string: "http://localhost:8123/labo.html")!); attends(10)
-        note("page lue : \(cherche(["LABO PRET"], .page, attente: 60) != nil ? "oui" : "non")")
-        fermeLaBulle(); garde("labo-haut", arbre: [safari]); safari.swipeUp(velocity: .fast); attends(2); garde("labo-bas")
+        XCUIDevice.shared.system.open(URL(string: "http://localhost:8123/labo.html?cas=rien")!); attends(12); fermeLaBulle(); garde("labo-rien")
+        // Chaque cas : l'écran tel que Safari l'a peint seul, puis après un toucher au milieu.
+        for cas in ["a", "a2", "b", "c", "d"] {
+            XCUIDevice.shared.system.open(URL(string: "http://localhost:8123/labo.html?cas=\(cas)")!); attends(24); garde("\(cas)-seul")
+            appuie(CGPoint(x: ecran.width / 2, y: ecran.height / 2), dans: safari); attends(3); garde("\(cas)-doigt")
+        }
     }
 
     // ── Signe : que voit une page quand la fenêtre « Add to Home Screen » s'ouvre par-dessus elle ? (iOS 27 ne donne plus « blur »). La page

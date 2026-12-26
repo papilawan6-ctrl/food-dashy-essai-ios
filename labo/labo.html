@@ -9,20 +9,23 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:50;height:96px;border-top:1px
 </style>
 <body><header>En-tete</header><div id=page></div><nav id=nav>...</nav>
 <script>
-// Labo « retour » : une page courte, puis longue 130 ms apres le retour en arriere. L'ecran se redessine-t-il ?
-const page=document.getElementById('page'),nav=document.getElementById('nav'),journal=[];
-const dessin=i=>{const c=document.createElement('canvas');c.width=1024;c.height=768;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,1024,768);g.addColorStop(0,`hsl(${i*70},70%,55%)`);g.addColorStop(1,`hsl(${i*70+60},70%,35%)`);x.fillStyle=g;x.fillRect(0,0,1024,768);x.fillStyle='#fff';x.font='bold 200px system-ui';x.fillText('Plat '+i,180,450);return c};
-const forme=()=>{const m=document.createElement('main');m.innerHTML='<div class=forme>ACCUEIL : formulaire</div>';return m};
-const cartes=m=>{for(let i=1;i<5;i++){const d=document.createElement('div');d.className='carte';d.append(dessin(i));d.insertAdjacentHTML('beforeend','<p>Plat '+i+'</p><p>Ingredient</p><p>Ingredient</p><p>Ingredient</p>');m.append(d)}m.insertAdjacentHTML('beforeend','<button>LABO PRET</button>')};
-const recette=()=>{const m=document.createElement('div');m.style.padding='24px 16px 120px';m.innerHTML='<h1>RECETTE</h1><ol>'+Array.from({length:40},(_,i)=>'<li>Etape '+(i+1)+' : melangez et laissez chauffer.</li>').join('')+'</ol>';return m};
-const note=t=>{journal.push(Math.round(performance.now()/100)/10+' '+t);if(journal.length>3)journal.shift()};
-const etat=()=>`y=${Math.round(scrollY)} doc=${document.documentElement.scrollHeight} vv=${Math.round(visualViewport.pageTop)}/${Math.round(visualViewport.height)} ent=${Math.round(document.querySelector('header').getBoundingClientRect().top)}`;
-(function boucle(){nav.textContent=etat()+'\n'+journal.join('\n');requestAnimationFrame(boucle)})();
-const accueil=(delai)=>{const m=forme();page.replaceChildren(m);if(delai===null)cartes(m);else setTimeout(()=>{cartes(m);note('plats remis');setTimeout(()=>history.replaceState({},'','#accueil'),60)},delai)};
-history.replaceState({},'','#accueil');accueil(null);
-addEventListener('popstate',()=>{note('retour');setTimeout(()=>{accueil(130);note('accueil court')},45)});
-setTimeout(()=>{scrollTo(0,1100);note('defile')},1500);
-setTimeout(()=>{history.pushState({},'','#recette');page.replaceChildren(recette());scrollTo(0,0);note('recette')},3000);
-setTimeout(()=>scrollTo(0,1500),4000);setTimeout(()=>scrollTo(0,0),5000);
+// Labo « retour » : au retour en arriere, la page redevient courte puis longue (cas a, a2), ou longue d'un coup (b : page quittee longue, c : page quittee courte). d : comme a, puis position redemandee.
+// Rien n'est redessine apres la derniere etape : l'ecran montre ce que Safari a peint seul. Le doigt affiche le releve.
+const cas=new URLSearchParams(location.search).get('cas')||'rien',page=document.getElementById('page'),nav=document.getElementById('nav'),journal=[];
+const dessin=i=>{const c=document.createElement('canvas');c.width=1024;c.height=768;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,1024,768);g.addColorStop(0,`hsl(${i*70},70%,55%)`);g.addColorStop(1,`hsl(${i*70+60},70%,35%)`);x.fillStyle=g;x.fillRect(0,0,1024,768);x.fillStyle='#fff';x.font='bold 200px system-ui';x.fillText('Plat '+i,180,450);return c.toDataURL('image/jpeg',.8)};
+const images=[1,2,3,4,5,6].map(dessin);
+const forme=()=>{const m=document.createElement('main');m.innerHTML='<div style="height:300px;border:2px dashed #fdba74;border-radius:16px;padding:16px;font-size:20px">ACCUEIL : formulaire</div>';return m};
+const cartes=m=>{images.forEach((u,i)=>{m.insertAdjacentHTML('beforeend',`<div class=carte><img src="${u}" width=1024 height=768 style="display:block;width:100%;height:auto"><p>Plat ${i+1}</p><p>Ingredient</p><p>Ingredient</p><p>Ingredient</p></div>`)})};
+const recette=n=>{const m=document.createElement('div');m.style.padding='24px 16px 120px';m.innerHTML='<h1>RECETTE</h1><ol>'+Array.from({length:n},(_,i)=>'<li>Etape '+(i+1)+' : melangez et laissez chauffer.</li>').join('')+'</ol>';return m};
+const note=t=>journal.push(Math.round(performance.now()/10)/100+' '+t+' y='+Math.round(scrollY)+' doc='+document.documentElement.scrollHeight);
+nav.textContent='cas '+cas;
+const complet=()=>{const m=forme();cartes(m);page.replaceChildren(m)};
+const court=ms=>{const m=forme();page.replaceChildren(m);note('court');setTimeout(()=>{cartes(m);note('long')},ms)};
+if(cas==='rien'){const m=forme();page.replaceChildren(m)}else{
+history.replaceState({},'','?cas='+cas+'#accueil');complet();
+addEventListener('popstate',()=>{note('retour');setTimeout(()=>{cas==='a'?court(130):cas==='a2'?court(40):cas==='d'?(court(130),setTimeout(()=>{scrollTo(0,1);requestAnimationFrame(()=>{scrollTo(0,0);note('recale')})},230)):(complet(),note('complet'));setTimeout(()=>note('fin'),3000)},45)});
+setTimeout(()=>{scrollTo(0,1500);note('defile')},2000);
+setTimeout(()=>{history.pushState({},'','?cas='+cas+'#recette');page.replaceChildren(recette(cas==='c'?14:40));scrollTo(0,0);note('recette')},4000);
 setTimeout(()=>history.back(),6500);
+addEventListener('touchstart',()=>{note('doigt');nav.textContent='cas '+cas+' '+journal.slice(-5).join('\n')},{passive:true});}
 </script></html>
