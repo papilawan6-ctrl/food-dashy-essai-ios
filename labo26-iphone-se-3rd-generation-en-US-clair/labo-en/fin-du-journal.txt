@@ -1,0 +1,80 @@
+    t =    24.99s     Check for interrupting elements affecting "Safari" Application
+    t =    25.04s     Synthesize event
+    t =    25.04s         Find the Application 'com.apple.mobilesafari'
+    t =    25.07s         Find the Application 'com.apple.mobilesafari'
+    t =    25.11s         Find the Application 'com.apple.mobilesafari'
+    t =    25.73s     Wait for com.apple.mobilesafari to idle
+    t =    27.55s Opening default application for URL http://localhost:8123/labo.html?cas=a
+    t =    27.65s     Wait for com.apple.mobilesafari to idle
+    t =    51.97s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
+    t =    51.98s     Wait for com.apple.mobilesafari to idle
+    t =    51.98s     Find the Application 'com.apple.mobilesafari'
+    t =    52.07s     Check for interrupting elements affecting "Safari" Application
+    t =    52.12s     Synthesize event
+    t =    52.13s         Find the Application 'com.apple.mobilesafari'
+    t =    52.15s         Find the Application 'com.apple.mobilesafari'
+    t =    52.22s         Find the Application 'com.apple.mobilesafari'
+    t =    52.54s     Wait for com.apple.mobilesafari to idle
+    t =    55.64s Opening default application for URL http://localhost:8123/labo.html?cas=a2
+    t =    55.74s     Wait for com.apple.mobilesafari to idle
+    t =    80.15s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
+    t =    80.15s     Wait for com.apple.mobilesafari to idle
+    t =    80.16s     Find the Application 'com.apple.mobilesafari'
+    t =    80.23s     Check for interrupting elements affecting "Safari" Application
+    t =    80.29s     Synthesize event
+    t =    80.31s         Find the Application 'com.apple.mobilesafari'
+    t =    80.37s         Find the Application 'com.apple.mobilesafari'
+    t =    80.40s         Find the Application 'com.apple.mobilesafari'
+    t =    80.73s     Wait for com.apple.mobilesafari to idle
+    t =    83.80s Opening default application for URL http://localhost:8123/labo.html?cas=b
+    t =    83.86s     Wait for com.apple.mobilesafari to idle
+    t =   108.17s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
+    t =   108.18s     Wait for com.apple.mobilesafari to idle
+    t =   108.18s     Find the Application 'com.apple.mobilesafari'
+    t =   108.25s     Check for interrupting elements affecting "Safari" Application
+    t =   108.30s     Synthesize event
+    t =   108.30s         Find the Application 'com.apple.mobilesafari'
+    t =   108.33s         Find the Application 'com.apple.mobilesafari'
+    t =   108.36s         Find the Application 'com.apple.mobilesafari'
+    t =   108.68s     Wait for com.apple.mobilesafari to idle
+    t =   111.79s Opening default application for URL http://localhost:8123/labo.html?cas=c
+    t =   111.88s     Wait for com.apple.mobilesafari to idle
+    t =   136.47s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
+    t =   136.47s     Wait for com.apple.mobilesafari to idle
+    t =   136.47s     Find the Application 'com.apple.mobilesafari'
+    t =   136.57s     Check for interrupting elements affecting "Safari" Application
+    t =   136.62s     Synthesize event
+    t =   136.62s         Find the Application 'com.apple.mobilesafari'
+    t =   136.66s         Find the Application 'com.apple.mobilesafari'
+    t =   136.70s         Find the Application 'com.apple.mobilesafari'
+    t =   137.01s     Wait for com.apple.mobilesafari to idle
+    t =   140.11s Opening default application for URL http://localhost:8123/labo.html?cas=d
+    t =   140.18s     Wait for com.apple.mobilesafari to idle
+    t =   164.73s Tap Application 'com.apple.mobilesafari'[0.00, 0.00] -> (187.5, 333.5)
+    t =   164.73s     Wait for com.apple.mobilesafari to idle
+    t =   164.74s     Find the Application 'com.apple.mobilesafari'
+    t =   164.83s     Check for interrupting elements affecting "Safari" Application
+    t =   164.89s     Synthesize event
+    t =   164.89s         Find the Application 'com.apple.mobilesafari'
+    t =   164.93s         Find the Application 'com.apple.mobilesafari'
+    t =   164.98s         Find the Application 'com.apple.mobilesafari'
+    t =   165.32s     Wait for com.apple.mobilesafari to idle
+NOTE [ 168 s] fin 2026-12-26T17:45:38Z
+    t =   168.40s Tear Down
+Test Case '-[EssaiUITests.EssaiUITests testLabo]' passed (168.908 seconds).
+Test Suite 'EssaiUITests' passed at 2026-12-26 17:45:39.219.
+	 Executed 1 test, with 0 failures (0 unexpected) in 168.908 (168.918) seconds
+Test Suite 'EssaiUITests.xctest' passed at 2026-12-26 17:45:39.220.
+	 Executed 1 test, with 0 failures (0 unexpected) in 168.908 (168.919) seconds
+Test Suite 'Selected tests' passed at 2026-12-26 17:45:39.221.
+	 Executed 1 test, with 0 failures (0 unexpected) in 168.908 (168.922) seconds
+2026-12-26 17:45:41.124 xcodebuild[44743:122019] [MT] IDETestOperationsObserverDebug: 199.573 elapsed -- Testing started completed.
+2026-12-26 17:45:41.124 xcodebuild[44743:122019] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 17:45:41.124 xcodebuild[44743:122019] [MT] IDETestOperationsObserverDebug: 199.573 sec, +199.573 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/food-dashy-essai-ios/food-dashy-essai-ios/bruts/labo26-iphone-se-3rd-generation-en-US-clair/labo-en/resultat.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
